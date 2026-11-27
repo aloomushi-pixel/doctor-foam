@@ -554,13 +554,13 @@ export default function HomePage() {
             <line x1="6" y1="6" x2="18" y2="18" />
           </svg>
         </button>
-        <Link href="/lavado-recurrente-autos-domicilio" onClick={() => setMobileMenuOpen(false)}>Lavado Recurrente</Link>
-        <Link href="/lavado-profundo-vehiculos-cdmx" onClick={() => setMobileMenuOpen(false)}>Lavado Profundo</Link>
-        <Link href="/lavado-autos-estacionamiento-corporativo" onClick={() => setMobileMenuOpen(false)}>Corporativos y Oficinas</Link>
-        <Link href="/membresia-doctor-foam" onClick={() => setMobileMenuOpen(false)}>Membresía</Link>
-        <a href="#precios" onClick={() => setMobileMenuOpen(false)}>Precios</a>
-        <a href="#cobertura" onClick={() => setMobileMenuOpen(false)}>Cobertura</a>
-        <Link href="/blog" onClick={() => setMobileMenuOpen(false)}>Blog</Link>
+        <Link href="/lavado-recurrente-autos-domicilio" onClick={() => setMobileMenuOpen(false)} style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>Lavado Recurrente</Link>
+        <Link href="/lavado-profundo-vehiculos-cdmx" onClick={() => setMobileMenuOpen(false)} style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>Lavado Profundo</Link>
+        <Link href="/lavado-autos-estacionamiento-corporativo" onClick={() => setMobileMenuOpen(false)} style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>Corporativos y Oficinas</Link>
+        <Link href="/membresia-doctor-foam" onClick={() => setMobileMenuOpen(false)} style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>Membresía</Link>
+        <a href="#precios" onClick={() => setMobileMenuOpen(false)} style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>Precios</a>
+        <a href="#cobertura" onClick={() => setMobileMenuOpen(false)} style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>Cobertura</a>
+        <Link href="/blog" onClick={() => setMobileMenuOpen(false)} style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>Blog</Link>
         <Link href="/mi-cuenta" onClick={() => setMobileMenuOpen(false)} style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>
           Mi Cuenta
@@ -697,16 +697,16 @@ export default function HomePage() {
                 color: "#f8fafc",
               }}
             >
-              <Link href="/reservar?paquete=deep-interior" style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(255,255,255,0.08)", padding: "0.26rem 0.62rem", borderRadius: "9999px", border: "1px solid rgba(255,255,255,0.18)" }}>
+              <Link href="/reservar?paquete=deep-interior" style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(255,255,255,0.08)", padding: "0.55rem 0.85rem", minHeight: "44px", display: "inline-flex", alignItems: "center", gap: "0.28rem", borderRadius: "9999px", border: "1px solid rgba(255,255,255,0.18)" }}>
                 ♨️ <strong>Interior Vapor 180°C: $2,499</strong> <span style={{ color: "#86efac" }}>($2,249 Miembro)</span>
               </Link>
-              <Link href="/reservar?paquete=signature-detail" style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(37,99,235,0.32)", padding: "0.26rem 0.62rem", borderRadius: "9999px", border: "1px solid rgba(147,197,253,0.4)" }}>
+              <Link href="/reservar?paquete=signature-detail" style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(37,99,235,0.32)", padding: "0.55rem 0.85rem", minHeight: "44px", display: "inline-flex", alignItems: "center", gap: "0.28rem", borderRadius: "9999px", border: "1px solid rgba(147,197,253,0.4)" }}>
                 💎 <strong>Signature + Motor: $7,449</strong> <span style={{ color: "#86efac" }}>($6,704 Miembro)</span>
               </Link>
-              <Link href="/reservar?paquete=ceramic-coating" style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(255,255,255,0.08)", padding: "0.26rem 0.62rem", borderRadius: "9999px", border: "1px solid rgba(255,255,255,0.18)" }}>
+              <Link href="/reservar?paquete=ceramic-coating" style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(255,255,255,0.08)", padding: "0.55rem 0.85rem", minHeight: "44px", display: "inline-flex", alignItems: "center", gap: "0.28rem", borderRadius: "9999px", border: "1px solid rgba(255,255,255,0.18)" }}>
                 🛡️ <strong>Cerámico 9H: $11,999</strong>
               </Link>
-              <Link href="/membresia-doctor-foam" style={{ color: "#86efac", textDecoration: "none", background: "rgba(22,163,74,0.22)", padding: "0.26rem 0.62rem", borderRadius: "9999px", border: "1px solid rgba(134,239,172,0.4)", fontWeight: 700 }}>
+              <Link href="/membresia-doctor-foam" style={{ color: "#86efac", textDecoration: "none", background: "rgba(22,163,74,0.22)", padding: "0.55rem 0.85rem", minHeight: "44px", display: "inline-flex", alignItems: "center", gap: "0.28rem", borderRadius: "9999px", border: "1px solid rgba(134,239,172,0.4)", fontWeight: 700 }}>
                 🔄 Membresía: $990/mes (+10% OFF fijo)
               </Link>
             </div>
@@ -743,13 +743,16 @@ export default function HomePage() {
                     key={z.slug}
                     href={`/zonas/${z.slug}`}
                     style={{
-                      fontSize: "0.76rem",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      minHeight: "44px",
+                      fontSize: "0.78rem",
                       fontWeight: 600,
                       color: "#f8fafc",
                       background: "rgba(255, 255, 255, 0.1)",
                       border: "1px solid rgba(255, 255, 255, 0.22)",
                       borderRadius: "9999px",
-                      padding: "0.3rem 0.75rem",
+                      padding: "0.5rem 0.9rem",
                       textDecoration: "none",
                     }}
                   >
@@ -893,9 +896,10 @@ export default function HomePage() {
                         alignItems: "center",
                         justifyContent: "center",
                         width: "100%",
-                        padding: "0.58rem 1rem",
+                        minHeight: "44px",
+                        padding: "0.65rem 1rem",
                         borderRadius: "9999px",
-                        fontSize: "0.8rem",
+                        fontSize: "0.82rem",
                         fontWeight: 700,
                         color: "#15803d",
                         background: "#f0fdf4",
