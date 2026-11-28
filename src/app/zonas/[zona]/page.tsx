@@ -396,13 +396,15 @@ export default async function ZonePage({ params }: PageProps) {
                                         rel="noopener noreferrer"
                                         data-cta-location={`zone_hero_pill_${zona}_${idx}`}
                                         style={{
-                                            display: "inline-block",
-                                            padding: "0.2rem 0.58rem",
+                                            display: "inline-flex",
+                                            alignItems: "center",
+                                            minHeight: "44px",
+                                            padding: "0.45rem 0.85rem",
                                             borderRadius: "999px",
                                             background: "#ffffff",
                                             border: "1px solid #86efac",
                                             color: "#14532d",
-                                            fontSize: "0.71rem",
+                                            fontSize: "0.75rem",
                                             fontWeight: 700,
                                             textDecoration: "none",
                                         }}
