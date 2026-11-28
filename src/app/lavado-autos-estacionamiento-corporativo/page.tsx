@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Lavado de Autos en Estacionamiento Corporativo CDMX | Sin Agua",
+  title: "Lavado de Autos en Corporativos CDMX | Doctor Foam",
   description:
     "Llevamos nuestro lavado premium a tu oficina en CDMX. Sistema de encapsulamiento sin agua, sin ruido ni escurrimientos. Ideal para corporativos y condominios.",
   alternates: { canonical: "https://drfoam.com.mx/lavado-autos-estacionamiento-corporativo" },
@@ -132,24 +132,26 @@ export default function EstacionamientoCorporativoPage() {
               ⚡ <strong>Lavado Profundo sin escurrimientos: $2,400 MXN</strong> <span style={{ color: "#15803d", fontWeight: 700 }}>($2,160 Miembro)</span> · <strong>Signature Detail: $7,499 MXN</strong> · <strong>Membresía de Seguimiento en tu oficina: $990/mes (+10% OFF fijo)</strong>
             </div>
             <div style={{ display: "flex", gap: "0.85rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <Link href="/reservar" className="btn-premium">
-                📅 Agendar en mi Oficina / Condominio
-              </Link>
               <a
                 href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20me%20interesa%20cotizar%20el%20servicio%20en%20estacionamiento%20corporativo"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta-location="pillar_corporativo_hero_whatsapp"
-                className="btn-outline"
+                className="btn-premium"
+                style={{ minHeight: "44px", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
               >
                 💬 Cotizar por WhatsApp
               </a>
+              <Link href="/reservar" className="btn-premium" style={{ minHeight: "44px" }}>
+                📅 Agendar en mi Oficina / Condominio
+              </Link>
               <a
                 href="/brochure-doctor-foam.pdf"
                 download="Brochure-Corporativo-Doctor-Foam-2026.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-outline"
+                style={{ minHeight: "44px" }}
               >
                 📄 Brochure Corporativo PDF
               </a>

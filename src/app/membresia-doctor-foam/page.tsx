@@ -3,9 +3,9 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Membresía de Lavado de Autos a Domicilio en CDMX ($990/mes + 10% OFF) | Doctor Foam",
+  title: "Membresía Lavado a Domicilio $990/mes (-10%) | Doctor Foam",
   description:
-    "Membresía Doctor Foam desde $990 MXN/mes (Sedán) y $1,160 MXN/mes (SUV): seguimiento continuo a tu primer lavado profundo + 10% de descuento permanente en detallado especializado.",
+    "Membresía Doctor Foam desde $990/mes: seguimiento continuo a tu primer lavado profundo + 10% OFF permanente en detallado especializado a domicilio en CDMX.",
   alternates: { canonical: "https://drfoam.com.mx/membresia-doctor-foam" },
   openGraph: {
     title: "Membresía Doctor Foam ($990/mes + 10% OFF Permanente) | Lavado a Domicilio CDMX",
