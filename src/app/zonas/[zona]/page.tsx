@@ -467,6 +467,21 @@ export default async function ZonePage({ params }: PageProps) {
                                     </div>
                                 ))}
                             </div>
+                            <div style={{ marginTop: "0.95rem", paddingTop: "0.85rem", borderTop: "1px dashed #cbd5e1", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "0.65rem" }}>
+                                <span style={{ fontSize: "0.82rem", color: "#0f172a", fontWeight: 600 }}>
+                                    📍 ¿Buscas disponibilidad en <strong>{z.name}</strong>? Cotiza tu modelo en 15s (con acceso QR en caseta).
+                                </span>
+                                <a
+                                    href={whatsappHref}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    data-cta-location={`zone_quick_strip_footer_${zona}_whatsapp`}
+                                    className="btn-premium"
+                                    style={{ minHeight: "44px", padding: "0.55rem 1.1rem", fontSize: "0.82rem", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
+                                >
+                                    💬 Cotizar en {z.name} por WhatsApp
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </section>

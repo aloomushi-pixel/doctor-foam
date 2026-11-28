@@ -309,21 +309,9 @@ export default function PaquetesDetallado() {
           </div>
         </section>
 
-        {/* Hero Image */}
-        <div style={{ maxWidth: "900px", margin: "0 auto 1.5rem", padding: "0 1.5rem" }}>
-          <Image
-            src="/seo/hero-paquetes.png"
-            alt="Tres autos con diferentes niveles de acabado de detallado automotriz en estudio profesional"
-            width={1200}
-            height={600}
-            style={{ width: "100%", height: "auto", borderRadius: "1.25rem", boxShadow: "0 4px 25px rgba(0,0,0,0.08)" }}
-            priority
-          />
-        </div>
-
-        {/* Mid-Page 50%-Scroll 1-Tap Diagnostic Strip */}
-        <div style={{ maxWidth: "900px", margin: "0 auto 1.25rem", padding: "0 1.5rem" }}>
-          <div style={{ padding: "1rem 1.25rem", borderRadius: "0.95rem", background: "linear-gradient(135deg, #f0fdf4, #eff6ff)", border: "1.5px solid #86efac", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "0.85rem" }}>
+        {/* Mid-Page 32%-Scroll 1-Tap Diagnostic Strip (Placed Above Hero Image for Mobile Visibility) */}
+        <div style={{ maxWidth: "920px", margin: "0 auto 1.35rem", padding: "0 1.5rem" }}>
+          <div style={{ padding: "0.95rem 1.2rem", borderRadius: "0.95rem", background: "linear-gradient(135deg, #f0fdf4, #eff6ff)", border: "1.5px solid #86efac", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "0.85rem" }}>
             <div style={{ flex: "1 1 260px" }}>
               <div style={{ fontSize: "0.92rem", fontWeight: 800, color: "#0f172a" }}>
                 ¿Indeciso entre Interior Profundo ($2,400), Signature ($7,499) o Cerámico 9H ($10,999)?
@@ -343,6 +331,18 @@ export default function PaquetesDetallado() {
               💬 Recomendación por WhatsApp
             </a>
           </div>
+        </div>
+
+        {/* Hero Image */}
+        <div style={{ maxWidth: "900px", margin: "0 auto 1.5rem", padding: "0 1.5rem" }}>
+          <Image
+            src="/seo/hero-paquetes.png"
+            alt="Tres autos con diferentes niveles de acabado de detallado automotriz en estudio profesional"
+            width={1200}
+            height={600}
+            style={{ width: "100%", height: "auto", borderRadius: "1.25rem", boxShadow: "0 4px 25px rgba(0,0,0,0.08)" }}
+            priority
+          />
         </div>
 
         {packages.map((p, i) => (
