@@ -385,11 +385,11 @@ Cuando un vehículo presenta un acristalamiento impecable y una limpieza quirúr
         `
     },
     "guia-completa-recubrimiento-ceramico": {
-        title: "Coating Cerámico para Autos en México: Precios 9H y 10H ($10,999 CDMX)",
+        title: "Cerámico Automotriz y Acabado Cerámico 9H en México ($10,999)",
         date: "2026-05-05",
         category: "Protección",
         readTime: "9 min",
-        metaDesc: "Coating cerámico y recubrimiento cerámico para autos en México: 9H ($10,999) vs Grafeno 10H ($14,999) a domicilio en CDMX con garantía escrita (-10% Miembros).",
+        metaDesc: "Coating y acabado cerámico para autos en México: cerámico automotriz 9H ($10,999) vs Grafeno 10H ($14,999) a domicilio en CDMX (-10% Miembros).",
         faqs: [
             {
                 q: "¿Qué es el recubrimiento cerámico para autos (coating cerámico automotriz)?",
@@ -960,12 +960,13 @@ export default async function BlogPost({ params }: PageProps) {
                                     style={{
                                         display: "inline-flex",
                                         alignItems: "center",
-                                        padding: "0.3rem 0.7rem",
+                                        minHeight: "44px",
+                                        padding: "0.45rem 0.85rem",
                                         borderRadius: "9999px",
                                         background: "#ffffff",
                                         border: "1px solid #86efac",
                                         color: "#15803d",
-                                        fontSize: "0.75rem",
+                                        fontSize: "0.78rem",
                                         fontWeight: 700,
                                         textDecoration: "none",
                                     }}
