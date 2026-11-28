@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-    title: "Blog de Detallado Automotriz, Swirls y Cerámico 9H en CDMX | Doctor Foam",
+    title: "Guías de Detallado, Swirls y Cerámico 9H | Doctor Foam",
     description:
-        "Guías técnicas y precios en CDMX sobre corrección de pintura y eliminación de swirls, recubrimiento cerámico 9H, lavado profundo de vestiduras con vapor a 180°C y detallado a domicilio.",
+        "Guías técnicas y precios CDMX de corrección de pintura y swirls ($7,449), recubrimiento cerámico 9H ($11,999) y lavado de vestiduras 180°C ($2,499).",
     alternates: { canonical: "https://drfoam.com.mx/blog" },
 };
 

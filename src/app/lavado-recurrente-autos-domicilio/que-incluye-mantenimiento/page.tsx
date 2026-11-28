@@ -3,9 +3,9 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "¿Qué Incluye el Lavado y Encerado de Mantenimiento a Domicilio? ($990/mes) | Doctor Foam",
+  title: "Qué Incluye el Lavado y Encerado ($990/mes) | Doctor Foam",
   description:
-    "Protocolo de 8 pasos de lavado y encerado de autos a domicilio en CDMX: champú pH neutro, método dos cubetas, arcilla sintética y sellador UV ($990/mes + 10% OFF en detallado).",
+    "Protocolo de 8 pasos de lavado y encerado a domicilio en CDMX: champú pH neutro, 2 cubetas, arcilla sintética y sellador UV ($990/mes + 10% OFF).",
   alternates: { canonical: "https://drfoam.com.mx/lavado-recurrente-autos-domicilio/que-incluye-mantenimiento" },
 };
 
@@ -138,21 +138,22 @@ export default function QueIncluyeMantenimientoPage() {
               Para empezar a operar tu membresía de mantenimiento preventivo (<strong>$990/mes Sedán | $1,160/mes SUV</strong>), primero realizamos un <strong>Lavado Profundo Inicial</strong> (desde $2,400 MXN) para restaurar tu vehículo al 100%. Además del mantenimiento recurrente, obtienes un <strong>10% de descuento permanente</strong> en todos nuestros detallados especializados.
             </div>
             <div style={{ display: "flex", gap: "0.85rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <Link href="/membresia-doctor-foam" className="btn-premium">
-                🔄 Conocer Membresía ($990/mes)
-              </Link>
-              <Link href="/reservar?paquete=deep-interior" className="btn-outline" data-cta-location="cluster_mantenimiento_hero_reservar">
-                📅 Agendar Paso 1 ($2,400)
-              </Link>
               <a
                 href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20quiero%20cotizar%20el%20lavado%20de%20mantenimiento%20a%20domicilio"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta-location="cluster_mantenimiento_hero_whatsapp"
-                className="btn-outline"
+                className="btn-premium"
+                style={{ minHeight: "44px", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
               >
                 💬 Cotizar por WhatsApp
               </a>
+              <Link href="/membresia-doctor-foam" className="btn-premium" style={{ minHeight: "44px" }}>
+                🔄 Conocer Membresía ($990/mes)
+              </Link>
+              <Link href="/reservar?paquete=deep-interior" className="btn-outline" data-cta-location="cluster_mantenimiento_hero_reservar" style={{ minHeight: "44px" }}>
+                📅 Agendar Paso 1 ($2,400)
+              </Link>
               <a
                 href="/brochure-doctor-foam.pdf"
                 download="Brochure-Corporativo-Doctor-Foam-2026.pdf"
