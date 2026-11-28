@@ -11,7 +11,7 @@ const outfit = Outfit({ subsets: ["latin"], weight: ["400", "500", "600", "700",
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://drfoam.com.mx"),
-  title: "Detallado Automotriz a Domicilio y Car Detailing CDMX (Desde $2,499) | Doctor Foam",
+  title: "Detallado y Lavado de Autos a Domicilio CDMX | Doctor Foam",
   description:
     "Car detailing, lavado de asientos y limpieza de motor con vapor 180°C a domicilio CDMX ($2,499), pulido swirls ($7,449) y Membresía $990/mes (-10% OFF).",
   keywords: [
