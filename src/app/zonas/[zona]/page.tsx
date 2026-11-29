@@ -157,7 +157,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     if (!z) return { title: "Zona no encontrada" };
 
     return {
-        title: `Autolavado a Domicilio, Car Wash y Detallado en ${z.name} ($2,400 | -10% Miembros) | Doctor Foam`,
+        title: `Lavado y Detallado en ${z.name} ($2,400) | Doctor Foam`,
         description: `${z.metaDesc} Vapor 180°C ($2,400), Detailing ($7,499) y Membresía $990/mes (-10% OFF).`,
         alternates: { canonical: `https://drfoam.com.mx/zonas/${zona}` },
         openGraph: {
@@ -346,11 +346,11 @@ export default async function ZonePage({ params }: PageProps) {
                                 rel="noopener noreferrer"
                                 data-cta-location={`zone_hero_${zona}_whatsapp`}
                                 className="btn-premium"
-                                style={{ background: "linear-gradient(135deg, #16a34a, #15803d)", padding: "0.7rem 1.25rem" }}
+                                style={{ minHeight: "44px", background: "linear-gradient(135deg, #16a34a, #15803d)", padding: "0.7rem 1.25rem" }}
                             >
                                 💬 Cotizar por WhatsApp en {z.name}
                             </a>
-                            <Link href={`/reservar?zona=${encodeURIComponent(z.name)}`} className="btn-premium" style={{ padding: "0.7rem 1.25rem" }}>
+                            <Link href={`/reservar?zona=${encodeURIComponent(z.name)}`} className="btn-premium" style={{ minHeight: "44px", padding: "0.7rem 1.25rem" }}>
                                 📅 Agendar en {z.name}
                             </Link>
                             <a
@@ -360,7 +360,7 @@ export default async function ZonePage({ params }: PageProps) {
                                 rel="noopener noreferrer"
                                 data-cta-location={`zone_hero_${zona}_brochure`}
                                 className="btn-outline"
-                                style={{ borderColor: "rgba(37, 99, 235, 0.35)", color: "#1d4ed8", padding: "0.65rem 1rem", fontSize: "0.82rem" }}
+                                style={{ minHeight: "44px", borderColor: "rgba(37, 99, 235, 0.35)", color: "#1d4ed8", padding: "0.65rem 1rem", fontSize: "0.82rem" }}
                             >
                                 📄 Brochure PDF
                             </a>
