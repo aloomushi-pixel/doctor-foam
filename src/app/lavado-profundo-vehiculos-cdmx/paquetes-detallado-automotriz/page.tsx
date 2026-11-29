@@ -3,9 +3,9 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Detallado Automotriz Precios en CDMX y Costo de Detailing Completo | Doctor Foam",
+  title: "Precios Detallado Automotriz y Detailing | Doctor Foam",
   description:
-    "Conoce los precios de detallado automotriz profesional en CDMX y el costo de detailing de auto completo a domicilio: Industrial Deep Interior ($2,400), Signature Detail ($7,499) y Ceramic Coating ($10,999).",
+    "Precios de detallado automotriz a domicilio en CDMX: Industrial Deep Interior ($2,400), Signature Detail ($7,499) y Ceramic Coating 9H ($10,999 | -10% Miembros).",
   alternates: { canonical: "https://drfoam.com.mx/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz" },
 };
 
@@ -532,12 +532,13 @@ export default function PaquetesDetallado() {
                       style={{
                         display: "inline-flex",
                         alignItems: "center",
+                        minHeight: "44px",
                         gap: "0.3rem",
-                        padding: "0.42rem 0.85rem",
+                        padding: "0.5rem 0.95rem",
                         borderRadius: "0.55rem",
                         background: "#16a34a",
                         color: "#ffffff",
-                        fontSize: "0.78rem",
+                        fontSize: "0.8rem",
                         fontWeight: 700,
                         textDecoration: "none",
                       }}
@@ -550,13 +551,14 @@ export default function PaquetesDetallado() {
                       style={{
                         display: "inline-flex",
                         alignItems: "center",
+                        minHeight: "44px",
                         gap: "0.3rem",
-                        padding: "0.42rem 0.85rem",
+                        padding: "0.5rem 0.95rem",
                         borderRadius: "0.55rem",
                         background: "rgba(37, 99, 235, 0.08)",
                         border: "1px solid rgba(37, 99, 235, 0.25)",
                         color: "#1d4ed8",
-                        fontSize: "0.78rem",
+                        fontSize: "0.8rem",
                         fontWeight: 700,
                         textDecoration: "none",
                       }}
@@ -591,11 +593,51 @@ export default function PaquetesDetallado() {
                   key={z.slug}
                   href={`/zonas/${z.slug}`}
                   className="zone-tag zone-tag-blue"
-                  style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.35rem 0.8rem" }}
+                  style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", textDecoration: "none", fontSize: "0.8rem", padding: "0.45rem 0.9rem" }}
                 >
                   📍 {z.label}
                 </Link>
               ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Bottom 95%-Scroll High-Intent Conversion Card */}
+        <section className="section-padding" style={{ paddingTop: 0, textAlign: "center" }}>
+          <div className="container" style={{ maxWidth: "720px" }}>
+            <div className="glass-card" style={{ padding: "2rem", border: "1.5px solid rgba(22, 163, 74, 0.3)", background: "linear-gradient(135deg, rgba(240, 253, 244, 0.96), rgba(239, 246, 255, 0.96))" }}>
+              <h2 style={{ fontSize: "1.3rem", color: "#0f172a", marginBottom: "0.55rem" }}>
+                ¿Listo para agendar tu paquete a domicilio sin usar tu agua ni luz?
+              </h2>
+              <p style={{ color: "#475569", fontSize: "0.9rem", marginBottom: "1.25rem" }}>
+                Envíanos el modelo de tu auto y tu colonia por WhatsApp o agenda directamente en línea con facturación CFDI.
+              </p>
+              <div style={{ display: "flex", gap: "0.75rem", justifyContent: "center", flexWrap: "wrap" }}>
+                <a
+                  href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20revis%C3%A9%20los%20paquetes%20y%20precios%20y%20quiero%20cotizar%20para%20mi%20auto%20a%20domicilio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cta-location="cluster_paquetes_bottom_whatsapp"
+                  className="btn-premium"
+                  style={{ minHeight: "44px", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
+                >
+                  💬 Cotizar mi Auto por WhatsApp
+                </a>
+                <Link href="/reservar" className="btn-premium" style={{ minHeight: "44px" }}>
+                  📅 Agendar en Línea
+                </Link>
+                <a
+                  href="/brochure-doctor-foam.pdf"
+                  download="Brochure-Corporativo-Doctor-Foam-2026.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cta-location="cluster_paquetes_bottom_brochure_pdf"
+                  className="btn-outline"
+                  style={{ minHeight: "44px", borderColor: "#2563eb", color: "#2563eb" }}
+                >
+                  📄 Brochure PDF
+                </a>
+              </div>
             </div>
           </div>
         </section>
