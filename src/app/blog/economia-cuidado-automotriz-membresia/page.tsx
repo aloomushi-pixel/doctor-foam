@@ -3,9 +3,9 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Membresía de Lavado de Auto en CDMX ($990/mes + 10% OFF): ¿Conviene? | Doctor Foam",
+  title: "Membresía Lavado Auto $990/mes: ¿Conviene? | Doctor Foam",
   description:
-    "Análisis financiero de la Membresía Doctor Foam ($990/mes Sedán | $1,160/mes SUV): seguimiento post-lavado profundo ($2,400) y 10% de descuento permanente en detallado especializado.",
+    "Análisis de la Membresía Doctor Foam ($990/mes): seguimiento post-lavado profundo ($2,400) y 10% OFF permanente en detallado especializado en CDMX.",
   alternates: { canonical: "https://drfoam.com.mx/blog/economia-cuidado-automotriz-membresia" },
   openGraph: {
     title: "¿Conviene la Membresía de Lavado de Auto Doctor Foam ($990/mes + 10% OFF)?",

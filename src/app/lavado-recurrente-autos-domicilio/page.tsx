@@ -3,9 +3,9 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Lavado Recurrente de Autos a Domicilio en CDMX ($990/mes + 10% OFF) | Doctor Foam",
+  title: "Lavado Recurrente a Domicilio $990/mes | Doctor Foam",
   description:
-    "Programa de lavado y encerado de autos a domicilio en CDMX ($990/mes Sedán | $1,160/mes SUV). Seguimiento post-lavado profundo con método 2 cubetas y 10% OFF permanente en detallado.",
+    "Lavado y encerado de autos a domicilio en CDMX ($990/mes): seguimiento post-lavado profundo con método 2 cubetas y 10% OFF en detallado.",
   alternates: { canonical: "https://drfoam.com.mx/lavado-recurrente-autos-domicilio" },
   openGraph: {
     title: "Lavado Recurrente para Vehículos a Domicilio en CDMX ($990/mes) | Doctor Foam",

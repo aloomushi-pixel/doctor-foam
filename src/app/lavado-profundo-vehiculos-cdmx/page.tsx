@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Lavado Profundo de Autos y Detallado de Interiores CDMX ($2,400) | Doctor Foam",
+  title: "Lavado Profundo e Interiores Vapor 180°C | Doctor Foam",
   description:
     "Lavado profundo de vehículos, vestiduras y detallado de interiores a domicilio en CDMX con vapor seco a 180°C y ozono ($2,400 MXN | -10% OFF con Membresía).",
   alternates: { canonical: "https://drfoam.com.mx/lavado-profundo-vehiculos-cdmx" },

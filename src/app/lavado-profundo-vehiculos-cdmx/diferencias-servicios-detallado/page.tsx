@@ -3,9 +3,9 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Detallado de Interiores e Interior Profundo CDMX: Qué Incluye ($2,400) | Doctor Foam",
+  title: "Detallado de Interiores e Interior Profundo | Doctor Foam",
   description:
-    "¿Qué incluye un detallado de interiores e interior profundo automotriz? Lavado de vestiduras con vapor seco a 180°C y ozono a domicilio en CDMX ($2,400 MXN | -10% Miembros).",
+    "¿Qué incluye un detallado de interiores e interior profundo? Lavado de vestiduras con vapor 180°C y ozono a domicilio en CDMX ($2,400 | -10% Miembros).",
   alternates: { canonical: "https://drfoam.com.mx/lavado-profundo-vehiculos-cdmx/diferencias-servicios-detallado" },
 };
 
