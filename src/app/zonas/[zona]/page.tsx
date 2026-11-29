@@ -769,21 +769,23 @@ export default async function ZonePage({ params }: PageProps) {
                             Agenda tu cita en línea o cotiza directo por WhatsApp y lleva la experiencia Doctor Foam a la puerta de tu casa u oficina en {z.name}.
                         </p>
                         <div style={{ display: "flex", gap: "0.85rem", justifyContent: "center", flexWrap: "wrap" }}>
-                            <Link
-                                href={`/reservar?zona=${encodeURIComponent(z.name)}`}
-                                className="btn-premium"
-                            >
-                                📅 Agendar en {z.name}
-                            </Link>
                             <a
                                 href={whatsappHref}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 data-cta-location={`zone_bottom_${zona}_whatsapp`}
-                                className="btn-outline"
+                                className="btn-premium"
+                                style={{ minHeight: "44px", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
                             >
                                 💬 WhatsApp Directo ({z.name})
                             </a>
+                            <Link
+                                href={`/reservar?zona=${encodeURIComponent(z.name)}`}
+                                className="btn-premium"
+                                style={{ minHeight: "44px" }}
+                            >
+                                📅 Agendar en {z.name}
+                            </Link>
                         </div>
                     </div>
                 </section>

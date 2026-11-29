@@ -317,7 +317,7 @@ export default function PaquetesDetallado() {
                 ¿Indeciso entre Interior Profundo ($2,400), Signature ($7,499) o Cerámico 9H ($10,999)?
               </div>
               <div style={{ fontSize: "0.78rem", color: "#475569", marginTop: "0.15rem" }}>
-                Dinos tu modelo de auto y colonia por WhatsApp y te recomendamos el paquete exacto en 60 segundos.
+                Dinos tu modelo de auto y colonia por WhatsApp y te recomendamos el paquete exacto en 60 segundos. <strong style={{ color: "#15803d" }}>Traslado sin costo en Polanco, Lomas, Santa Fe, Bosques, Interlomas, Huixquilucan, Pedregal y Coyoacán.</strong>
               </div>
             </div>
             <a
