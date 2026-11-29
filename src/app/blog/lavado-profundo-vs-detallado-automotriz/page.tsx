@@ -3,9 +3,9 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Lavado Profundo de Autos ($2,400) vs Detallado Automotriz ($7,499): Diferencias CDMX | Doctor Foam",
+  title: "Lavado Profundo ($2,400) vs Detallado ($7,499) | Dr. Foam",
   description:
-    "¿Qué incluye un lavado profundo de auto ($2,400 MXN con vapor seco a 180°C y ozono) frente a un detallado automotriz completo ($7,499 MXN | -10% Miembros) a domicilio en CDMX?",
+    "Diferencia entre lavado profundo interior ($2,400 con vapor 180°C y ozono) y detallado automotriz completo ($7,499 | -10% Miembros) a domicilio en CDMX.",
   alternates: { canonical: "https://drfoam.com.mx/blog/lavado-profundo-vs-detallado-automotriz" },
   openGraph: {
     title: "Lavado Profundo de Autos ($2,400) vs Detallado Automotriz ($7,499) en CDMX | Doctor Foam",

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "Reservar Lavado de Autos y Vestiduras a Domicilio CDMX | Cotizador — Doctor Foam",
+    title: "Reservar Lavado de Vestiduras y Detallado | Doctor Foam",
     description:
-        "Cotiza al instante por tamaño de vehículo y agenda en línea o por WhatsApp tu lavado profundo de vestiduras con vapor a 180°C, detallado automotriz o cerámico 9H a domicilio en CDMX.",
+        "Cotiza al instante y agenda en línea o por WhatsApp tu lavado profundo de vestiduras 180°C ($2,499), detallado ($7,449) o cerámico 9H ($11,999) en CDMX.",
     alternates: {
         canonical: "https://drfoam.com.mx/reservar",
     },
