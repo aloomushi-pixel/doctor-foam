@@ -655,11 +655,11 @@ export default function HomePage() {
                 rel="noopener noreferrer"
                 data-cta-location="hero_cta"
                 className="btn-premium"
-                style={{ background: "linear-gradient(135deg, #16a34a, #15803d)", boxShadow: "0 6px 22px rgba(22, 163, 74, 0.4)" }}
+                style={{ minHeight: "44px", background: "linear-gradient(135deg, #16a34a, #15803d)", boxShadow: "0 6px 22px rgba(22, 163, 74, 0.4)" }}
               >
                 💬 Cotizar por WhatsApp
               </a>
-              <Link href="/reservar" className="btn-premium">
+              <Link href="/reservar" className="btn-premium" style={{ minHeight: "44px" }}>
                 📅 Reservar y Pagar en Línea
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                   <path d="M5 12h14M12 5l7 7-7 7" />
@@ -672,7 +672,7 @@ export default function HomePage() {
                 rel="noopener noreferrer"
                 data-cta-location="hero_brochure_pdf"
                 className="btn-outline"
-                style={{ color: "#ffffff", borderColor: "rgba(147, 197, 253, 0.45)", background: "rgba(37, 99, 235, 0.22)" }}
+                style={{ minHeight: "44px", color: "#ffffff", borderColor: "rgba(147, 197, 253, 0.45)", background: "rgba(37, 99, 235, 0.22)" }}
               >
                 📄 Brochure PDF
               </a>

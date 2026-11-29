@@ -36,6 +36,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         "correccion-pintura-swirls-guia",
         "5-errores-lavado-auto-premium",
         "mejores-ceras-selladores-mexico",
+        "economia-cuidado-automotriz-membresia",
+        "lavado-profundo-vs-detallado-automotriz",
     ];
 
     return [
