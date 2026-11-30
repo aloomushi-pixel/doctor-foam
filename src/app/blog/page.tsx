@@ -110,6 +110,15 @@ const blogPosts = [
         readTime: "10 min",
     },
     {
+        slug: "detallado-interior-profundo-que-incluye",
+        title: "Interior Profundo y Detallado de Interiores ($2,499 CDMX): Qué Incluye",
+        excerpt:
+            "Protocolo clínico de 8 pasos con vapor seco a 180°C, hidratación de piel Nappa, limpieza de ductos A/C y sanitización con ozono médico a domicilio (secado <60 min).",
+        date: "2026-05-06",
+        category: "Servicios",
+        readTime: "7 min",
+    },
+    {
         slug: "lavado-profundo-vs-detallado-automotriz",
         title: "Lavado Profundo vs Detallado Automotriz: ¿Cuál Necesitas?",
         excerpt:
@@ -123,7 +132,7 @@ const blogPosts = [
 const blogFaqs = [
     {
         q: "¿Cuánto cuesta quitar swirls, lavar vestiduras con vapor a 180°C o aplicar cerámico 9H a domicilio en CDMX?",
-        a: "En Doctor Foam México nuestros paquetes a domicilio con agua purificada y luz propia son: Foam Maintenance ($1,599 MXN), Industrial Deep Interior con vapor a 180°C y ozono ($2,400 MXN | $2,160 Miembro -10%), Signature Detail con corrección de 85-95% de swirls + interior + motor ($7,499 MXN | $6,749 Miembro -10%) y Ceramic Coating 9H ($10,999 MXN | $9,899 Miembro -10%, garantía de 3 a 5 años).",
+        a: "En Doctor Foam México nuestros paquetes a domicilio con agua purificada y luz propia son: Foam Maintenance ($1,800 MXN), Industrial Deep Interior con vapor a 180°C y ozono ($2,499 MXN | $2,249 Miembro -10%), Signature Detail con corrección de 85-95% de swirls + interior + motor ($7,449 MXN | $6,704 Miembro -10%) y Ceramic Coating 9H ($11,999 MXN | $10,799 Miembro -10%, garantía de 3 a 5 años).",
     },
     {
         q: "¿Cómo funciona la Membresía Doctor Foam ($990/mes) y el descuento del 10% permanente?",
@@ -131,7 +140,7 @@ const blogFaqs = [
     },
     {
         q: "¿Realizan limpieza de motores de coches sin usar agua a presión?",
-        a: "Sí. En el paquete Signature Detail ($7,499 MXN) incluimos limpieza de motores de coches con vapor seco industrial a 180°C (5% de humedad) y desengrasantes dieléctricos biodegradables, protegiendo al 100% sensores, computadoras (ECU) y baterías híbridas.",
+        a: "Sí. En el paquete Signature Detail ($7,449 MXN) incluimos limpieza de motores de coches con vapor seco industrial a 180°C (5% de humedad) y desengrasantes dieléctricos biodegradables, protegiendo al 100% sensores, computadoras (ECU) y baterías híbridas.",
     },
     {
         q: "¿En qué zonas de CDMX y Estado de México realizan detallado automotriz a domicilio sin cargo extra?",
