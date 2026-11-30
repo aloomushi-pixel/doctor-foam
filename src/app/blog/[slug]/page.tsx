@@ -79,7 +79,7 @@ El instrumental utilizado (pinceles de cerdas de jabalí, pads de pulido, y micr
         `
     },
     "innovacion-2025-2026-escaneres-3d-polimeros-auto-regenerables": {
-        title: "Innovación 2025-2026: Polímeros Auto-Regenerables, Cerámico 9H y Grafeno 10H CDMX",
+        title: "Polímeros, Cerámico 9H y Grafeno 10H en CDMX (2026)",
         date: "2026-05-07",
         category: "Innovación Tecnológica",
         readTime: "10 min",
@@ -145,11 +145,11 @@ Al mantener la pintura original de fábrica (Original Equipment Manufacturer - O
         `
     },
     "desnaturalizacion-termica-180c-fin-extraccion-humeda": {
-        title: "Lavado de Vestiduras con Vapor Seco a 180°C vs. Extracción Húmeda ($2,400 CDMX)",
+        title: "Lavado de Vestiduras Vapor 180°C vs Húmedo ($2,400)",
         date: "2026-05-06",
         category: "Bioseguridad",
         readTime: "10 min",
-        metaDesc: "¿Por qué lavar asientos y vestiduras de auto con vapor seco a 180°C supera a la extracción húmeda? Secado en <60 min y ozono a domicilio en CDMX ($2,400 | -10% Miembros).",
+        metaDesc: "Lavado de vestiduras y asientos con vapor seco a 180°C vs extracción húmeda: secado <60 min y ozono a domicilio en CDMX ($2,400 | -10% Miembros).",
         faqs: [
             {
                 q: "¿Por qué es mejor lavar los asientos y vestiduras de auto con vapor seco a 180°C que con extracción húmeda?",
@@ -205,11 +205,11 @@ Los ductos del sistema de aire acondicionado (HVAC) son el pulmón del vehículo
         `
     },
     "mitigacion-grabado-lluvia-acida-autos": {
-        title: "Cómo Quitar Lluvia Ácida y Manchas de Agua del Auto en CDMX ($7,499)",
+        title: "Quitar Lluvia Ácida y Manchas de Agua en CDMX ($7,499)",
         date: "2026-05-06",
         category: "Defensa Ambiental",
         readTime: "11 min",
-        metaDesc: "¿Cómo quitar manchas de lluvia ácida y gotas secas en pintura y cristales en CDMX? Corrección de pintura ($7,499) y blindaje cerámico 9H ($10,999 | -10% Miembros).",
+        metaDesc: "Cómo quitar lluvia ácida y manchas de agua en pintura y cristales en CDMX: corrección ($7,499) y cerámico 9H ($10,999 | -10% Miembros).",
         faqs: [
             {
                 q: "¿Cuál es la diferencia entre manchas de agua (water spots) y lluvia ácida en la pintura del auto?",
@@ -329,7 +329,7 @@ La verdadera inversión patrimonial se justifica por los siguientes factores med
         `
     },
     "detallado-profesional-multiplicador-financiero-vehiculos-lujo": {
-        title: "El Detallado Profesional como Multiplicador Financiero en Vehículos de Lujo",
+        title: "Detallado Automotriz y Valor de Reventa en CDMX",
         date: "2026-05-06",
         category: "Economía del Patrimonio",
         readTime: "8 min",
@@ -486,7 +486,7 @@ En Doctor Foam llevamos un laboratorio móvil con agua purificada y planta propi
     `,
     },
     "5-errores-lavado-auto-premium": {
-        title: "5 Errores al Lavar un Auto de Lujo y Cómo Corregirlos en CDMX",
+        title: "5 Errores al Lavar un Auto de Lujo en CDMX",
         date: "2026-02-10",
         category: "Cuidado",
         readTime: "6 min",
@@ -646,7 +646,7 @@ const defaultContent: Record<string, BlogPostData> = {
         content: `## ¿Qué son los Swirls en la Pintura de tu Auto (Swirls Qué Es)?\n\nLos **swirls en la pintura** (también buscados como **swirls auto**, **micro swirls**, marcas de remolino o telarañas ópticas) son **micro rayones** (*microrayones*) grabados en la capa transparente (*clear coat* o barniz) de la pintura automotriz. Aunque a simple vista parecen círculos concéntricos, en realidad son miles de micro-incisiones rectas y multidireccionales que refractan la luz del sol o las lámparas LED formando un halo circular alrededor del reflejo.\n\nTanto en pinturas oscuras (negro obsidiana, azul marino, gris grafito) como en **autos blancos o plateados** bajo luz directa, los **swirls y microrayones** apagan la profundidad del color y restan hasta un 15% del valor estético de reventa.\n\n| Nivel Anti-Swirls a Domicilio (CDMX) | Eliminación Garantizada | Precio Base | Precio Miembro (-10% OFF) |\n|---|---|---|---|\n| **Signature Detail (Corrección 2-3 Etapas + Interior 180°C)** | **85% - 95% de swirls** | $7,499 MXN | **$6,749 MXN** |\n| **Ceramic Coating 9H (Corrección + Blindaje 3-5 Años)** | **95% - 99% + SiO2 9H** | $10,999 MXN | **$9,899 MXN** |\n\n## Las 4 Causas Principales de los Micro Rayones y Swirls en CDMX\n\n1. **Lavado con cubeta única o franela ("viene-viene")**: El polvo volcánico y sílice del Valle de México tiene dureza Mohs 7. Frotarlo con un trapo húmedo equivale a pasar una lija fina sobre el barniz.\n2. **Rodillos de autolavado automático**: Las cerdas sintéticas acumulan lodo y arena de cientos de vehículos previos, golpeando la laca a altas revoluciones y generando **micro swirls** instantáneos.\n3. **Secado con gamuzas sintéticas o toallas de algodón**: Sin lubricación polimérica ni microfibra de 500+ GSM, el secado arrastra partículas abrasivas sobre los paneles horizontales (cofre, toldo y cajuela).\n4. **Pulido amateur con borla de lana**: Genera hologramas térmicos ("charolazos") y adelgaza peligrosamente el barniz original OEM.\n\n## Cómo Quitar Micro Rayones y Swirls del Auto de Forma Definitiva (Niveles de Corrección)\n\nLas ceras comerciales y "renovadores de pintura" de supermercado solo rellenan temporalmente los **micro rayones** con aceites siliconados que desaparecen al segundo lavado. La única solución real y permanente es la **nivelación micrométrica del barniz mediante corrección de pintura profesional**:\n\n### 1. Corrección en 1 Etapa (One-Step Polish / Realce Óptico)\nCombinación de compuesto de corte medio-fino con pad de espuma de celda reticulada usando pulidora roto-orbital de doble acción (DA). Elimina entre **60% y 75%** de los **swirls en el auto** y devuelve el brillo profundo en vehículos seminuevos.\n\n### 2. Corrección en 2 Etapas (Corte + Refinado — Signature Detail)\nPrimera etapa de corte pesado para nivelar **microrayones** profundos y marcas de lluvia ácida, seguida de una etapa de refinado óptico con pad suave para restaurar un acabado espejo libre de hologramas (**85% a 95% de corrección garantizada**).\n\n### 3. Corrección en 3 Etapas (Grado Concours / Show Car + Cerámico 9H)\nMedición ultrasónica de espesor de pintura panel por panel, corte quirúrgico, pulido intermedio y *jeweling* de ultra-alto brillo, culminando con blindaje nanocerámico SiO2 9H (**95% a 99% de perfección óptica**).\n\n## Tabla Comparativa de Corrección de Pintura y Eliminación de Swirls en CDMX\n\n| Servicio Doctor Foam | Eliminación de Swirls y Micro Rayones | Tiempo | Protección Incluida | Precio Base | Precio Miembro (-10% OFF) |\n|---|---|---|---|---|---|\n| **Foam Maintenance (Lavado Clínico Anti-Swirl)** | Prevención (0% abrasión nueva) | 1.5 - 2 hrs | Polímero hidrofóbico | $1,599 MXN | Seguimiento $990/mes |\n| **Signature Detail (Corrección + Interior 180°C + Motor)** | 85% - 95% de swirls y microrayones | 4 - 6 hrs | Sellador Cerámico 6 meses | $7,499 MXN | **$6,749 MXN** |\n| **Ceramic Coating 9H (Corrección + Blindaje SiO2)** | 95% - 99% + blindaje cristalino | 6 - 8 hrs | Cerámico 9H (3 a 5 años) | $10,999 MXN | **$9,899 MXN** |\n| **Graphene Shield 10H (Corrección + Nanografeno)** | 95% - 99% + blindaje térmico 10H | 8 - 10 hrs | Grafeno 10H (5 a 7 años) | $14,999 MXN | **$13,499 MXN** |\n\n## ¿Cómo Evitar que los Swirls y Microrayones Regresen?\n\nUna vez corregida la pintura con nuestro servicio de [Lavado Profundo y Detallado de Vehículos en CDMX](/lavado-profundo-vehiculos-cdmx), la clave para mantener el acabado espejo intacto es blindar el barniz con nuestros [paquetes de detallado automotriz y recubrimiento cerámico](/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz) y activar nuestra [Membresía Doctor Foam ($990/mes + 10% de descuento permanente)](/membresia-doctor-foam) mediante [lavado recurrente a domicilio con método de dos cubetas y agua purificada](/lavado-recurrente-autos-domicilio) o en tu oficina con nuestro servicio de [lavado de autos en estacionamiento corporativo sin escurrimientos](/lavado-autos-estacionamiento-corporativo).\n\n---\n\n*Descubre el verdadero color y reflejo espejo de tu auto sin salir de casa. [Agenda una evaluación y corrección de pintura a domicilio en CDMX](/reservar).*`,
     },
     "por-que-detallado-domicilio-mejor": {
-        title: "Detallado Automotriz a Domicilio vs. Taller en CDMX (Desde $2,400)",
+        title: "Detallado Automotriz a Domicilio vs Taller CDMX",
         date: "2026-01-20", category: "Tendencias", readTime: "5 min",
         metaDesc: "Ventajas del detallado automotriz a domicilio vs taller en CDMX: unidad autónoma con agua purificada y luz propia. Desde $2,400 MXN (-10% con Membresía).",
         faqs:
@@ -667,7 +667,7 @@ const defaultContent: Record<string, BlogPostData> = {
         content: `## La Revolución del Detallado Móvil\n\nEl servicio a domicilio no es solo conveniencia — es una experiencia superior en todos los sentidos.\n\n## 5 Razones por las que el Domicilio Gana\n\n### 1. Tu Tiempo Vale Oro\nNo pierdes 2-4 horas llevando y recogiendo tu auto.\n\n### 2. Supervisión Total\nPuedes ver todo el proceso desde tu ventana.\n\n### 3. Atención 1 a 1\nEn un taller manejan 5-10 autos. A domicilio, tu auto es el único.\n\n### 4. Sin Riesgo de Daños en Traslado\nCero riesgo de golpes en estacionamientos de talleres.\n\n### 5. Equipo Profesional Sin Compromisos\nEn Doctor Foam nuestras unidades móviles cargan el mismo equipo que los mejores talleres del mundo.\n\n## Comparativa: Taller Físico vs. Unidad Móvil Doctor Foam a Domicilio\n\n| Factor de Decisión | Taller Físico Tradicional | Industrial Deep Interior a Domicilio | Signature Detail + Cerámico a Domicilio |\n|---|---|---|---|\n| **Traslados y Tiempo** | Pierdes medio día + riesgo de traslado | **Cero traslados (3-4 hrs en tu cochera)** | **Cero traslados (5-6 hrs en tu cochera)** |\n| **Suministro y Seguridad** | Vehículo sin tu supervisión | **100% Autónomo (Agua RO + Planta Propia)** | **100% Autónomo + Luz LED CRI 95+** |\n| **Precio Base (Sedán)** | $3,000 - $9,500 MXN | **$2,400 MXN** | **$7,499 MXN** (Cerámico 9H: $10,999) |\n| **Precio Miembro (-10% OFF)** | — | **$2,160 MXN** | **$6,749 MXN** (Cerámico 9H: **$9,899**) |\n\n---\n\n*Experimenta la diferencia. [Agenda con Doctor Foam](/reservar).*`,
     },
     "mejores-ceras-selladores-mexico": {
-        title: "Ceras vs. Selladores vs. Recubrimiento Cerámico 9H en México (2026)",
+        title: "Ceras vs Selladores vs Cerámico 9H en México (2026)",
         date: "2026-01-15", category: "Productos", readTime: "10 min",
         metaDesc: "Comparativa de ceras carnauba, selladores cerámicos ($7,499) y recubrimiento cerámico 9H ($10,999 | -10% Miembros) en México por Doctor Foam.",
         faqs:
