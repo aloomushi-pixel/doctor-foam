@@ -106,11 +106,11 @@ export default function EstacionamientoCorporativoPage() {
               rel="noopener noreferrer"
               data-cta-location="pillar_corporativo_nav_whatsapp"
               className="btn-outline"
-              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem" }}
+              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
             >
               💬 WhatsApp
             </a>
-            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem" }}>
+            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
               Agendar Servicio
             </Link>
           </div>
@@ -129,7 +129,7 @@ export default function EstacionamientoCorporativoPage() {
               No solo vamos a tu casa. Llevamos nuestro <Link href="/" style={{ color: "var(--color-gold-400)", textDecoration: "underline" }}>lavado de autos a domicilio</Link> a donde tú estés: oficina, estacionamiento subterráneo, corporativo o condominio. Somos 100% autónomos con agua y electricidad propia.
             </p>
             <div style={{ maxWidth: "820px", margin: "0 auto 1.35rem", padding: "0.75rem 1.1rem", borderRadius: "0.85rem", background: "linear-gradient(135deg, #f0fdf4, #eff6ff)", border: "1px solid #86efac", fontSize: "0.84rem", color: "#0f172a" }}>
-              ⚡ <strong>Lavado Profundo sin escurrimientos: $2,400 MXN</strong> <span style={{ color: "#15803d", fontWeight: 700 }}>($2,160 Miembro)</span> · <strong>Signature Detail: $7,499 MXN</strong> · <strong>Membresía de Seguimiento en tu oficina: $990/mes (+10% OFF fijo)</strong>
+              ⚡ <strong>Lavado Profundo sin escurrimientos: $2,499 MXN</strong> <span style={{ color: "#15803d", fontWeight: 700 }}>($2,249 Miembro)</span> · <strong>Signature Detail: $7,449 MXN</strong> · <strong>Membresía de Seguimiento en tu oficina: $990/mes (+10% OFF fijo)</strong>
             </div>
             <div style={{ display: "flex", gap: "0.85rem", justifyContent: "center", flexWrap: "wrap" }}>
               <a
@@ -319,11 +319,26 @@ export default function EstacionamientoCorporativoPage() {
                   key={z.slug}
                   href={`/zonas/${z.slug}`}
                   className="zone-tag zone-tag-blue"
-                  style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.35rem 0.8rem" }}
+                  style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
                 >
                   📍 {z.label}
                 </Link>
               ))}
+            </div>
+            <div style={{ display: "flex", gap: "0.85rem", justifyContent: "center", flexWrap: "wrap", marginTop: "2rem" }}>
+              <a
+                href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20quiero%20cotizar%20lavado%20en%20estacionamiento%20corporativo%20o%20flotilla%20B2B"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cta-location="pillar_corporativo_bottom_whatsapp"
+                className="btn-premium"
+                style={{ minHeight: "44px", background: "linear-gradient(135deg, #16a34a, #15803d)", display: "inline-flex", alignItems: "center" }}
+              >
+                💬 Cotizar Flotilla o Cajón Corporativo
+              </a>
+              <Link href="/reservar" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
+                📅 Agendar en mi Oficina
+              </Link>
             </div>
           </div>
         </section>
