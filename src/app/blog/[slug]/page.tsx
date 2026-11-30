@@ -16,11 +16,11 @@ interface BlogPostData {
 
 const blogContent: Record<string, BlogPostData> = {
     "detallado-movil-grado-clinico-vs-lavado-convencional": {
-        title: "Detallado Móvil de Grado Clínico vs. Lavado a Domicilio Convencional ($2,400 CDMX)",
+        title: "Detallado Móvil Clínico vs Lavado Convencional CDMX",
         date: "2026-05-07",
         category: "Logística y Operaciones",
         readTime: "9 min",
-        metaDesc: "Detallado móvil con agua purificada por ósmosis inversa y planta eléctrica propia vs lavado convencional en CDMX. Paquetes desde $2,400 (-10% Miembros).",
+        metaDesc: "Detallado móvil con agua purificada por ósmosis inversa y planta eléctrica propia vs lavado convencional en CDMX. Desde $2,400 (-10% Miembros).",
         faqs: [
             {
                 q: "¿En qué se diferencia el detallado móvil clínico de Doctor Foam de un lavado a domicilio convencional?",
@@ -266,11 +266,11 @@ La protección de vehículos premium en zonas de alta acidez atmosférica requie
         `
     },
     "verdad-recubrimiento-ceramico-9h-autos-premium": {
-        title: "Recubrimiento Cerámico 9H: Qué Es, Duración Real y Precio ($10,999 CDMX)",
+        title: "Recubrimiento Cerámico 9H: Precio y Duración Real",
         date: "2026-05-06",
         category: "Ingeniería de Materiales",
         readTime: "9 min",
-        metaDesc: "¿Qué significa 9H en recubrimiento cerámico automotriz? Dureza 9H real, 3 a 5 años de garantía SiO2 y precio a domicilio en CDMX ($10,999 | $9,899 Miembro).",
+        metaDesc: "¿Qué significa 9H en recubrimiento cerámico? Dureza 9H real, 3-5 años de garantía SiO2 y precio a domicilio en CDMX ($10,999 | $9,899 Miembro).",
         faqs: [
             {
                 q: "¿Qué significa 9H en un recubrimiento cerámico para autos?",
@@ -385,7 +385,7 @@ Cuando un vehículo presenta un acristalamiento impecable y una limpieza quirúr
         `
     },
     "guia-completa-recubrimiento-ceramico": {
-        title: "Cerámico Automotriz y Acabado Cerámico 9H en México ($10,999)",
+        title: "Cerámico Automotriz y Acabado Cerámico 9H México",
         date: "2026-05-05",
         category: "Protección",
         readTime: "9 min",
@@ -624,11 +624,11 @@ Para quienes buscan una restauración integral, también realizamos **limpieza d
 /* ─── Fallback articles ─── */
 const defaultContent: Record<string, BlogPostData> = {
     "correccion-pintura-swirls-guia": {
-        title: "Swirls en la Pintura del Auto: Cómo Quitarlos (95% Real · $7,499 CDMX)",
+        title: "Swirls en Pintura: Cómo Quitarlos (95% Real CDMX)",
         date: "2026-05-05",
         category: "Corrección",
         readTime: "9 min",
-        metaDesc: "¿Swirls en la pintura y micro rayones en tu auto? Eliminamos 85-95% de swirls a domicilio en CDMX con luz LED CRI 95+ ($7,499 | $6,749 Miembro).",
+        metaDesc: "¿Swirls en la pintura y micro rayones? Eliminamos 85-95% de swirls a domicilio en CDMX con luz LED CRI 95+ ($7,499 | $6,749 Miembro).",
         faqs: [
             {
                 q: "¿Qué son los swirls (micro swirls) en la pintura de un auto?",
