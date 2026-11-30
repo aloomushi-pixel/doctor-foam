@@ -551,11 +551,11 @@ Un auto recién lavado queda completamente expuesto a los rayos UV, lluvia ácid
     `,
     },
     "detallado-interior-profundo-que-incluye": {
-        title: "Detallado de Interiores e Interior Profundo ($2,400 CDMX): Qué Incluye",
+        title: "Interior Profundo y Detallado de Interiores ($2,400)",
         date: "2026-05-06",
         category: "Servicios",
         readTime: "7 min",
-        metaDesc: "¿Qué incluye el detallado de interiores e interior profundo automotriz ($2,400 MXN | $2,160 Miembro)? Vapor seco a 180°C, piel y ozono a domicilio en CDMX.",
+        metaDesc: "Interior profundo de auto a domicilio en CDMX ($2,400 | $2,160 Miembro). Vapor seco 180°C, piel, vestiduras y ozono. Secado <60 min.",
         faqs: [
             {
                 q: "¿Qué incluye el detallado de interiores y lavado profundo de vestiduras a domicilio de Doctor Foam?",
