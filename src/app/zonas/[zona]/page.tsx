@@ -157,11 +157,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     if (!z) return { title: "Zona no encontrada" };
 
     return {
-        title: `Lavado y Detallado en ${z.name} ($2,400) | Doctor Foam`,
-        description: `${z.metaDesc} Vapor 180°C ($2,400), Detailing ($7,499) y Membresía $990/mes (-10% OFF).`,
+        title: `Lavado y Detallado en ${z.name} ($2,499) | Doctor Foam`,
+        description: `Autolavado y detallado a domicilio en ${z.name}: vapor 180°C ($2,499), detailing ($7,449) y Membresía $990/mes (-10% OFF). Agua y luz propia.`,
         alternates: { canonical: `https://drfoam.com.mx/zonas/${zona}` },
         openGraph: {
-            title: `Detallado Automotriz a Domicilio en ${z.name} ($2,400 | -10% Miembros)`,
+            title: `Detallado Automotriz a Domicilio en ${z.name} ($2,499 | -10% Miembros)`,
             description: z.metaDesc,
         },
     };
