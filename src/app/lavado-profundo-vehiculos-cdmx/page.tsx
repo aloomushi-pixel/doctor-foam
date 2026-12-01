@@ -153,11 +153,11 @@ export default function LavadoProfundoPage() {
               rel="noopener noreferrer"
               data-cta-location="pillar_profundo_nav_whatsapp"
               className="btn-outline"
-              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem" }}
+              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
             >
               💬 WhatsApp
             </a>
-            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem" }}>
+            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
               Agendar Servicio
             </Link>
           </div>
@@ -182,12 +182,12 @@ export default function LavadoProfundoPage() {
                 rel="noopener noreferrer"
                 data-cta-location="pillar_profundo_hero_whatsapp"
                 className="btn-premium"
-                style={{ background: "linear-gradient(135deg, #16a34a, #15803d)" }}
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
               >
                 💬 Cotizar por WhatsApp
               </a>
-              <Link href="/reservar?paquete=deep-interior" className="btn-premium">
-                💳 Reservar Paquete ($2,400)
+              <Link href="/reservar?paquete=deep-interior" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
+                💳 Reservar Paquete ($2,499)
               </Link>
               <a
                 href="/brochure-doctor-foam.pdf"
@@ -195,6 +195,7 @@ export default function LavadoProfundoPage() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-outline"
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}
               >
                 📄 Brochure PDF
               </a>
@@ -216,9 +217,9 @@ export default function LavadoProfundoPage() {
               </div>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "0.75rem" }}>
                 {[
-                  { name: "Industrial Deep Interior", slug: "deep-interior", price: "$2,400 MXN", memberPrice: "Con Membresía: $2,160 MXN (-10%)", desc: "Vestiduras, vapor 180°C, piel y ozono (3-4 h)", badge: "Interior Profundo" },
-                  { name: "Signature Detail", slug: "signature-detail", price: "$7,499 MXN", memberPrice: "Con Membresía: $6,749 MXN (-10%)", desc: "Corrección pintura 95% swirls + Interior (5-6 h)", badge: "Más Popular" },
-                  { name: "Ceramic Coating 9H", slug: "ceramic-coating", price: "$10,999 MXN", memberPrice: "Con Membresía: $9,899 MXN (-10%)", desc: "Blindaje SiO2 3-5 años + Corrección (8-10 h)", badge: "Protección 9H" },
+                  { name: "Industrial Deep Interior", slug: "deep-interior", price: "$2,499 MXN", memberPrice: "Con Membresía: $2,249 MXN (-10%)", desc: "Vestiduras, vapor 180°C, piel y ozono (3-4 h)", badge: "Interior Profundo" },
+                  { name: "Signature Detail", slug: "signature-detail", price: "$7,449 MXN", memberPrice: "Con Membresía: $6,704 MXN (-10%)", desc: "Corrección pintura 95% swirls + Interior (5-6 h)", badge: "Más Popular" },
+                  { name: "Ceramic Coating 9H", slug: "ceramic-coating", price: "$11,999 MXN", memberPrice: "Con Membresía: $10,799 MXN (-10%)", desc: "Blindaje SiO2 3-5 años + Corrección (8-10 h)", badge: "Protección 9H" },
                 ].map((pkg, idx) => (
                   <div key={idx} style={{ background: "#ffffff", border: "1px solid #e2e8f0", borderRadius: "0.75rem", padding: "0.9rem 1rem", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
                     <div>
@@ -431,13 +432,14 @@ export default function LavadoProfundoPage() {
             </h2>
             <p style={{ color: "#475569", marginBottom: "2rem" }}>Elige tu paquete y reserva en línea o cotiza hoy mismo por WhatsApp.</p>
             <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <Link href="/reservar" className="btn-premium">💳 Reservar y Pagar en Línea</Link>
+              <Link href="/reservar" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>💳 Reservar y Pagar en Línea</Link>
               <a
                 href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20me%20interesa%20un%20lavado%20profundo%20de%20vestiduras%20o%20detallado%20a%20domicilio"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta-location="pillar_profundo_whatsapp"
-                className="btn-outline"
+                className="btn-premium"
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
               >
                 💬 Cotizar por WhatsApp
               </a>
@@ -469,7 +471,7 @@ export default function LavadoProfundoPage() {
                   key={z.slug}
                   href={`/zonas/${z.slug}`}
                   className="zone-tag zone-tag-blue"
-                  style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.35rem 0.8rem" }}
+                  style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
                 >
                   📍 {z.label}
                 </Link>
