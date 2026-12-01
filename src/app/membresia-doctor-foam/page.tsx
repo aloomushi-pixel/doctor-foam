@@ -143,11 +143,11 @@ export default function MembresiaPage() {
               rel="noopener noreferrer"
               data-cta-location="pillar_membresia_nav_whatsapp"
               className="btn-outline"
-              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem" }}
+              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
             >
               💬 WhatsApp
             </a>
-            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem" }}>
+            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
               Agendar Servicio
             </Link>
           </div>
@@ -490,7 +490,8 @@ export default function MembresiaPage() {
                         display: "inline-flex",
                         alignItems: "center",
                         gap: "0.3rem",
-                        padding: "0.42rem 0.85rem",
+                        padding: "0.45rem 0.9rem",
+                        minHeight: "44px",
                         borderRadius: "0.55rem",
                         background: "rgba(37, 99, 235, 0.08)",
                         border: "1px solid rgba(37, 99, 235, 0.25)",
@@ -500,7 +501,7 @@ export default function MembresiaPage() {
                         textDecoration: "none",
                       }}
                     >
-                      📅 Agendar Paso 1 ($2,400)
+                      📅 Agendar Paso 1 ($2,499)
                     </Link>
                   </div>
                 </details>
@@ -515,8 +516,15 @@ export default function MembresiaPage() {
             <p style={{ color: "#475569", marginBottom: "1.5rem" }}>
               ¿Tienes dudas? Escríbenos por WhatsApp y te asesoramos sin compromiso.
             </p>
-            <a href="https://wa.me/525610846022?text=Hola%2C%20me%20interesa%20la%20membresía%20Doctor%20Foam" className="btn-outline" target="_blank" rel="noopener noreferrer">
-              📱 WhatsApp para dudas
+            <a
+              href="https://wa.me/525610846022?text=Hola%2C%20me%20interesa%20la%20membres%C3%ADa%20Doctor%20Foam%20(%24990%2Fmes%20%2B%2010%25%20OFF)"
+              className="btn-premium"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta-location="pillar_membresia_bottom_whatsapp"
+              style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
+            >
+              💬 Cotizar Membresía por WhatsApp
             </a>
           </div>
         </section>
@@ -545,7 +553,7 @@ export default function MembresiaPage() {
                   key={z.slug}
                   href={`/zonas/${z.slug}`}
                   className="zone-tag zone-tag-blue"
-                  style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.35rem 0.8rem" }}
+                  style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
                 >
                   📍 {z.label}
                 </Link>
