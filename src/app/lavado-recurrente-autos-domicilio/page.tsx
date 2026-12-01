@@ -110,11 +110,11 @@ export default function LavadoRecurrentePage() {
               rel="noopener noreferrer"
               data-cta-location="pillar_recurrente_nav_whatsapp"
               className="btn-outline"
-              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem" }}
+              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
             >
               💬 WhatsApp
             </a>
-            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem" }}>
+            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
               Agendar Servicio
             </Link>
           </div>
@@ -141,14 +141,14 @@ export default function LavadoRecurrentePage() {
                 rel="noopener noreferrer"
                 data-cta-location="pillar_recurrente_hero_whatsapp"
                 className="btn-premium"
-                style={{ background: "linear-gradient(135deg, #16a34a, #15803d)" }}
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
               >
                 💬 Cotizar Plan por WhatsApp
               </a>
-              <Link href="/reservar?paquete=deep-interior" className="btn-premium">
+              <Link href="/reservar?paquete=deep-interior" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
                 📅 1. Agendar Lavado Profundo Inicial
               </Link>
-              <Link href="/membresia-doctor-foam" className="btn-outline" style={{ borderColor: "#2563eb", color: "#1d4ed8", fontWeight: 700 }}>
+              <Link href="/membresia-doctor-foam" className="btn-outline" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", borderColor: "#2563eb", color: "#1d4ed8", fontWeight: 700 }}>
                 🔄 Ver Membresía ($990/mes)
               </Link>
               <a
@@ -157,6 +157,7 @@ export default function LavadoRecurrentePage() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-outline"
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}
               >
                 📄 Brochure PDF
               </a>
@@ -180,7 +181,7 @@ export default function LavadoRecurrentePage() {
                     1️⃣ Cómo Empezar (Paso 1 Obligatorio)
                   </span>
                   <p style={{ color: "#1e293b", fontSize: "0.86rem", lineHeight: "1.6", margin: 0 }}>
-                    Para activar el programa de lavado recurrente y membresía, <strong>primero contratamos un servicio de <Link href="/lavado-profundo-vehiculos-cdmx" style={{ color: "#2563eb", textDecoration: "underline" }}>Lavado Profundo</Link></strong> (desde $2,400 MXN). Así dejamos tu vehículo en estado clínico base.
+                    Para activar el programa de lavado recurrente y membresía, <strong>primero contratamos un servicio de <Link href="/lavado-profundo-vehiculos-cdmx" style={{ color: "#2563eb", textDecoration: "underline" }}>Lavado Profundo</Link></strong> (desde $2,499 MXN). Así dejamos tu vehículo en estado clínico base.
                   </p>
                 </div>
                 <div>
@@ -470,7 +471,7 @@ export default function LavadoRecurrentePage() {
             >
               <div style={{ flex: "1 1 280px" }}>
                 <div style={{ fontSize: "0.75rem", fontWeight: 800, color: "#15803d", textTransform: "uppercase", letterSpacing: "0.05em" }}>
-                  🔄 Paso 1: Lavado Profundo ($2,400) → Paso 2: Membresía ($990/mes + 10% OFF)
+                  🔄 Paso 1: Lavado Profundo ($2,499) → Paso 2: Membresía ($990/mes + 10% OFF)
                 </div>
                 <div style={{ fontSize: "1.05rem", fontWeight: 800, color: "#0f172a", marginTop: "0.15rem" }}>
                   ¿Listo para comenzar tu programa de lavado recurrente a domicilio?
@@ -486,16 +487,16 @@ export default function LavadoRecurrentePage() {
                   rel="noopener noreferrer"
                   data-cta-location="pillar_recurrente_footer_banner_whatsapp"
                   className="btn-premium"
-                  style={{ background: "linear-gradient(135deg, #16a34a, #15803d)", padding: "0.65rem 1.15rem", fontSize: "0.84rem" }}
+                  style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", background: "linear-gradient(135deg, #16a34a, #15803d)", padding: "0.65rem 1.15rem", fontSize: "0.84rem" }}
                 >
                   💬 Empezar por WhatsApp
                 </a>
                 <Link
                   href="/reservar?paquete=deep-interior"
                   className="btn-premium"
-                  style={{ padding: "0.65rem 1.15rem", fontSize: "0.84rem" }}
+                  style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", padding: "0.65rem 1.15rem", fontSize: "0.84rem" }}
                 >
-                  📅 Agendar Paso 1 ($2,400)
+                  📅 Agendar Paso 1 ($2,499)
                 </Link>
                 <a
                   href="/brochure-doctor-foam.pdf"
@@ -503,7 +504,7 @@ export default function LavadoRecurrentePage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-outline"
-                  style={{ padding: "0.6rem 1rem", fontSize: "0.82rem", background: "#ffffff" }}
+                  style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", padding: "0.6rem 1rem", fontSize: "0.82rem", background: "#ffffff" }}
                 >
                   📄 Brochure PDF
                 </a>
