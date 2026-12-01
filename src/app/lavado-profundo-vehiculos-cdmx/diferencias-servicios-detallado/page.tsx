@@ -171,11 +171,11 @@ export default function DiferenciasServiciosPage() {
               rel="noopener noreferrer"
               data-cta-location="cluster_diferencias_nav_whatsapp"
               className="btn-outline"
-              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem" }}
+              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
             >
               💬 WhatsApp
             </a>
-            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem" }}>
+            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
               Reservar Ahora
             </Link>
           </div>
@@ -197,19 +197,19 @@ export default function DiferenciasServiciosPage() {
 
             <div style={{ display: "flex", gap: "0.75rem", justifyContent: "center", flexWrap: "wrap", marginBottom: "0.9rem" }}>
               <a
-                href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20quiero%20cotizar%20el%20Detallado%20de%20Interiores%20Profundo%20con%20vapor%20a%20180%C2%B0C%20(%242%2C400)%20a%20domicilio"
+                href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20quiero%20cotizar%20el%20Detallado%20de%20Interiores%20Profundo%20con%20vapor%20a%20180%C2%B0C%20(%242%2C499)%20a%20domicilio"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta-location="cluster_diferencias_hero_whatsapp"
                 className="btn-premium"
-                style={{ background: "linear-gradient(135deg, #16a34a, #15803d)" }}
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
               >
-                💬 Cotizar Interior Profundo ($2,400)
+                💬 Cotizar Interior Profundo ($2,499)
               </a>
-              <Link href="/reservar?paquete=deep-interior" className="btn-premium">
-                📅 Reservar en Línea ($2,400)
+              <Link href="/reservar?paquete=deep-interior" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
+                📅 Reservar en Línea ($2,499)
               </Link>
-              <Link href="/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz" className="btn-outline">
+              <Link href="/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz" className="btn-outline" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
                 📋 Ver Todos los Paquetes
               </Link>
               <a
@@ -322,7 +322,8 @@ export default function DiferenciasServiciosPage() {
                         display: "inline-flex",
                         alignItems: "center",
                         gap: "0.35rem",
-                        padding: "0.48rem 0.95rem",
+                        padding: "0.5rem 1rem",
+                        minHeight: "44px",
                         borderRadius: "9999px",
                         background: "#16a34a",
                         color: "#ffffff",
@@ -339,7 +340,8 @@ export default function DiferenciasServiciosPage() {
                         display: "inline-flex",
                         alignItems: "center",
                         gap: "0.35rem",
-                        padding: "0.48rem 0.95rem",
+                        padding: "0.5rem 1rem",
+                        minHeight: "44px",
                         borderRadius: "9999px",
                         background: "#eff6ff",
                         border: "1px solid #bfdbfe",
@@ -428,6 +430,7 @@ export default function DiferenciasServiciosPage() {
                         gap: "0.3rem",
                         padding: "0.42rem 0.85rem",
                         borderRadius: "0.55rem",
+                        minHeight: "44px",
                         background: "rgba(37, 99, 235, 0.08)",
                         border: "1px solid rgba(37, 99, 235, 0.25)",
                         color: "#1d4ed8",
@@ -436,7 +439,7 @@ export default function DiferenciasServiciosPage() {
                         textDecoration: "none",
                       }}
                     >
-                      📅 Reservar Lavado Profundo ($2,400)
+                      📅 Reservar Lavado Profundo ($2,499)
                     </Link>
                   </div>
                 </details>
@@ -459,12 +462,12 @@ export default function DiferenciasServiciosPage() {
                   rel="noopener noreferrer"
                   data-cta-location="cluster_diferencias_bottom_whatsapp"
                   className="btn-premium"
-                  style={{ background: "linear-gradient(135deg, #16a34a, #15803d)" }}
+                  style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
                 >
                   💬 Cotizar por WhatsApp Ahora
                 </a>
-                <Link href="/reservar?paquete=deep-interior" className="btn-premium">📅 Reservar Interior ($2,400)</Link>
-                <Link href="/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz" className="btn-outline">📋 Ver Paquetes y Precios</Link>
+                <Link href="/reservar?paquete=deep-interior" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>📅 Reservar Interior ($2,499)</Link>
+                <Link href="/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz" className="btn-outline" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>📋 Ver Paquetes y Precios</Link>
               </div>
             </div>
           </div>
@@ -491,7 +494,7 @@ export default function DiferenciasServiciosPage() {
                   key={z.slug}
                   href={`/zonas/${z.slug}`}
                   className="zone-tag zone-tag-blue"
-                  style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.35rem 0.8rem" }}
+                  style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
                 >
                   📍 {z.label}
                 </Link>
