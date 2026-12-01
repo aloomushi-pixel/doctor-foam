@@ -97,11 +97,11 @@ export default function QueIncluyeMantenimientoPage() {
               rel="noopener noreferrer"
               data-cta-location="cluster_mantenimiento_nav_whatsapp"
               className="btn-outline"
-              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem" }}
+              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
             >
               💬 WhatsApp
             </a>
-            <Link href="/membresia-doctor-foam" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem" }}>
+            <Link href="/membresia-doctor-foam" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
               Ver Membresía ($990/mes)
             </Link>
           </div>
@@ -135,7 +135,7 @@ export default function QueIncluyeMantenimientoPage() {
               }}
             >
               <strong style={{ color: "#1d4ed8" }}>✨ Regla de Activación de Membresía Doctor Foam:</strong>{" "}
-              Para empezar a operar tu membresía de mantenimiento preventivo (<strong>$990/mes Sedán | $1,160/mes SUV</strong>), primero realizamos un <strong>Lavado Profundo Inicial</strong> (desde $2,400 MXN) para restaurar tu vehículo al 100%. Además del mantenimiento recurrente, obtienes un <strong>10% de descuento permanente</strong> en todos nuestros detallados especializados.
+              Para empezar a operar tu membresía de mantenimiento preventivo (<strong>$990/mes Sedán | $1,160/mes SUV</strong>), primero realizamos un <strong>Lavado Profundo Inicial</strong> (desde $2,499 MXN) para restaurar tu vehículo al 100%. Además del mantenimiento recurrente, obtienes un <strong>10% de descuento permanente</strong> en todos nuestros detallados especializados.
             </div>
             <div style={{ display: "flex", gap: "0.85rem", justifyContent: "center", flexWrap: "wrap" }}>
               <a
@@ -144,15 +144,15 @@ export default function QueIncluyeMantenimientoPage() {
                 rel="noopener noreferrer"
                 data-cta-location="cluster_mantenimiento_hero_whatsapp"
                 className="btn-premium"
-                style={{ minHeight: "44px", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
               >
                 💬 Cotizar por WhatsApp
               </a>
-              <Link href="/membresia-doctor-foam" className="btn-premium" style={{ minHeight: "44px" }}>
+              <Link href="/membresia-doctor-foam" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
                 🔄 Conocer Membresía ($990/mes)
               </Link>
-              <Link href="/reservar?paquete=deep-interior" className="btn-outline" data-cta-location="cluster_mantenimiento_hero_reservar" style={{ minHeight: "44px" }}>
-                📅 Agendar Paso 1 ($2,400)
+              <Link href="/reservar?paquete=deep-interior" className="btn-outline" data-cta-location="cluster_mantenimiento_hero_reservar" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
+                📅 Agendar Paso 1 ($2,499)
               </Link>
               <a
                 href="/brochure-doctor-foam.pdf"
@@ -161,7 +161,7 @@ export default function QueIncluyeMantenimientoPage() {
                 rel="noopener noreferrer"
                 data-cta-location="cluster_mantenimiento_hero_brochure"
                 className="btn-outline"
-                style={{ borderColor: "rgba(37,99,235,0.35)", color: "#1d4ed8", background: "rgba(37,99,235,0.04)" }}
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", borderColor: "rgba(37,99,235,0.35)", color: "#1d4ed8", background: "rgba(37,99,235,0.04)" }}
               >
                 📄 Brochure PDF
               </a>
@@ -255,7 +255,8 @@ export default function QueIncluyeMantenimientoPage() {
                         display: "inline-flex",
                         alignItems: "center",
                         gap: "0.3rem",
-                        padding: "0.42rem 0.85rem",
+                        padding: "0.45rem 0.9rem",
+                        minHeight: "44px",
                         borderRadius: "0.55rem",
                         background: "#16a34a",
                         color: "#ffffff",
@@ -273,7 +274,8 @@ export default function QueIncluyeMantenimientoPage() {
                         display: "inline-flex",
                         alignItems: "center",
                         gap: "0.3rem",
-                        padding: "0.42rem 0.85rem",
+                        padding: "0.45rem 0.9rem",
+                        minHeight: "44px",
                         borderRadius: "0.55rem",
                         background: "rgba(37, 99, 235, 0.08)",
                         border: "1px solid rgba(37, 99, 235, 0.25)",
@@ -313,7 +315,7 @@ export default function QueIncluyeMantenimientoPage() {
                   key={z.slug}
                   href={`/zonas/${z.slug}`}
                   className="zone-tag zone-tag-blue"
-                  style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.35rem 0.8rem" }}
+                  style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
                 >
                   📍 {z.label}
                 </Link>
