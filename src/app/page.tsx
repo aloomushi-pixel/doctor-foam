@@ -167,8 +167,8 @@ const packages = [
     ],
     upgrade: {
       name: "Graphene Shield",
-      price: "$14,999",
-      pickupPrice: "$17,249",
+      price: "$17,999",
+      pickupPrice: "$20,699",
       desc: "Supera al cerámico en dureza e hidrofobicidad. Protección de 5 a 7 años.",
     },
     featured: false,
