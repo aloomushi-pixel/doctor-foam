@@ -20,7 +20,7 @@
    - **Cadencia:** Periodo más largo — cada **5 días (`120 horas` / `432,000s`, o cada ~30 ciclos efectivos del Loop 1)**.
    - **Alcance:** Audita `.agents/state/prompt_performance_ledger.jsonl` y los KPIs acumulados en `public.drfoam_ux_events`. Verifica `verify_immutable_guardrails.cjs` **antes y después**, guarda respaldo versionado en `.agents/state/prompt_history/`, refina `.agents/skills/drfoam-loops/SKILL.md`, `references/seo-geo-ux-playbook.md` y esta sección no-sellada para eliminar verbosidad, reforzar patrones ganadores (ej. píldoras de colonia `0%-scroll`, ergonomía táctil `>=44px`) y corregir cualquier fricción o reintento recurrente.
 
-## Criterios Técnicos Vigentes (Actualizados por Loop 2)
-- **SEO:** `<title> < 60c`, `<meta description> < 160c`, paridad `1:1` entre contenido visible y Schema JSON-LD (`FAQPage`, `Service`, `OfferCatalog`, `LocalBusiness`, `BreadcrumbList`).
+## Criterios Técnicos Vigentes (Actualizados por Loop 2 — Audit 2026-12-02)
+- **SEO:** `<title> < 60c`, `<meta description> < 160c`, paridad `1:1` entre contenido visible, catálogo Stripe (`$1,800` / `$2,499` / `$7,449` / `$11,999` / `$17,999`) y Schema JSON-LD (`FAQPage`, `Service`, `OfferCatalog`, `LocalBusiness`, `BreadcrumbList`).
 - **GEO (AI Search):** Mantener `public/llms.txt` actualizado con precios vigentes, citas de acción directa y atribución `utm_source=chatgpt.com|perplexity|gemini|claude` en `AiGeoConciergeBanner.tsx` y `WhatsAppButton.tsx`.
-- **Monitores UX Conscientes:** Todo CTA primario en móvil debe cumplir altura táctil `>= 44px`, visibilidad `0%-scroll` en páginas de entrada orgánica/IA y seguimiento de `js_runtime_error`, `rage_click` y `mobile_small_tap_target`.
+- **Monitores UX Conscientes:** Todo CTA primario en móvil debe cumplir altura táctil `>= 44px`, visibilidad `0%-scroll` en páginas de entrada orgánica/IA y seguimiento de `js_runtime_error`, `rage_click` y `mobile_small_tap_target` (objetivo: `0` errores JS y `0` rage clicks sostenidos).

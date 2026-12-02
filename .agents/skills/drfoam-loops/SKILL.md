@@ -16,12 +16,13 @@ Antes de editar código o prompts, lee `references/seo-geo-ux-playbook.md` solo 
    - Valida `node node_modules/typescript/bin/tsc --noEmit` (`0` errores).
 4. **Despliegue y Cierre:**
    - Bump `public/__version.json`, commit + push `origin/master`, ejecuta `deploy_coolify.cjs` (`status: finished`), verifica endpoints en vivo, registra `autonomous_cycle_summary` en `public.drfoam_ux_events` y añade 1 línea JSONL a `.agents/state/prompt_performance_ledger.jsonl`.
+   - Si Coolify falla por timeout transitorio de red en `apt-get update` (`archive.ubuntu.com`), no modifiques código innecesariamente ni reintentes en bucle: registra `deploy_status` en Supabase y re-despliega en el siguiente ciclo.
    - Programa el siguiente timer del Loop 1 (`14400s`, `TimerCondition: "never"`) sin emitir `GOAL_COMPLETE`.
 
-## Loop 2 — Meta-Agente Auditor de Prompts (Cada 5 días / `432000s`)
+## Loop 2 — Meta-Agente Auditor de Prompts (Cron Daemon cada 5 días: `0 20 */5 * *`)
 1. **Verificación Criptográfica Inicial:** `node .agents/scripts/verify_immutable_guardrails.cjs`. Si falla, aborta inmediatamente.
-2. **Auditoría Empírica:** Lee `.agents/state/prompt_performance_ledger.jsonl` y consulta los últimos `autonomous_cycle_summary` en `public.drfoam_ux_events`. Mide evolución de clics GSC, CTR, tasa de conversión WhatsApp, fricciones UX y tasa de éxito al primer intento (`tsc` / Coolify).
+2. **Auditoría Empírica:** Lee `.agents/state/prompt_performance_ledger.jsonl` y los últimos `autonomous_cycle_summary` en `public.drfoam_ux_events` (clics GSC, CTR, tasa de conversión WhatsApp, atribución AI/GEO, fricciones UX y éxito al primer intento en `tsc`).
 3. **Refinamiento Recursivo del Prompt:**
    - Guarda respaldo fechado en `.agents/state/prompt_history/SKILL.<YYYYMMDD-HHMM>.md`.
    - Actualiza `.agents/skills/drfoam-loops/SKILL.md`, `references/seo-geo-ux-playbook.md` y la sección no-sellada de `.agents/rules/reglas_autonomas_doctor_foam.md` eliminando instrucciones redundantes e incorporando los patrones de mayor conversión comprobada.
-4. **Verificación Criptográfica Final y Registro:** Ejecuta `node .agents/scripts/verify_immutable_guardrails.cjs`, registra `meta_prompt_audit_summary` en `public.drfoam_ux_events` y reprograma el Loop 2 (`432000s` o `14400s`? No: `432000s` / 5 días, o si el máximo de timer lo permite; verificar límite de `schedule`).
+4. **Verificación Criptográfica Final y Registro:** Ejecuta `node .agents/scripts/verify_immutable_guardrails.cjs` y registra `meta_prompt_audit_summary` en `public.drfoam_ux_events` (el cron daemon `0 20 */5 * *` permanece activo automáticamente).
