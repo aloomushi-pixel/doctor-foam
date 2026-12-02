@@ -5,14 +5,14 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Precios Detallado Automotriz y Detailing | Doctor Foam",
   description:
-    "Precios de detallado automotriz a domicilio en CDMX: Industrial Deep Interior ($2,400), Signature Detail ($7,499) y Ceramic Coating 9H ($10,999 | -10% Miembros).",
+    "Precios de detallado automotriz a domicilio en CDMX: Industrial Deep Interior ($2,499), Signature Detail ($7,449) y Ceramic Coating 9H ($11,999 | -10% Miembros).",
   alternates: { canonical: "https://drfoam.com.mx/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz" },
 };
 
 const packages = [
   {
     name: "Industrial Deep Interior",
-    price: { sedan: "$2,400", pickup: "$2,400", member: "$2,160 MXN" },
+    price: { sedan: "$2,499", pickup: "$2,874", member: "$2,249 MXN" },
     time: "3-4 horas",
     icon: "♨️",
     ideal: "Tu interior necesita una restauración seria — manchas, olores, bacterias acumuladas.",
@@ -30,7 +30,7 @@ const packages = [
   },
   {
     name: "Signature Detail",
-    price: { sedan: "$7,499", pickup: "$8,624", member: "$6,749 MXN" },
+    price: { sedan: "$7,449", pickup: "$8,566", member: "$6,704 MXN" },
     time: "5-6 horas",
     icon: "💎",
     ideal: "Quieres la restauración completa: interior + corrección de pintura + motor + sellado.",
@@ -50,7 +50,7 @@ const packages = [
   },
   {
     name: "Ceramic Coating",
-    price: { sedan: "$10,999", pickup: "$12,649", member: "$9,899 MXN" },
+    price: { sedan: "$11,999", pickup: "$13,799", member: "$10,799 MXN" },
     time: "8-10 horas",
     icon: "🛡️",
     ideal: "Quieres protección de largo plazo (3-5 años). Inversión en la preservación de tu auto.",
@@ -66,8 +66,8 @@ const packages = [
     notIncludes: [],
     upgrade: {
       name: "Cristal líquido (Grafeno 10H)",
-      price: { sedan: "$13,999", pickup: "$16,099" },
-      desc: "Supera al cerámico en dureza (10H) e hidrofobicidad. Protección de 5 a 7 años ($12,599 - $13,499 con Membresía -10%).",
+      price: { sedan: "$17,999", pickup: "$20,699" },
+      desc: "Supera al cerámico en dureza (10H) e hidrofobicidad. Protección de 5 a 7 años ($16,199 con Membresía -10%).",
     },
   },
 ];
@@ -78,9 +78,9 @@ const jsonLd = {
   name: "Paquetes de Detallado Automotriz en CDMX — Doctor Foam",
   url: "https://drfoam.com.mx/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz",
   itemListElement: [
-    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Industrial Deep Interior (Vapor Seco 180°C + Ozono)" }, price: "2400.00", priceCurrency: "MXN" },
-    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Signature Detail (Corrección de Pintura + Interior Completo)" }, price: "7499.00", priceCurrency: "MXN" },
-    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Ceramic Coating 9H (Protección 3-5 Años)" }, price: "10999.00", priceCurrency: "MXN" },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Industrial Deep Interior (Vapor Seco 180°C + Ozono)" }, price: "2499.00", priceCurrency: "MXN" },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Signature Detail (Corrección de Pintura + Interior Completo)" }, price: "7449.00", priceCurrency: "MXN" },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Ceramic Coating 9H (Protección 3-5 Años)" }, price: "11999.00", priceCurrency: "MXN" },
   ],
 };
 
@@ -97,11 +97,11 @@ const breadcrumbJsonLd = {
 const faqs = [
   {
     q: "¿Cuál es el costo de un detailing de auto completo en CDMX?",
-    a: "El costo de un detailing de auto completo profesional a domicilio con Doctor Foam (paquete Signature Detail, que incluye restauración interior con vapor seco a 180°C, ozono médico, corrección de pintura de 2 a 3 etapas para eliminar el 95% de swirls y sellador cerámico de 6 meses) es de $7,499 MXN para sedán/SUV de 2 filas y $8,624 MXN para Pick Up o SUV de 3 filas, con IVA y factura CFDI incluidos.",
+    a: "El costo de un detailing de auto completo profesional a domicilio con Doctor Foam (paquete Signature Detail, que incluye restauración interior con vapor seco a 180°C, ozono médico, corrección de pintura de 2 a 3 etapas para eliminar el 95% de swirls y sellador cerámico de 6 meses) es de $7,449 MXN para sedán/SUV de 2 filas y $8,566 MXN para Pick Up o SUV de 3 filas, con IVA y factura CFDI incluidos.",
   },
   {
     q: "¿Cuáles son los precios de detallado automotriz en CDMX según el paquete?",
-    a: "Manejamos 3 paquetes principales a domicilio: 1) Industrial Deep Interior desde $2,400 MXN (3-4 horas, enfoque 100% en vestiduras, asientos y cabina con vapor a 180°C); 2) Signature Detail desde $7,499 MXN (5-6 horas, interior completo + corrección de pintura + sellador cerámico); y 3) Ceramic Coating 9H desde $10,999 MXN (8-10 horas, blindaje nanocerámico por 3 a 5 años).",
+    a: "Manejamos 3 paquetes principales a domicilio: 1) Industrial Deep Interior desde $2,499 MXN (3-4 horas, enfoque 100% en vestiduras, asientos y cabina con vapor a 180°C); 2) Signature Detail desde $7,449 MXN (5-6 horas, interior completo + corrección de pintura + sellador cerámico); y 3) Ceramic Coating 9H desde $11,999 MXN (8-10 horas, blindaje nanocerámico por 3 a 5 años).",
   },
   {
     q: "¿El precio del detallado automotriz profesional incluye servicio a domicilio sin usar mi agua ni luz?",
@@ -109,7 +109,7 @@ const faqs = [
   },
   {
     q: "¿Cómo obtengo el 10% de descuento de Miembro en los paquetes y realizan limpieza de motores de coches?",
-    a: "Al contratar tu primer servicio de lavado profundo inicial puedes activar la Membresía Doctor Foam ($990/mes Sedán | $1,160/mes SUV), la cual da seguimiento preventivo a tu auto y te otorga un 10% de descuento permanente en todos los paquetes especializados ($2,160 en Deep Interior, $6,749 en Signature Detail y $9,899 en Ceramic 9H). Además, en Signature Detail incluimos limpieza de motores de coches con vapor seco a 180°C y desengrasantes dieléctricos sin riesgo eléctrico.",
+    a: "Al contratar tu primer servicio de lavado profundo inicial puedes activar la Membresía Doctor Foam ($990/mes Sedán | $1,160/mes SUV), la cual da seguimiento preventivo a tu auto y te otorga un 10% de descuento permanente en todos los paquetes especializados ($2,249 en Deep Interior, $6,704 en Signature Detail y $10,799 en Ceramic 9H). Además, en Signature Detail incluimos limpieza de motores de coches con vapor seco a 180°C y desengrasantes dieléctricos sin riesgo eléctrico.",
   },
 ];
 
@@ -220,29 +220,29 @@ export default function PaquetesDetallado() {
                 {
                   icon: "♨️",
                   name: "Industrial Deep Interior",
-                  price: "$2,400 MXN",
-                  memberPrice: "$2,160 con Membresía (-10%)",
+                  price: "$2,499 MXN",
+                  memberPrice: "$2,249 con Membresía (-10%)",
                   sub: "3-4 hrs · Vapor 180°C + Ozono",
-                  wa: "Hola Doctor Foam, quiero cotizar el paquete Industrial Deep Interior ($2,400 MXN) a domicilio",
+                  wa: "Hola Doctor Foam, quiero cotizar el paquete Industrial Deep Interior ($2,499 MXN) a domicilio",
                   slug: "industrial-deep-interior",
                 },
                 {
                   icon: "💎",
                   name: "Signature Detail (Completo)",
-                  price: "$7,499 MXN",
-                  memberPrice: "$6,749 con Membresía (-10%)",
+                  price: "$7,449 MXN",
+                  memberPrice: "$6,704 con Membresía (-10%)",
                   sub: "5-6 hrs · Interior + Pulido Espejo",
-                  wa: "Hola Doctor Foam, quiero cotizar el paquete Signature Detail Completo ($7,499 MXN) a domicilio",
+                  wa: "Hola Doctor Foam, quiero cotizar el paquete Signature Detail Completo ($7,449 MXN) a domicilio",
                   slug: "signature-detail",
                   highlight: true,
                 },
                 {
                   icon: "🛡️",
                   name: "Ceramic Coating 9H",
-                  price: "$10,999 MXN",
-                  memberPrice: "$9,899 con Membresía (-10%)",
+                  price: "$11,999 MXN",
+                  memberPrice: "$10,799 con Membresía (-10%)",
                   sub: "8-10 hrs · Blindaje 3 a 5 Años",
-                  wa: "Hola Doctor Foam, quiero cotizar el paquete Ceramic Coating 9H ($10,999 MXN) a domicilio",
+                  wa: "Hola Doctor Foam, quiero cotizar el paquete Ceramic Coating 9H ($11,999 MXN) a domicilio",
                   slug: "ceramic-coating",
                 },
                 {
@@ -314,7 +314,7 @@ export default function PaquetesDetallado() {
           <div style={{ padding: "0.95rem 1.2rem", borderRadius: "0.95rem", background: "linear-gradient(135deg, #f0fdf4, #eff6ff)", border: "1.5px solid #86efac", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "0.85rem" }}>
             <div style={{ flex: "1 1 260px" }}>
               <div style={{ fontSize: "0.92rem", fontWeight: 800, color: "#0f172a" }}>
-                ¿Indeciso entre Interior Profundo ($2,400), Signature ($7,499) o Cerámico 9H ($10,999)?
+                ¿Indeciso entre Interior Profundo ($2,499), Signature ($7,449) o Cerámico 9H ($11,999)?
               </div>
               <div style={{ fontSize: "0.78rem", color: "#475569", marginTop: "0.15rem" }}>
                 Dinos tu modelo de auto y colonia por WhatsApp y te recomendamos el paquete exacto en 60 segundos. <strong style={{ color: "#15803d" }}>Traslado sin costo en Polanco, Lomas, Santa Fe, Bosques, Interlomas, Huixquilucan, Pedregal y Coyoacán.</strong>
@@ -469,25 +469,25 @@ export default function PaquetesDetallado() {
                     <td style={{ padding: "0.75rem", fontWeight: 700 }}>♨️ Industrial Deep Interior</td>
                     <td style={{ padding: "0.75rem" }}>Vestiduras, asientos, vapor 180°C y ozono</td>
                     <td style={{ padding: "0.75rem" }}>3 - 4 hrs</td>
-                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#2563eb" }}>$2,400 MXN</td>
-                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#15803d" }}>$2,160 MXN</td>
-                    <td style={{ padding: "0.75rem" }}>$2,400 MXN</td>
+                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#2563eb" }}>$2,499 MXN</td>
+                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#15803d" }}>$2,249 MXN</td>
+                    <td style={{ padding: "0.75rem" }}>$2,874 MXN</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid rgba(148,163,184,0.2)", background: "rgba(37,99,235,0.04)" }}>
                     <td style={{ padding: "0.75rem", fontWeight: 700 }}>💎 Signature Detail (Detailing Completo)</td>
                     <td style={{ padding: "0.75rem" }}>Interior completo + Pulido 2-3 etapas + Sellador 6m</td>
                     <td style={{ padding: "0.75rem" }}>5 - 6 hrs</td>
-                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#2563eb" }}>$7,499 MXN</td>
-                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#15803d" }}>$6,749 MXN</td>
-                    <td style={{ padding: "0.75rem" }}>$8,624 MXN</td>
+                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#2563eb" }}>$7,449 MXN</td>
+                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#15803d" }}>$6,704 MXN</td>
+                    <td style={{ padding: "0.75rem" }}>$8,566 MXN</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid rgba(148,163,184,0.2)" }}>
                     <td style={{ padding: "0.75rem", fontWeight: 700 }}>🛡️ Ceramic Coating 9H</td>
                     <td style={{ padding: "0.75rem" }}>Corrección + Blindaje Nanocerámico 3 a 5 años</td>
                     <td style={{ padding: "0.75rem" }}>8 - 10 hrs</td>
-                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#2563eb" }}>$10,999 MXN</td>
-                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#15803d" }}>$9,899 MXN</td>
-                    <td style={{ padding: "0.75rem" }}>$12,649 MXN</td>
+                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#2563eb" }}>$11,999 MXN</td>
+                    <td style={{ padding: "0.75rem", fontWeight: 700, color: "#15803d" }}>$10,799 MXN</td>
+                    <td style={{ padding: "0.75rem" }}>$13,799 MXN</td>
                   </tr>
                   <tr>
                     <td style={{ padding: "0.75rem", fontWeight: 700 }}>🧽 Lavado Recurrente (Post-Detallado)</td>
