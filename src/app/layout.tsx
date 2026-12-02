@@ -11,9 +11,9 @@ const outfit = Outfit({ subsets: ["latin"], weight: ["400", "500", "600", "700",
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://drfoam.com.mx"),
-  title: "Detallado y Lavado de Autos a Domicilio CDMX | Doctor Foam",
+  title: "Detallado Automotriz a Domicilio CDMX | Doctor Foam",
   description:
-    "Car detailing, lavado de asientos y limpieza de motor con vapor 180°C a domicilio CDMX ($2,499), pulido swirls ($7,449) y Membresía $990/mes (-10% OFF).",
+    "Detallado automotriz y lavado de autos a domicilio en CDMX ($2,499): vapor 180°C, motor, pulido ($7,449) y Membresía $990/mes (-10% OFF). Agua y luz propia.",
   keywords: [
     "detallado automotriz a domicilio",
     "lavado de autos a domicilio",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Detallado Automotriz a Domicilio y Lavado de Autos CDMX | Doctor Foam",
     description:
-      "Llevamos el estudio de detallado automotriz a tu puerta en CDMX y EdoMex. Lavado profundo con vapor seco a 180°C ($2,400), corrección de pintura ($7,499), cerámico 9H ($10,999) y Membresía ($990/mes + 10% OFF) sin usar tu agua ni luz.",
+      "Llevamos el estudio de detallado automotriz a tu puerta en CDMX y EdoMex. Lavado profundo con vapor seco a 180°C ($2,499), corrección de pintura ($7,449), cerámico 9H ($11,999) y Membresía ($990/mes + 10% OFF) sin usar tu agua ni luz.",
     url: "https://drfoam.com.mx",
     locale: "es_MX",
     type: "website",
