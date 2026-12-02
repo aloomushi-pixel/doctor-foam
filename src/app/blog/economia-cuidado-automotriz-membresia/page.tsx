@@ -5,11 +5,11 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Membresía Lavado Auto $990/mes: ¿Conviene? | Doctor Foam",
   description:
-    "Análisis de la Membresía Doctor Foam ($990/mes): seguimiento post-lavado profundo ($2,400) y 10% OFF permanente en detallado especializado en CDMX.",
+    "Análisis de la Membresía Doctor Foam ($990/mes): seguimiento post-lavado profundo ($2,499) y 10% OFF permanente en detallado especializado en CDMX.",
   alternates: { canonical: "https://drfoam.com.mx/blog/economia-cuidado-automotriz-membresia" },
   openGraph: {
     title: "¿Conviene la Membresía de Lavado de Auto Doctor Foam ($990/mes + 10% OFF)?",
-    description: "Cómo empezar con tu primer lavado profundo ($2,400 MXN) y mantener tu auto con seguimiento recurrente + 10% OFF fijo.",
+    description: "Cómo empezar con tu primer lavado profundo ($2,499 MXN) y mantener tu auto con seguimiento recurrente + 10% OFF fijo.",
     type: "article",
   },
 };
@@ -29,11 +29,11 @@ const articleJsonLd = {
 const economiaFaqs = [
   {
     q: "¿Cuál es el requisito para activar la Membresía Doctor Foam ($990/mes)?",
-    a: "Para empezar a operar la Membresía Doctor Foam ($990 MXN/mes Sedán o $1,160 MXN/mes SUV), primero hay que contratar un servicio de lavado profundo inicial (como Industrial Deep Interior por $2,400 MXN o Signature Detail por $7,499 MXN). La membresía está diseñada para darle seguimiento continuo a ese primer servicio.",
+    a: "Para empezar a operar la Membresía Doctor Foam ($990 MXN/mes Sedán o $1,160 MXN/mes SUV), primero hay que contratar un servicio de lavado profundo inicial (como Industrial Deep Interior por $2,499 MXN o Signature Detail por $7,449 MXN). La membresía está diseñada para darle seguimiento continuo a ese primer servicio.",
   },
   {
     q: "¿Cuál es la ventaja real de la Membresía además del mantenimiento recurrente?",
-    a: "Además del mantenimiento preventivo recurrente a domicilio con champú pH neutro y técnica de dos cubetas, la ventaja principal es tu 10% de descuento permanente en todos los lavados más especializados: Industrial Deep Interior baja a $2,160 MXN, Signature Detail a $6,749 MXN, Ceramic Coating 9H a $9,899 MXN y Graphene Shield 10H a $13,499 MXN.",
+    a: "Además del mantenimiento preventivo recurrente a domicilio con champú pH neutro y técnica de dos cubetas, la ventaja principal es tu 10% de descuento permanente en todos los lavados más especializados: Industrial Deep Interior baja a $2,249 MXN, Signature Detail a $6,704 MXN, Ceramic Coating 9H a $10,799 MXN y Graphene Shield 10H a $16,199 MXN.",
   },
 ];
 
@@ -71,9 +71,21 @@ export default function BlogEconomiaCuidado() {
               DOCTOR <span className="gradient-text">FOAM</span>
             </span>
           </Link>
-          <Link href="/membresia-doctor-foam" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem" }}>
-            Ver Membresía
-          </Link>
+          <div style={{ display: "flex", gap: "0.65rem", alignItems: "center" }}>
+            <a
+              href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20le%C3%AD%20sobre%20la%20Membres%C3%ADa%20%24990%2Fmes%20y%20quiero%20cotizar"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta-location="blog_economia_nav_whatsapp"
+              className="btn-outline"
+              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
+            >
+              💬 WhatsApp
+            </a>
+            <Link href="/membresia-doctor-foam" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
+              Ver Membresía
+            </Link>
+          </div>
         </div>
       </nav>
 
@@ -243,15 +255,15 @@ export default function BlogEconomiaCuidado() {
                       target="_blank"
                       rel="noopener noreferrer"
                       data-cta-location={`blog_economia_faq_${idx}_whatsapp`}
-                      style={{ fontSize: "0.75rem", fontWeight: 700, color: "#15803d", background: "#f0fdf4", border: "1px solid #86efac", borderRadius: "9999px", padding: "0.3rem 0.75rem", textDecoration: "none" }}
+                      style={{ fontSize: "0.75rem", fontWeight: 700, color: "#15803d", background: "#f0fdf4", border: "1px solid #86efac", borderRadius: "9999px", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center", textDecoration: "none" }}
                     >
                       💬 Cotizar por WhatsApp
                     </a>
                     <Link
                       href="/reservar?paquete=deep-interior"
-                      style={{ fontSize: "0.75rem", fontWeight: 700, color: "#1d4ed8", background: "#eff6ff", border: "1px solid #bfdbfe", borderRadius: "9999px", padding: "0.3rem 0.75rem", textDecoration: "none" }}
+                      style={{ fontSize: "0.75rem", fontWeight: 700, color: "#1d4ed8", background: "#eff6ff", border: "1px solid #bfdbfe", borderRadius: "9999px", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center", textDecoration: "none" }}
                     >
-                      📅 Agendar Paso 1 ($2,400)
+                      📅 Agendar Paso 1 ($2,499)
                     </Link>
                   </div>
                 </div>
@@ -264,7 +276,7 @@ export default function BlogEconomiaCuidado() {
             <h3 style={{ marginBottom: "1rem" }}>¿Listo para <span className="gradient-text">proteger tu inversión</span>?</h3>
             <p style={{ color: "#475569", marginBottom: "1.5rem" }}>Agenda tu Lavado Profundo inicial y activa tu Membresía desde $990/mes con 10% OFF permanente en paquetes especializados.</p>
             <div style={{ display: "flex", gap: "0.75rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <Link href="/membresia-doctor-foam" className="btn-premium">
+              <Link href="/membresia-doctor-foam" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
                 🔄 Conocer la Membresía ($990/mes)
               </Link>
               <a
@@ -272,7 +284,8 @@ export default function BlogEconomiaCuidado() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta-location="blog_economia_bottom_whatsapp"
-                className="btn-outline"
+                className="btn-premium"
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
               >
                 💬 Cotizar por WhatsApp
               </a>
@@ -283,7 +296,7 @@ export default function BlogEconomiaCuidado() {
                 rel="noopener noreferrer"
                 data-cta-location="blog_economia_bottom_brochure"
                 className="btn-outline"
-                style={{ borderColor: "#2563eb", color: "#1d4ed8" }}
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", borderColor: "#2563eb", color: "#1d4ed8" }}
               >
                 📄 Descargar Brochure PDF
               </a>
