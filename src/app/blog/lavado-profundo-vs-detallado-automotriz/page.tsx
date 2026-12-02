@@ -3,13 +3,13 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Lavado Profundo ($2,400) vs Detallado ($7,499) | Dr. Foam",
+  title: "Lavado Profundo ($2,499) vs Detallado ($7,449) | Dr. Foam",
   description:
-    "Diferencia entre lavado profundo interior ($2,400 con vapor 180°C y ozono) y detallado automotriz completo ($7,499 | -10% Miembros) a domicilio en CDMX.",
+    "Diferencia entre lavado profundo interior ($2,499 con vapor 180°C y ozono) y detallado automotriz completo ($7,449 | -10% Miembros) a domicilio en CDMX.",
   alternates: { canonical: "https://drfoam.com.mx/blog/lavado-profundo-vs-detallado-automotriz" },
   openGraph: {
-    title: "Lavado Profundo de Autos ($2,400) vs Detallado Automotriz ($7,499) en CDMX | Doctor Foam",
-    description: "Compara Lavado de Mantenimiento ($990/mes), Lavado Profundo Interior ($2,400) y Detallado Completo ($7,499) a domicilio en CDMX.",
+    title: "Lavado Profundo de Autos ($2,499) vs Detallado Automotriz ($7,449) en CDMX | Doctor Foam",
+    description: "Compara Lavado de Mantenimiento ($990/mes), Lavado Profundo Interior ($2,499) y Detallado Completo ($7,449) a domicilio en CDMX.",
     type: "article",
   },
 };
@@ -18,7 +18,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Lavado Profundo vs Detallado Automotriz en CDMX: ¿Cuál Necesitas y Cuánto Cuesta?",
-  description: "Diferencias técnicas y de precio entre lavado profundo interior con vapor a 180°C ($2,400 MXN) y detallado automotriz completo ($7,499 MXN) a domicilio en CDMX.",
+  description: "Diferencias técnicas y de precio entre lavado profundo interior con vapor a 180°C ($2,499 MXN) y detallado automotriz completo ($7,449 MXN) a domicilio en CDMX.",
   datePublished: "2026-03-29",
   dateModified: "2026-11-09",
   author: { "@type": "Organization", name: "Doctor Foam México" },
@@ -29,7 +29,7 @@ const articleJsonLd = {
 const vsFaqs = [
   {
     q: "¿Cuál es la diferencia entre lavado profundo interior y detallado automotriz completo?",
-    a: "El Lavado Profundo Interior (Industrial Deep Interior, $2,400 MXN o $2,160 MXN con Membresía -10%, 3-4 horas) se enfoca 100% en restaurar y sanitizar la cabina con vapor seco a 180°C, inyección-extracción y ozono médico. El Detallado Automotriz Completo (Signature Detail, $7,499 MXN o $6,749 MXN con Membresía -10%, 5-6 horas) incluye todo el lavado profundo interior más descontaminación química, clay bar, corrección de pintura en 2-3 etapas (eliminando 95% de swirls), limpieza de motor con vapor seco a 180°C y sellador cerámico de 6 meses.",
+    a: "El Lavado Profundo Interior (Industrial Deep Interior, $2,499 MXN o $2,249 MXN con Membresía -10%, 3-4 horas) se enfoca 100% en restaurar y sanitizar la cabina con vapor seco a 180°C, inyección-extracción y ozono médico. El Detallado Automotriz Completo (Signature Detail, $7,449 MXN o $6,704 MXN con Membresía -10%, 5-6 horas) incluye todo el lavado profundo interior más descontaminación química, clay bar, corrección de pintura en 2-3 etapas (eliminando 95% de swirls), limpieza de motor con vapor seco a 180°C y sellador cerámico de 6 meses.",
   },
   {
     q: "¿Cómo activo la Membresía Doctor Foam ($990/mes) y el 10% de descuento permanente?",
@@ -37,7 +37,7 @@ const vsFaqs = [
   },
   {
     q: "¿El detallado automotriz incluye limpieza de motores de coches sin riesgo eléctrico?",
-    a: "Sí. En el paquete Signature Detail ($7,499 MXN) realizamos limpieza de motores de coches con vapor seco industrial a 180°C (5% de humedad) y desengrasantes dieléctricos biodegradables, sin usar agua a presión, protegiendo al 100% sensores, computadoras (ECU) y sistemas híbridos.",
+    a: "Sí. En el paquete Signature Detail ($7,449 MXN) realizamos limpieza de motores de coches con vapor seco industrial a 180°C (5% de humedad) y desengrasantes dieléctricos biodegradables, sin usar agua a presión, protegiendo al 100% sensores, computadoras (ECU) y sistemas híbridos.",
   },
 ];
 
@@ -82,11 +82,11 @@ export default function BlogLavadoProfundoVsDetallado() {
               rel="noopener noreferrer"
               data-cta-location="blog_vs_detallado_nav_whatsapp"
               className="btn-outline"
-              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem" }}
+              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
             >
               💬 WhatsApp
             </a>
-            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem" }}>
+            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
               Agendar Servicio
             </Link>
           </div>
@@ -106,7 +106,7 @@ export default function BlogLavadoProfundoVsDetallado() {
           </div>
 
           <h1 style={{ fontSize: "clamp(1.55rem, 3.8vw, 2.35rem)", marginBottom: "0.95rem", lineHeight: "1.25" }}>
-            Lavado Profundo ($2,400) vs Detallado Automotriz ($7,499) en CDMX: ¿Cuál Necesitas?
+            Lavado Profundo ($2,499) vs Detallado Automotriz ($7,449) en CDMX: ¿Cuál Necesitas?
           </h1>
 
           {/* Above-the-Fold 3-Level Price & 1-Tap Comparison Strip */}
@@ -281,7 +281,7 @@ export default function BlogLavadoProfundoVsDetallado() {
                   <Link
                     href="/reservar"
                     data-cta-location="blog_vs_detallado_table_reservar"
-                    style={{ background: "#2563eb", color: "#fff", fontWeight: 800, fontSize: "0.76rem", padding: "0.4rem 0.85rem", borderRadius: "9999px", textDecoration: "none" }}
+                    style={{ background: "#2563eb", color: "#fff", fontWeight: 800, fontSize: "0.76rem", padding: "0.45rem 0.95rem", minHeight: "44px", display: "inline-flex", alignItems: "center", borderRadius: "9999px", textDecoration: "none" }}
                   >
                     📅 Agendar en Línea
                   </Link>
@@ -302,13 +302,13 @@ export default function BlogLavadoProfundoVsDetallado() {
                       target="_blank"
                       rel="noopener noreferrer"
                       data-cta-location={`blog_vs_detallado_faq_${idx}_whatsapp`}
-                      style={{ fontSize: "0.75rem", fontWeight: 700, color: "#15803d", background: "#f0fdf4", border: "1px solid #86efac", borderRadius: "9999px", padding: "0.3rem 0.75rem", textDecoration: "none" }}
+                      style={{ fontSize: "0.75rem", fontWeight: 700, color: "#15803d", background: "#f0fdf4", border: "1px solid #86efac", borderRadius: "9999px", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center", textDecoration: "none" }}
                     >
                       💬 Cotizar por WhatsApp
                     </a>
                     <Link
                       href="/reservar"
-                      style={{ fontSize: "0.75rem", fontWeight: 700, color: "#1d4ed8", background: "#eff6ff", border: "1px solid #bfdbfe", borderRadius: "9999px", padding: "0.3rem 0.75rem", textDecoration: "none" }}
+                      style={{ fontSize: "0.75rem", fontWeight: 700, color: "#1d4ed8", background: "#eff6ff", border: "1px solid #bfdbfe", borderRadius: "9999px", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center", textDecoration: "none" }}
                     >
                       📅 Reservar en Línea
                     </Link>
@@ -321,9 +321,9 @@ export default function BlogLavadoProfundoVsDetallado() {
           {/* CTA */}
           <div className="glass-card" style={{ padding: "2rem", marginTop: "3rem", textAlign: "center", border: "2px solid rgba(37,99,235,0.15)" }}>
             <h3 style={{ marginBottom: "1rem" }}>¿Listo para el <span className="gradient-text">nivel profesional</span>?</h3>
-            <p style={{ color: "#475569", marginBottom: "1.5rem" }}>Conoce nuestros planes de detallado con precios y comparativas detalladas (desde $2,400 MXN, y 10% OFF permanente con Membresía).</p>
+            <p style={{ color: "#475569", marginBottom: "1.5rem" }}>Conoce nuestros planes de detallado con precios y comparativas detalladas (desde $2,499 MXN, y 10% OFF permanente con Membresía).</p>
             <div style={{ display: "flex", gap: "0.75rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <Link href="/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz" className="btn-premium">
+              <Link href="/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
                 📋 Ver Planes y Precios
               </Link>
               <a
@@ -331,7 +331,8 @@ export default function BlogLavadoProfundoVsDetallado() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta-location="blog_vs_detallado_bottom_whatsapp"
-                className="btn-outline"
+                className="btn-premium"
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
               >
                 💬 Cotizar por WhatsApp
               </a>
@@ -342,7 +343,7 @@ export default function BlogLavadoProfundoVsDetallado() {
                 rel="noopener noreferrer"
                 data-cta-location="blog_vs_detallado_bottom_brochure"
                 className="btn-outline"
-                style={{ borderColor: "#2563eb", color: "#1d4ed8" }}
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", borderColor: "#2563eb", color: "#1d4ed8" }}
               >
                 📄 Descargar Brochure PDF
               </a>
