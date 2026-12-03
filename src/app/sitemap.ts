@@ -38,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         "mejores-ceras-selladores-mexico",
         "economia-cuidado-automotriz-membresia",
         "lavado-profundo-vs-detallado-automotriz",
+        "detallado-interior-profundo-que-incluye",
     ];
 
     return [
