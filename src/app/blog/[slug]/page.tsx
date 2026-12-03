@@ -20,7 +20,7 @@ const blogContent: Record<string, BlogPostData> = {
         date: "2026-05-07",
         category: "Logística y Operaciones",
         readTime: "9 min",
-        metaDesc: "Detallado móvil con agua purificada por ósmosis inversa y planta eléctrica propia vs lavado convencional en CDMX. Desde $2,400 (-10% Miembros).",
+        metaDesc: "Detallado móvil con agua purificada por ósmosis inversa y planta eléctrica propia vs lavado convencional en CDMX. Desde $2,499 (-10% Miembros).",
         faqs: [
             {
                 q: "¿En qué se diferencia el detallado móvil clínico de Doctor Foam de un lavado a domicilio convencional?",
@@ -68,8 +68,8 @@ El instrumental utilizado (pinceles de cerdas de jabalí, pads de pulido, y micr
 |---|---|---|---|
 | **Suministro de Agua y Luz** | Usa agua dura y luz de tu casa | **100% Autónomo (Ósmosis Inversa + Planta)** | **100% Autónomo + Luz LED CRI 95+** |
 | **Bioseguridad y Microfibras** | Trapos reciclados (riesgo de swirls) | **Microfibras 500 GSM nuevas + Vapor 180°C** | **Descontaminación + Corrección + Ozono** |
-| **Precio Base (Sedán)** | $300 - $600 MXN | **$2,400 MXN** | **$7,499 MXN** |
-| **Precio Miembro (-10% OFF)** | — | **$2,160 MXN** | **$6,749 MXN** |
+| **Precio Base (Sedán)** | $300 - $600 MXN | **$2,499 MXN** | **$7,449 MXN** |
+| **Precio Miembro (-10% OFF)** | — | **$2,249 MXN** | **$6,704 MXN** |
 
 ---
 
@@ -83,7 +83,7 @@ El instrumental utilizado (pinceles de cerdas de jabalí, pads de pulido, y micr
         date: "2026-05-07",
         category: "Innovación Tecnológica",
         readTime: "10 min",
-        metaDesc: "El futuro del blindaje automotriz en CDMX: recubrimiento cerámico 9H ($10,999), grafeno 10H ($14,999) y polímeros auto-regenerables (-10% OFF con Membresía).",
+        metaDesc: "El futuro del blindaje automotriz en CDMX: recubrimiento cerámico 9H ($11,999), grafeno 10H ($17,999) y polímeros auto-regenerables (-10% OFF con Membresía).",
         faqs: [
             {
                 q: "¿Cómo funcionan los polímeros auto-regenerables y recubrimientos nanocerámicos en la pintura automotriz?",
@@ -91,7 +91,7 @@ El instrumental utilizado (pinceles de cerdas de jabalí, pads de pulido, y micr
             },
             {
                 q: "¿Qué protección avanzada a domicilio ofrece Doctor Foam en CDMX?",
-                a: "Ofrecemos corrección óptica de pintura de 2 a 3 etapas con metrología de espesor ultrasónico e iluminación CRI 95+, seguida de blindaje Ceramic Coating 9H ($10,999 MXN, 3 a 5 años de garantía) o Graphene Shield Premium ($14,999 MXN, 5 a 7 años).",
+                a: "Ofrecemos corrección óptica de pintura de 2 a 3 etapas con metrología de espesor ultrasónico e iluminación CRI 95+, seguida de blindaje Ceramic Coating 9H ($11,999 MXN, 3 a 5 años de garantía) o Graphene Shield Premium ($17,999 MXN, 5 a 7 años).",
             },
             {
                 q: "¿Cómo se mantiene un recubrimiento cerámico o polímero de última generación?",
@@ -133,9 +133,9 @@ Al mantener la pintura original de fábrica (Original Equipment Manufacturer - O
 
 | Tecnología de Protección | Dureza / Garantía | Alcance del Paquete a Domicilio | Precio Base | Precio Miembro (-10% OFF) |
 |---|---|---|---|---|
-| **Sellador Cerámico SiO2 (Signature Detail)** | 6 meses de blindaje UV | Corrección 2-3 etapas + Interior 180°C + Motor | **$7,499 MXN** | **$6,749 MXN** |
-| **Ceramic Coating 9H (Nanocerámico)** | Dureza 9H · 3 a 5 años | Corrección + Carrocería + Rines + Cristales | **$10,999 MXN** | **$9,899 MXN** |
-| **Graphene Shield 10H (Nanografeno Térmico)** | Dureza 10H · 5 a 7 años | Corrección Concours + Grafeno + Interiores | **$14,999 MXN** | **$13,499 MXN** |
+| **Sellador Cerámico SiO2 (Signature Detail)** | 6 meses de blindaje UV | Corrección 2-3 etapas + Interior 180°C + Motor | **$7,449 MXN** | **$6,704 MXN** |
+| **Ceramic Coating 9H (Nanocerámico)** | Dureza 9H · 3 a 5 años | Corrección + Carrocería + Rines + Cristales | **$11,999 MXN** | **$10,799 MXN** |
+| **Graphene Shield 10H (Nanografeno Térmico)** | Dureza 10H · 5 a 7 años | Corrección Concours + Grafeno + Interiores | **$17,999 MXN** | **$16,199 MXN** |
 
 ---
 
@@ -145,11 +145,11 @@ Al mantener la pintura original de fábrica (Original Equipment Manufacturer - O
         `
     },
     "desnaturalizacion-termica-180c-fin-extraccion-humeda": {
-        title: "Lavado de Vestiduras Vapor 180°C vs Húmedo ($2,400)",
+        title: "Lavado de Vestiduras Vapor 180°C vs Húmedo ($2,499)",
         date: "2026-05-06",
         category: "Bioseguridad",
         readTime: "10 min",
-        metaDesc: "Lavado de vestiduras y asientos con vapor seco a 180°C vs extracción húmeda: secado <60 min y ozono a domicilio en CDMX ($2,400 | -10% Miembros).",
+        metaDesc: "Lavado de vestiduras y asientos con vapor seco a 180°C vs extracción húmeda: secado <60 min y ozono a domicilio en CDMX ($2,499 | -10% Miembros).",
         faqs: [
             {
                 q: "¿Por qué es mejor lavar los asientos y vestiduras de auto con vapor seco a 180°C que con extracción húmeda?",
@@ -157,11 +157,11 @@ Al mantener la pintura original de fábrica (Original Equipment Manufacturer - O
             },
             {
                 q: "¿Cuánto cuesta el lavado profundo de vestiduras con vapor a 180°C a domicilio en CDMX?",
-                a: "Nuestro paquete Industrial Deep Interior tiene un costo de $2,400 MXN en sedán o SUV de 2 filas ($2,160 MXN con Membresía -10% OFF, IVA incluido). Incluye lavado de asientos, alfombra, cielo, cinturones, desinfección de ductos de aire acondicionado (HVAC) y sanitización con ozono médico.",
+                a: "Nuestro paquete Industrial Deep Interior tiene un costo de $2,499 MXN en sedán o SUV de 2 filas ($2,249 MXN con Membresía -10% OFF, IVA incluido). Incluye lavado de asientos, alfombra, cielo, cinturones, desinfección de ductos de aire acondicionado (HVAC) y sanitización con ozono médico.",
             },
             {
                 q: "¿El paquete Industrial Deep Interior habilita la Membresía de Seguimiento de Doctor Foam?",
-                a: "Sí. Al contratar Industrial Deep Interior ($2,400 MXN) como tu primer servicio profundo, puedes activar nuestra Membresía desde $990 MXN/mes para darle seguimiento periódico a tu vehículo y obtener un 10% de descuento permanente en todos los lavados especializados.",
+                a: "Sí. Al contratar Industrial Deep Interior ($2,499 MXN) como tu primer servicio profundo, puedes activar nuestra Membresía desde $990 MXN/mes para darle seguimiento periódico a tu vehículo y obtener un 10% de descuento permanente en todos los lavados especializados.",
             },
         ],
         content: `
@@ -194,8 +194,8 @@ Los ductos del sistema de aire acondicionado (HVAC) son el pulmón del vehículo
 |---|---|---|---|
 | **Humedad en Espuma** | 40% - 60% (riesgo de hongos) | **5% Vapor Seco (0% saturación)** | **5% Vapor Seco + Ozono Médico** |
 | **Tiempo de Secado** | 12 a 48 horas | **Menos de 60 minutos** | **Listo al entregar (5-6 hrs total)** |
-| **Precio Base (Sedán)** | $800 - $1,500 (sin ozono) | **$2,400 MXN** | **$7,499 MXN** |
-| **Precio Miembro (-10% OFF)** | — | **$2,160 MXN** | **$6,749 MXN** |
+| **Precio Base (Sedán)** | $800 - $1,500 (sin ozono) | **$2,499 MXN** | **$7,449 MXN** |
+| **Precio Miembro (-10% OFF)** | — | **$2,249 MXN** | **$6,704 MXN** |
 
 ---
 
@@ -205,11 +205,11 @@ Los ductos del sistema de aire acondicionado (HVAC) son el pulmón del vehículo
         `
     },
     "mitigacion-grabado-lluvia-acida-autos": {
-        title: "Quitar Lluvia Ácida y Manchas de Agua en CDMX ($7,499)",
+        title: "Quitar Lluvia Ácida y Manchas de Agua en CDMX ($7,449)",
         date: "2026-05-06",
         category: "Defensa Ambiental",
         readTime: "11 min",
-        metaDesc: "Cómo quitar lluvia ácida y manchas de agua en pintura y cristales en CDMX: corrección ($7,499) y cerámico 9H ($10,999 | -10% Miembros).",
+        metaDesc: "Cómo quitar lluvia ácida y manchas de agua en pintura y cristales en CDMX: corrección ($7,449) y cerámico 9H ($11,999 | -10% Miembros).",
         faqs: [
             {
                 q: "¿Cuál es la diferencia entre manchas de agua (water spots) y lluvia ácida en la pintura del auto?",
@@ -217,11 +217,11 @@ Los ductos del sistema de aire acondicionado (HVAC) son el pulmón del vehículo
             },
             {
                 q: "¿Cómo se quitan las marcas de lluvia ácida y gotas secas de la pintura y cristales en CDMX?",
-                a: "Si el depósito es superficial, se remueve con descontaminación química ácida controlada y barra de arcilla; si ya existe grabado en el barniz, realizamos corrección de pintura de 2 etapas en nuestro paquete Signature Detail ($7,499 MXN) y sellamos con recubrimiento cerámico para evitar que se vuelva a incrustar.",
+                a: "Si el depósito es superficial, se remueve con descontaminación química ácida controlada y barra de arcilla; si ya existe grabado en el barniz, realizamos corrección de pintura de 2 etapas en nuestro paquete Signature Detail ($7,449 MXN) y sellamos con recubrimiento cerámico para evitar que se vuelva a incrustar.",
             },
             {
                 q: "¿Cómo protege el recubrimiento cerámico 9H contra la lluvia ácida del Valle de México?",
-                a: "El recubrimiento cerámico SiO2 9H ($10,999 MXN) resiste agentes químicos desde pH 2 hasta pH 13 y eleva el ángulo de contacto del agua a más de 110°, haciendo que las gotas de lluvia ácida resbalen antes de calcinarse bajo el sol.",
+                a: "El recubrimiento cerámico SiO2 9H ($11,999 MXN) resiste agentes químicos desde pH 2 hasta pH 13 y eleva el ángulo de contacto del agua a más de 110°, haciendo que las gotas de lluvia ácida resbalen antes de calcinarse bajo el sol.",
             },
         ],
         content: `
@@ -254,9 +254,9 @@ La protección de vehículos premium en zonas de alta acidez atmosférica requie
 
 | Nivel de Daño en Pintura / Cristales | Tratamiento Doctor Foam a Domicilio | Protección Anti-Lluvia Ácida | Precio Base | Precio Miembro (-10% OFF) |
 |---|---|---|---|---|
-| **Prevención Mensual (Sin Grabado)** | Lavado con Ósmosis Inversa + Sellador Hidrofóbico | Repelencia pH neutro | $1,599 MXN | Seguimiento **$990/mes** |
-| **Manchas de Agua y Grabado Ligero/Medio** | **Signature Detail** (Descontaminación + Corrección 2-3 etapas + Interior 180°C) | Sellador Cerámico SiO2 (6 meses) | **$7,499 MXN** | **$6,749 MXN** |
-| **Grabado Ácido + Blindaje Definitivo** | **Ceramic Coating 9H** (Corrección + Carrocería, Rines y Parabrisas) | Blindaje pH 2-13 (3 a 5 años) | **$10,999 MXN** | **$9,899 MXN** |
+| **Prevención Mensual (Sin Grabado)** | Lavado con Ósmosis Inversa + Sellador Hidrofóbico | Repelencia pH neutro | $1,800 MXN | Seguimiento **$990/mes** |
+| **Manchas de Agua y Grabado Ligero/Medio** | **Signature Detail** (Descontaminación + Corrección 2-3 etapas + Interior 180°C) | Sellador Cerámico SiO2 (6 meses) | **$7,449 MXN** | **$6,704 MXN** |
+| **Grabado Ácido + Blindaje Definitivo** | **Ceramic Coating 9H** (Corrección + Carrocería, Rines y Parabrisas) | Blindaje pH 2-13 (3 a 5 años) | **$11,999 MXN** | **$10,799 MXN** |
 
 ---
 
@@ -270,7 +270,7 @@ La protección de vehículos premium en zonas de alta acidez atmosférica requie
         date: "2026-05-06",
         category: "Ingeniería de Materiales",
         readTime: "9 min",
-        metaDesc: "¿Qué significa 9H en recubrimiento cerámico? Dureza 9H real, 3-5 años de garantía SiO2 y precio a domicilio en CDMX ($10,999 | $9,899 Miembro).",
+        metaDesc: "¿Qué significa 9H en recubrimiento cerámico? Dureza 9H real, 3-5 años de garantía SiO2 y precio a domicilio en CDMX ($11,999 | $10,799 Miembro).",
         faqs: [
             {
                 q: "¿Qué significa 9H en un recubrimiento cerámico para autos?",
@@ -278,11 +278,11 @@ La protección de vehículos premium en zonas de alta acidez atmosférica requie
             },
             {
                 q: "¿Cuál es la diferencia entre recubrimiento cerámico 9H y grafeno 10H?",
-                a: "El recubrimiento cerámico 9H (SiO2 puro) brinda de 3 a 5 años de protección hidrofóbica y brillo cristalino ($10,999 MXN; $9,899 MXN con Membresía -10% en Doctor Foam), mientras que el recubrimiento de grafeno 10H reduce la temperatura superficial del barniz, disminuye las marcas de agua (water spots) y extiende la durabilidad de 5 a 7 años ($14,999 MXN; $13,499 MXN con Membresía -10%).",
+                a: "El recubrimiento cerámico 9H (SiO2 puro) brinda de 3 a 5 años de protección hidrofóbica y brillo cristalino ($11,999 MXN; $10,799 MXN con Membresía -10% en Doctor Foam), mientras que el recubrimiento de grafeno 10H reduce la temperatura superficial del barniz, disminuye las marcas de agua (water spots) y extiende la durabilidad de 5 a 7 años ($17,999 MXN; $16,199 MXN con Membresía -10%).",
             },
             {
                 q: "¿Cuánto cuesta aplicar recubrimiento cerámico 9H a domicilio en CDMX?",
-                a: "El paquete Ceramic Coating 9H de Doctor Foam tiene un precio de $10,999 MXN en sedanes ($9,899 MXN con Membresía -10% OFF), incluye descontaminación férrica y clay bar, corrección de pintura de 2 etapas para eliminar swirls, aplicación en carrocería, rines y cristales con unidad móvil 100% autónoma y garantía por escrito de 3 a 5 años.",
+                a: "El paquete Ceramic Coating 9H de Doctor Foam tiene un precio de $11,999 MXN en sedanes ($10,799 MXN con Membresía -10% OFF), incluye descontaminación férrica y clay bar, corrección de pintura de 2 etapas para eliminar swirls, aplicación en carrocería, rines y cristales con unidad móvil 100% autónoma y garantía por escrito de 3 a 5 años.",
             },
         ],
         content: `
@@ -317,9 +317,9 @@ La verdadera inversión patrimonial se justifica por los siguientes factores med
 | Nivel de Protección | Escala Wolff-Wilborn | Ángulo Hidrofóbico | Resistencia Química | Duración Real | Precio Base (Sedán) | Precio Miembro (-10% OFF) |
 |---|---|---|---|---|---|---|
 | Cera Carnauba Tradicional | Sin grado H | 75° - 85° | Baja (pH 6 - 8) | 3 a 6 semanas | No recomendada | — |
-| Signature Detail + Sellador SiO2 | 7H Polimérico | 100°+ | Media-Alta (pH 4 - 11) | 6 meses | $7,499 MXN | **$6,749 MXN** |
-| Ceramic Coating 9H (SiO2 Puro) | 9H Certificado | 110°+ | Extrema (pH 2 - 13) | 3 a 5 años | $10,999 MXN | **$9,899 MXN** |
-| Graphene Shield 10H | 10H Nanografeno | 115° - 120° | Extrema + Anti-Water Spots | 5 a 7 años | $14,999 MXN | **$13,499 MXN** |
+| Signature Detail + Sellador SiO2 | 7H Polimérico | 100°+ | Media-Alta (pH 4 - 11) | 6 meses | $7,449 MXN | **$6,704 MXN** |
+| Ceramic Coating 9H (SiO2 Puro) | 9H Certificado | 110°+ | Extrema (pH 2 - 13) | 3 a 5 años | $11,999 MXN | **$10,799 MXN** |
+| Graphene Shield 10H | 10H Nanografeno | 115° - 120° | Extrema + Anti-Water Spots | 5 a 7 años | $17,999 MXN | **$16,199 MXN** |
 
 ---
 
@@ -337,11 +337,11 @@ La verdadera inversión patrimonial se justifica por los siguientes factores med
         faqs: [
             {
                 q: "¿Cuánto incrementa el valor de reventa de un auto un detallado automotriz profesional en CDMX?",
-                a: "Una intervención de restauración estética como nuestro paquete Signature Detail ($7,499 MXN, que incluye corrección de pintura de 2-3 etapas, sellador cerámico y vapor a 180°C en interiores) puede incrementar o retener entre $16,000 y $35,000 MXN en la valuación de reventa al eliminar penalizaciones por pintura opaca o vestiduras desgastadas.",
+                a: "Una intervención de restauración estética como nuestro paquete Signature Detail ($7,449 MXN, que incluye corrección de pintura de 2-3 etapas, sellador cerámico y vapor a 180°C en interiores) puede incrementar o retener entre $16,000 y $35,000 MXN en la valuación de reventa al eliminar penalizaciones por pintura opaca o vestiduras desgastadas.",
             },
             {
                 q: "¿Qué paquete de Doctor Foam se recomienda antes de vender un auto seminuevo o de lujo?",
-                a: "Recomendamos Signature Detail ($7,499 MXN) para restaurar tanto la pintura exterior como la cabina completa en una sola sesión de 4 horas a domicilio, o Industrial Deep Interior ($2,400 MXN) si el exterior ya está en buen estado y solo requieres dejar asientos, alfombra y olor como nuevos.",
+                a: "Recomendamos Signature Detail ($7,449 MXN) para restaurar tanto la pintura exterior como la cabina completa en una sola sesión de 4 horas a domicilio, o Industrial Deep Interior ($2,499 MXN) si el exterior ya está en buen estado y solo requieres dejar asientos, alfombra y olor como nuevos.",
             },
             {
                 q: "¿Cómo mantener el valor de reventa de mi auto todo el año sin llevarlo al taller?",
@@ -361,15 +361,15 @@ En términos de tasación, un vehículo con estrés oxidativo visible sufre una 
 
 Para **incrementar el valor de reventa de un auto de lujo en CDMX**, la intervención técnica debe evaluarse bajo un modelo de Análisis de Punto de Equilibrio (*Break-even Analysis*).
 
-*   **Asignación de Capital (Inversión):** Una intervención clínica de restauración (**Industrial Deep Interior** por **$2,400 MXN** o **Signature Detail Completo** por **$7,499 MXN**; **$2,160 / $6,749 MXN** con Membresía -10%) restaura tanto cabina como pintura en una sola visita a domicilio.
+*   **Asignación de Capital (Inversión):** Una intervención clínica de restauración (**Industrial Deep Interior** por **$2,499 MXN** o **Signature Detail Completo** por **$7,449 MXN**; **$2,249 / $6,704 MXN** con Membresía -10%) restaura tanto cabina como pintura en una sola visita a domicilio.
 *   **Recuperación y Plusvalía (Retorno):** La restauración de la integridad óptica y la protección hidrofóbica mitigan las penalizaciones de tasación. Datos agregados de transacciones de vehículos premium demuestran que esta intervención genera una retención o incremento de valor en la reventa de **$16,000 a $35,000 MXN**.
 *   **TIR (Tasa Interna de Retorno):** Esta asimetría matemática produce un **ROI superior al 400%**. Es decir, por cada peso inyectado en la estabilización estética del activo, el mercado devuelve un múltiplo de cuatro al momento de la transacción.
 
 | Paquete de Restauración Patrimonial | Inversión Regular | Precio Miembro (-10% OFF) | Plusvalía Estimada en Reventa |
 |---|---|---|---|
-| **Industrial Deep Interior (Vapor 180°C + Ozono)** | $2,400 MXN | **$2,160 MXN** | +$8,000 a $15,000 MXN |
-| **Signature Detail (Corrección Swirls + Interior + Motor)** | $7,499 MXN | **$6,749 MXN** | +$18,000 a $30,000 MXN |
-| **Ceramic Coating 9H (Blindaje 3-5 Años)** | $10,999 MXN | **$9,899 MXN** | +$25,000 a $35,000 MXN |
+| **Industrial Deep Interior (Vapor 180°C + Ozono)** | $2,499 MXN | **$2,249 MXN** | +$8,000 a $15,000 MXN |
+| **Signature Detail (Corrección Swirls + Interior + Motor)** | $7,449 MXN | **$6,704 MXN** | +$18,000 a $30,000 MXN |
+| **Ceramic Coating 9H (Blindaje 3-5 Años)** | $11,999 MXN | **$10,799 MXN** | +$25,000 a $35,000 MXN |
 
 ## El "Efecto Halo" Cognitivo en la Negociación
 
@@ -389,7 +389,7 @@ Cuando un vehículo presenta un acristalamiento impecable y una limpieza quirúr
         date: "2026-05-05",
         category: "Protección",
         readTime: "9 min",
-        metaDesc: "Coating y acabado cerámico para autos en México: cerámico automotriz 9H ($10,999) vs Grafeno 10H ($14,999) a domicilio en CDMX (-10% Miembros).",
+        metaDesc: "Coating y acabado cerámico para autos en México: cerámico automotriz 9H ($11,999) vs Grafeno 10H ($17,999) a domicilio en CDMX (-10% Miembros).",
         faqs: [
             {
                 q: "¿Qué es el recubrimiento cerámico para autos (coating cerámico automotriz)?",
@@ -397,7 +397,7 @@ Cuando un vehículo presenta un acristalamiento impecable y una limpieza quirúr
             },
             {
                 q: "¿Cuánto cuesta el recubrimiento cerámico y coating cerámico para autos en México (CDMX)?",
-                a: "En Doctor Foam México, el tratamiento cerámico profesional a domicilio comienza desde $7,499 MXN ($6,749 con Membresía -10%) con sellador cerámico en el paquete Signature Detail, $10,999 MXN ($9,899 Miembro) para Ceramic Coating 9H (3 a 5 años de garantía) y $14,999 MXN ($13,499 Miembro) para Graphene Shield Premium (5 a 7 años).",
+                a: "En Doctor Foam México, el tratamiento cerámico profesional a domicilio comienza desde $7,449 MXN ($6,704 con Membresía -10%) con sellador cerámico en el paquete Signature Detail, $11,999 MXN ($10,799 Miembro) para Ceramic Coating 9H (3 a 5 años de garantía) y $17,999 MXN ($16,199 Miembro) para Graphene Shield Premium (5 a 7 años).",
             },
             {
                 q: "¿Existe el recubrimiento cerámico para interiores de auto (piel, plásticos y pantallas)?",
@@ -417,9 +417,9 @@ A diferencia de las ceras carnaubas o selladores sintéticos tradicionales que s
 
 | Paquete Cerámico a Domicilio (CDMX) | Duración Real | Precio Regular | Precio Miembro (-10% OFF) |
 |---|---|---|---|
-| **Signature Detail + Sellador SiO2** | 6 meses (+ Interior 180°C) | $7,499 MXN | **$6,749 MXN** |
-| **Ceramic Coating 9H (Carrocería + Rines + Vidrios)** | 3 a 5 años (con certificado) | $10,999 MXN | **$9,899 MXN** |
-| **Graphene Shield 10H (Nanografeno Térmico)** | 5 a 7 años (máximo blindaje) | $14,999 MXN | **$13,499 MXN** |
+| **Signature Detail + Sellador SiO2** | 6 meses (+ Interior 180°C) | $7,449 MXN | **$6,704 MXN** |
+| **Ceramic Coating 9H (Carrocería + Rines + Vidrios)** | 3 a 5 años (con certificado) | $11,999 MXN | **$10,799 MXN** |
+| **Graphene Shield 10H (Nanografeno Térmico)** | 5 a 7 años (máximo blindaje) | $17,999 MXN | **$16,199 MXN** |
 
 ## Tipos de Recubrimiento Cerámico para Carro
 
@@ -431,13 +431,13 @@ A diferencia de las ceras carnaubas o selladores sintéticos tradicionales que s
 
 ### 2. Acabado Cerámico Profesional 9H (SiO2)
 - **Duración**: 3 - 5 años
-- **Precio**: $10,999 MXN ($9,899 MXN con Membresía -10% · servicio completo a domicilio con corrección de pintura)
+- **Precio**: $11,999 MXN ($10,799 MXN con Membresía -10% · servicio completo a domicilio con corrección de pintura)
 - **Dificultad**: Requiere técnicos certificados IDA e iluminación de inspección
 - **Resultado**: Efecto espejo profundo, repelencia al agua y blindaje contra lluvia ácida
 
 ### 3. Cerámico de Grafeno (Nueva Generación 10H)
 - **Duración**: 5 - 7 años
-- **Precio**: $14,999 MXN ($13,499 MXN con Membresía -10% · paquete completo con corrección multi-etapa)
+- **Precio**: $17,999 MXN ($16,199 MXN con Membresía -10% · paquete completo con corrección multi-etapa)
 - **Dificultad**: Especialista en nanotecnología automotriz
 - **Resultado**: Menor retención de calor, máxima resistencia a manchas de agua (*water spots*) y brillo extremo
 
@@ -473,10 +473,10 @@ En Doctor Foam llevamos un laboratorio móvil con agua purificada y planta propi
 
 | Servicio a Domicilio (Agua y Luz Propia) | Duración | Precio Base (Sedán / SUV 2 filas) | Precio Miembro (-10% OFF) |
 |----------|----------|-------------------|-------------------|
-| **Industrial Deep Interior + Hidratación Pieles** | 6 meses | $2,400 MXN | **$2,160 MXN** |
-| **Signature Detail + Sellador Cerámico SiO2** | 6 meses (con corrección 2-3 etapas + interior 180°C) | $7,499 MXN | **$6,749 MXN** |
-| **Ceramic Coating 9H (Carrocería + Rines + Vidrios)** | 3 a 5 años (con certificado escrito) | $10,999 MXN | **$9,899 MXN** |
-| **Graphene Shield 10H (Exterior + Rines + Interiores)** | 5 a 7 años (máximo blindaje térmico) | $14,999 MXN | **$13,499 MXN** |
+| **Industrial Deep Interior + Hidratación Pieles** | 6 meses | $2,499 MXN | **$2,249 MXN** |
+| **Signature Detail + Sellador Cerámico SiO2** | 6 meses (con corrección 2-3 etapas + interior 180°C) | $7,449 MXN | **$6,704 MXN** |
+| **Ceramic Coating 9H (Carrocería + Rines + Vidrios)** | 3 a 5 años (con certificado escrito) | $11,999 MXN | **$10,799 MXN** |
+| **Graphene Shield 10H (Exterior + Rines + Interiores)** | 5 a 7 años (máximo blindaje térmico) | $17,999 MXN | **$16,199 MXN** |
 
 *Precios base para sedán y SUV de 2 filas (IVA incluido y facturación CFDI). Pick Ups y SUV de 3 filas +15%. Al realizar tu primer servicio profundo, habilitas la [Membresía de Seguimiento ($990/mes)](/membresia-doctor-foam) con 10% de descuento permanente.*
 
@@ -490,7 +490,7 @@ En Doctor Foam llevamos un laboratorio móvil con agua purificada y planta propi
         date: "2026-02-10",
         category: "Cuidado",
         readTime: "6 min",
-        metaDesc: "Evita los 5 errores que rayan la pintura de tu auto de lujo. Lavado clínico a domicilio con agua purificada, corrección ($7,499) y Membresía ($990/mes).",
+        metaDesc: "Evita los 5 errores que rayan la pintura de tu auto de lujo. Lavado clínico a domicilio con agua purificada, corrección ($7,449) y Membresía ($990/mes).",
         faqs: [
             {
                 q: "¿Por qué los autolavados de rodillos y el lavado con una sola cubeta rayan la pintura del auto?",
@@ -498,7 +498,7 @@ En Doctor Foam llevamos un laboratorio móvil con agua purificada y planta propi
             },
             {
                 q: "¿Qué pasa si mi auto ya tiene swirls o marcas de agua por lavados incorrectos?",
-                a: "Podemos eliminarlos de raíz a domicilio con nuestro paquete Signature Detail ($7,499 MXN), que incluye descontaminación férrica, corrección de pintura en 2 a 3 etapas para restaurar el 85-95% del brillo original y sellador cerámico.",
+                a: "Podemos eliminarlos de raíz a domicilio con nuestro paquete Signature Detail ($7,449 MXN), que incluye descontaminación férrica, corrección de pintura en 2 a 3 etapas para restaurar el 85-95% del brillo original y sellador cerámico.",
             },
             {
                 q: "¿Cómo evitar que vuelvan a rayar mi auto al lavarlo cada semana?",
@@ -542,8 +542,8 @@ Un auto recién lavado queda completamente expuesto a los rayos UV, lluvia ácid
 |---|---|---|---|
 | **Agua y Shampoo** | Agua dura de red + detergente alcalino | **Ósmosis Inversa + Shampoo pH Neutro** | **Descontaminación Férrica + Clay Bar** |
 | **Secado e Interior** | Franela reciclada + aspirado superficial | **Microfibra 500 GSM nueva + Vapor 180°C** | **Corrección 2-3 Etapas + SiO2 9H (3-5 años)** |
-| **Precio Base (Sedán)** | $150 - $350 MXN (genera swirls) | **$2,400 MXN** (Habilita Membresía $990/mes) | **$10,999 MXN** (Signature Detail: $7,499) |
-| **Precio Miembro (-10% OFF)** | — | **$2,160 MXN** | **$9,899 MXN** (Signature: **$6,749 MXN**) |
+| **Precio Base (Sedán)** | $150 - $350 MXN (genera swirls) | **$2,499 MXN** (Habilita Membresía $990/mes) | **$11,999 MXN** (Signature Detail: $7,449) |
+| **Precio Miembro (-10% OFF)** | — | **$2,249 MXN** | **$10,799 MXN** (Signature: **$6,704 MXN**) |
 
 ---
 
@@ -551,15 +551,15 @@ Un auto recién lavado queda completamente expuesto a los rayos UV, lluvia ácid
     `,
     },
     "detallado-interior-profundo-que-incluye": {
-        title: "Interior Profundo y Detallado de Interiores ($2,400)",
+        title: "Interior Profundo y Detallado de Interiores ($2,499)",
         date: "2026-05-06",
         category: "Servicios",
         readTime: "7 min",
-        metaDesc: "Interior profundo de auto a domicilio en CDMX ($2,400 | $2,160 Miembro). Vapor seco 180°C, piel, vestiduras y ozono. Secado <60 min.",
+        metaDesc: "Interior profundo de auto a domicilio en CDMX ($2,499 | $2,249 Miembro). Vapor seco 180°C, piel, vestiduras y ozono. Secado <60 min.",
         faqs: [
             {
                 q: "¿Qué incluye el detallado de interiores y lavado profundo de vestiduras a domicilio de Doctor Foam?",
-                a: "Nuestro paquete Industrial Deep Interior ($2,400 MXN en sedán/SUV de 2 filas y $2,760 MXN en Pick Up/SUV de 3 filas; $2,160 MXN con Membresía -10%) incluye los 8 pasos clínicos: aspirado industrial de alta succión, lavado de asientos, alfombra y cielo con vapor seco a 180°C, acondicionamiento de piel Nappa, limpieza de ductos de aire acondicionado y sanitización con ozono médico.",
+                a: "Nuestro paquete Industrial Deep Interior ($2,499 MXN en sedán/SUV de 2 filas y $2,874 MXN en Pick Up/SUV de 3 filas; $2,249 MXN con Membresía -10%) incluye los 8 pasos clínicos: aspirado industrial de alta succión, lavado de asientos, alfombra y cielo con vapor seco a 180°C, acondicionamiento de piel Nappa, limpieza de ductos de aire acondicionado y sanitización con ozono médico.",
             },
             {
                 q: "¿En cuánto tiempo se secan los asientos después del detallado de interiores con vapor a 180°C?",
@@ -567,7 +567,7 @@ Un auto recién lavado queda completamente expuesto a los rayos UV, lluvia ácid
             },
             {
                 q: "¿Cómo activo la Membresía Doctor Foam ($990/mes) después de mi detallado interior profundo?",
-                a: "Al contratar Industrial Deep Interior ($2,400 MXN) como tu primer servicio profundo, habilitas automáticamente el acceso a nuestra Membresía de Seguimiento ($990 MXN/mes sedán / $1,160 MXN/mes SUV) y obtienes un 10% de descuento permanente en todos los paquetes especializados.",
+                a: "Al contratar Industrial Deep Interior ($2,499 MXN) como tu primer servicio profundo, habilitas automáticamente el acceso a nuestra Membresía de Seguimiento ($990 MXN/mes sedán / $1,160 MXN/mes SUV) y obtienes un 10% de descuento permanente en todos los paquetes especializados.",
             },
         ],
         content: `
@@ -577,8 +577,8 @@ Una "limpieza interior" típica de autolavado solo aspira superficialmente y apl
 
 | Paquete Interior a Domicilio (Agua y Luz Propia) | Tiempo y Secado | Precio Regular | Precio Miembro (-10% OFF) |
 |---|---|---|---|
-| **Industrial Deep Interior (Vapor 180°C + Ozono)** | 3-4 hrs · **Seco en <60 min** | **$2,400 MXN** | **$2,160 MXN** |
-| **Signature Detail (Interior 180°C + Pulido + Motor)** | 5-6 hrs · Restauración Total | **$7,499 MXN** | **$6,749 MXN** |
+| **Industrial Deep Interior (Vapor 180°C + Ozono)** | 3-4 hrs · **Seco en <60 min** | **$2,499 MXN** | **$2,249 MXN** |
+| **Signature Detail (Interior 180°C + Pulido + Motor)** | 5-6 hrs · Restauración Total | **$7,449 MXN** | **$6,704 MXN** |
 
 ## Los 8 Pasos de Nuestro Detallado de Interiores e Interior Profundo a Domicilio
 
@@ -610,9 +610,9 @@ Para quienes buscan una restauración integral, también realizamos **limpieza d
 
 | Tipo de Vehículo | Foam Maintenance (Mantenimiento) | Industrial Deep Interior (Vapor 180°C + Ozono) | Signature Detail (Interior 180°C + Corrección Exterior + Motor) |
 |---|---|---|---|
-| **Sedán / SUV 2 filas** | $1,599 MXN | **$2,400 MXN** | **$7,499 MXN** |
-| **Pick Up / SUV 3 filas** | $1,839 MXN | **$2,760 MXN** | **$8,624 MXN** |
-| **Con Membresía (-10% OFF)** | Seguimiento desde $990/mes | **$2,160 MXN** (Sedán) | **$6,749 MXN** (Sedán) |
+| **Sedán / SUV 2 filas** | $1,800 MXN | **$2,499 MXN** | **$7,449 MXN** |
+| **Pick Up / SUV 3 filas** | $1,839 MXN | **$2,874 MXN** | **$8,624 MXN** |
+| **Con Membresía (-10% OFF)** | Seguimiento desde $990/mes | **$2,249 MXN** (Sedán) | **$6,704 MXN** (Sedán) |
 
 ---
 
@@ -628,7 +628,7 @@ const defaultContent: Record<string, BlogPostData> = {
         date: "2026-05-05",
         category: "Corrección",
         readTime: "9 min",
-        metaDesc: "¿Swirls en la pintura y micro rayones? Eliminamos 85-95% de swirls a domicilio en CDMX con luz LED CRI 95+ ($7,499 | $6,749 Miembro).",
+        metaDesc: "¿Swirls en la pintura y micro rayones? Eliminamos 85-95% de swirls a domicilio en CDMX con luz LED CRI 95+ ($7,449 | $6,704 Miembro).",
         faqs: [
             {
                 q: "¿Qué son los swirls (micro swirls) en la pintura de un auto?",
@@ -640,15 +640,15 @@ const defaultContent: Record<string, BlogPostData> = {
             },
             {
                 q: "¿Cuánto cuesta eliminar los swirls y pulir un auto a domicilio en CDMX?",
-                a: "En Doctor Foam México realizamos corrección de pintura y eliminación de swirls a domicilio con iluminación de inspección LED CRI 95+ y planta propia desde $7,499 MXN en el paquete Signature Detail (incluye detallado interior con vapor a 180°C y sellador cerámico de 6 meses), o $10,999 MXN con blindaje Ceramic Coating 9H por 3 a 5 años.",
+                a: "En Doctor Foam México realizamos corrección de pintura y eliminación de swirls a domicilio con iluminación de inspección LED CRI 95+ y planta propia desde $7,449 MXN en el paquete Signature Detail (incluye detallado interior con vapor a 180°C y sellador cerámico de 6 meses), o $11,999 MXN con blindaje Ceramic Coating 9H por 3 a 5 años.",
             },
         ],
-        content: `## ¿Qué son los Swirls en la Pintura de tu Auto (Swirls Qué Es)?\n\nLos **swirls en la pintura** (también buscados como **swirls auto**, **micro swirls**, marcas de remolino o telarañas ópticas) son **micro rayones** (*microrayones*) grabados en la capa transparente (*clear coat* o barniz) de la pintura automotriz. Aunque a simple vista parecen círculos concéntricos, en realidad son miles de micro-incisiones rectas y multidireccionales que refractan la luz del sol o las lámparas LED formando un halo circular alrededor del reflejo.\n\nTanto en pinturas oscuras (negro obsidiana, azul marino, gris grafito) como en **autos blancos o plateados** bajo luz directa, los **swirls y microrayones** apagan la profundidad del color y restan hasta un 15% del valor estético de reventa.\n\n| Nivel Anti-Swirls a Domicilio (CDMX) | Eliminación Garantizada | Precio Base | Precio Miembro (-10% OFF) |\n|---|---|---|---|\n| **Signature Detail (Corrección 2-3 Etapas + Interior 180°C)** | **85% - 95% de swirls** | $7,499 MXN | **$6,749 MXN** |\n| **Ceramic Coating 9H (Corrección + Blindaje 3-5 Años)** | **95% - 99% + SiO2 9H** | $10,999 MXN | **$9,899 MXN** |\n\n## Las 4 Causas Principales de los Micro Rayones y Swirls en CDMX\n\n1. **Lavado con cubeta única o franela ("viene-viene")**: El polvo volcánico y sílice del Valle de México tiene dureza Mohs 7. Frotarlo con un trapo húmedo equivale a pasar una lija fina sobre el barniz.\n2. **Rodillos de autolavado automático**: Las cerdas sintéticas acumulan lodo y arena de cientos de vehículos previos, golpeando la laca a altas revoluciones y generando **micro swirls** instantáneos.\n3. **Secado con gamuzas sintéticas o toallas de algodón**: Sin lubricación polimérica ni microfibra de 500+ GSM, el secado arrastra partículas abrasivas sobre los paneles horizontales (cofre, toldo y cajuela).\n4. **Pulido amateur con borla de lana**: Genera hologramas térmicos ("charolazos") y adelgaza peligrosamente el barniz original OEM.\n\n## Cómo Quitar Micro Rayones y Swirls del Auto de Forma Definitiva (Niveles de Corrección)\n\nLas ceras comerciales y "renovadores de pintura" de supermercado solo rellenan temporalmente los **micro rayones** con aceites siliconados que desaparecen al segundo lavado. La única solución real y permanente es la **nivelación micrométrica del barniz mediante corrección de pintura profesional**:\n\n### 1. Corrección en 1 Etapa (One-Step Polish / Realce Óptico)\nCombinación de compuesto de corte medio-fino con pad de espuma de celda reticulada usando pulidora roto-orbital de doble acción (DA). Elimina entre **60% y 75%** de los **swirls en el auto** y devuelve el brillo profundo en vehículos seminuevos.\n\n### 2. Corrección en 2 Etapas (Corte + Refinado — Signature Detail)\nPrimera etapa de corte pesado para nivelar **microrayones** profundos y marcas de lluvia ácida, seguida de una etapa de refinado óptico con pad suave para restaurar un acabado espejo libre de hologramas (**85% a 95% de corrección garantizada**).\n\n### 3. Corrección en 3 Etapas (Grado Concours / Show Car + Cerámico 9H)\nMedición ultrasónica de espesor de pintura panel por panel, corte quirúrgico, pulido intermedio y *jeweling* de ultra-alto brillo, culminando con blindaje nanocerámico SiO2 9H (**95% a 99% de perfección óptica**).\n\n## Tabla Comparativa de Corrección de Pintura y Eliminación de Swirls en CDMX\n\n| Servicio Doctor Foam | Eliminación de Swirls y Micro Rayones | Tiempo | Protección Incluida | Precio Base | Precio Miembro (-10% OFF) |\n|---|---|---|---|---|---|\n| **Foam Maintenance (Lavado Clínico Anti-Swirl)** | Prevención (0% abrasión nueva) | 1.5 - 2 hrs | Polímero hidrofóbico | $1,599 MXN | Seguimiento $990/mes |\n| **Signature Detail (Corrección + Interior 180°C + Motor)** | 85% - 95% de swirls y microrayones | 4 - 6 hrs | Sellador Cerámico 6 meses | $7,499 MXN | **$6,749 MXN** |\n| **Ceramic Coating 9H (Corrección + Blindaje SiO2)** | 95% - 99% + blindaje cristalino | 6 - 8 hrs | Cerámico 9H (3 a 5 años) | $10,999 MXN | **$9,899 MXN** |\n| **Graphene Shield 10H (Corrección + Nanografeno)** | 95% - 99% + blindaje térmico 10H | 8 - 10 hrs | Grafeno 10H (5 a 7 años) | $14,999 MXN | **$13,499 MXN** |\n\n## ¿Cómo Evitar que los Swirls y Microrayones Regresen?\n\nUna vez corregida la pintura con nuestro servicio de [Lavado Profundo y Detallado de Vehículos en CDMX](/lavado-profundo-vehiculos-cdmx), la clave para mantener el acabado espejo intacto es blindar el barniz con nuestros [paquetes de detallado automotriz y recubrimiento cerámico](/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz) y activar nuestra [Membresía Doctor Foam ($990/mes + 10% de descuento permanente)](/membresia-doctor-foam) mediante [lavado recurrente a domicilio con método de dos cubetas y agua purificada](/lavado-recurrente-autos-domicilio) o en tu oficina con nuestro servicio de [lavado de autos en estacionamiento corporativo sin escurrimientos](/lavado-autos-estacionamiento-corporativo).\n\n---\n\n*Descubre el verdadero color y reflejo espejo de tu auto sin salir de casa. [Agenda una evaluación y corrección de pintura a domicilio en CDMX](/reservar).*`,
+        content: `## ¿Qué son los Swirls en la Pintura de tu Auto (Swirls Qué Es)?\n\nLos **swirls en la pintura** (también buscados como **swirls auto**, **micro swirls**, marcas de remolino o telarañas ópticas) son **micro rayones** (*microrayones*) grabados en la capa transparente (*clear coat* o barniz) de la pintura automotriz. Aunque a simple vista parecen círculos concéntricos, en realidad son miles de micro-incisiones rectas y multidireccionales que refractan la luz del sol o las lámparas LED formando un halo circular alrededor del reflejo.\n\nTanto en pinturas oscuras (negro obsidiana, azul marino, gris grafito) como en **autos blancos o plateados** bajo luz directa, los **swirls y microrayones** apagan la profundidad del color y restan hasta un 15% del valor estético de reventa.\n\n| Nivel Anti-Swirls a Domicilio (CDMX) | Eliminación Garantizada | Precio Base | Precio Miembro (-10% OFF) |\n|---|---|---|---|\n| **Signature Detail (Corrección 2-3 Etapas + Interior 180°C)** | **85% - 95% de swirls** | $7,449 MXN | **$6,704 MXN** |\n| **Ceramic Coating 9H (Corrección + Blindaje 3-5 Años)** | **95% - 99% + SiO2 9H** | $11,999 MXN | **$10,799 MXN** |\n\n## Las 4 Causas Principales de los Micro Rayones y Swirls en CDMX\n\n1. **Lavado con cubeta única o franela ("viene-viene")**: El polvo volcánico y sílice del Valle de México tiene dureza Mohs 7. Frotarlo con un trapo húmedo equivale a pasar una lija fina sobre el barniz.\n2. **Rodillos de autolavado automático**: Las cerdas sintéticas acumulan lodo y arena de cientos de vehículos previos, golpeando la laca a altas revoluciones y generando **micro swirls** instantáneos.\n3. **Secado con gamuzas sintéticas o toallas de algodón**: Sin lubricación polimérica ni microfibra de 500+ GSM, el secado arrastra partículas abrasivas sobre los paneles horizontales (cofre, toldo y cajuela).\n4. **Pulido amateur con borla de lana**: Genera hologramas térmicos ("charolazos") y adelgaza peligrosamente el barniz original OEM.\n\n## Cómo Quitar Micro Rayones y Swirls del Auto de Forma Definitiva (Niveles de Corrección)\n\nLas ceras comerciales y "renovadores de pintura" de supermercado solo rellenan temporalmente los **micro rayones** con aceites siliconados que desaparecen al segundo lavado. La única solución real y permanente es la **nivelación micrométrica del barniz mediante corrección de pintura profesional**:\n\n### 1. Corrección en 1 Etapa (One-Step Polish / Realce Óptico)\nCombinación de compuesto de corte medio-fino con pad de espuma de celda reticulada usando pulidora roto-orbital de doble acción (DA). Elimina entre **60% y 75%** de los **swirls en el auto** y devuelve el brillo profundo en vehículos seminuevos.\n\n### 2. Corrección en 2 Etapas (Corte + Refinado — Signature Detail)\nPrimera etapa de corte pesado para nivelar **microrayones** profundos y marcas de lluvia ácida, seguida de una etapa de refinado óptico con pad suave para restaurar un acabado espejo libre de hologramas (**85% a 95% de corrección garantizada**).\n\n### 3. Corrección en 3 Etapas (Grado Concours / Show Car + Cerámico 9H)\nMedición ultrasónica de espesor de pintura panel por panel, corte quirúrgico, pulido intermedio y *jeweling* de ultra-alto brillo, culminando con blindaje nanocerámico SiO2 9H (**95% a 99% de perfección óptica**).\n\n## Tabla Comparativa de Corrección de Pintura y Eliminación de Swirls en CDMX\n\n| Servicio Doctor Foam | Eliminación de Swirls y Micro Rayones | Tiempo | Protección Incluida | Precio Base | Precio Miembro (-10% OFF) |\n|---|---|---|---|---|---|\n| **Foam Maintenance (Lavado Clínico Anti-Swirl)** | Prevención (0% abrasión nueva) | 1.5 - 2 hrs | Polímero hidrofóbico | $1,800 MXN | Seguimiento $990/mes |\n| **Signature Detail (Corrección + Interior 180°C + Motor)** | 85% - 95% de swirls y microrayones | 4 - 6 hrs | Sellador Cerámico 6 meses | $7,449 MXN | **$6,704 MXN** |\n| **Ceramic Coating 9H (Corrección + Blindaje SiO2)** | 95% - 99% + blindaje cristalino | 6 - 8 hrs | Cerámico 9H (3 a 5 años) | $11,999 MXN | **$10,799 MXN** |\n| **Graphene Shield 10H (Corrección + Nanografeno)** | 95% - 99% + blindaje térmico 10H | 8 - 10 hrs | Grafeno 10H (5 a 7 años) | $17,999 MXN | **$16,199 MXN** |\n\n## ¿Cómo Evitar que los Swirls y Microrayones Regresen?\n\nUna vez corregida la pintura con nuestro servicio de [Lavado Profundo y Detallado de Vehículos en CDMX](/lavado-profundo-vehiculos-cdmx), la clave para mantener el acabado espejo intacto es blindar el barniz con nuestros [paquetes de detallado automotriz y recubrimiento cerámico](/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz) y activar nuestra [Membresía Doctor Foam ($990/mes + 10% de descuento permanente)](/membresia-doctor-foam) mediante [lavado recurrente a domicilio con método de dos cubetas y agua purificada](/lavado-recurrente-autos-domicilio) o en tu oficina con nuestro servicio de [lavado de autos en estacionamiento corporativo sin escurrimientos](/lavado-autos-estacionamiento-corporativo).\n\n---\n\n*Descubre el verdadero color y reflejo espejo de tu auto sin salir de casa. [Agenda una evaluación y corrección de pintura a domicilio en CDMX](/reservar).*`,
     },
     "por-que-detallado-domicilio-mejor": {
         title: "Detallado Automotriz a Domicilio vs Taller CDMX",
         date: "2026-01-20", category: "Tendencias", readTime: "5 min",
-        metaDesc: "Ventajas del detallado automotriz a domicilio vs taller en CDMX: unidad autónoma con agua purificada y luz propia. Desde $2,400 MXN (-10% con Membresía).",
+        metaDesc: "Ventajas del detallado automotriz a domicilio vs taller en CDMX: unidad autónoma con agua purificada y luz propia. Desde $2,499 MXN (-10% con Membresía).",
         faqs:
             [
                 {
@@ -664,17 +664,17 @@ const defaultContent: Record<string, BlogPostData> = {
                     a: "Únicamente el espacio de estacionamiento donde se encuentra tu vehículo. Nuestras unidades móviles son 100% autónomas y llevan su propio tanque de agua filtrada y generador eléctrico silencioso.",
                 },
             ],
-        content: `## La Revolución del Detallado Móvil\n\nEl servicio a domicilio no es solo conveniencia — es una experiencia superior en todos los sentidos.\n\n## 5 Razones por las que el Domicilio Gana\n\n### 1. Tu Tiempo Vale Oro\nNo pierdes 2-4 horas llevando y recogiendo tu auto.\n\n### 2. Supervisión Total\nPuedes ver todo el proceso desde tu ventana.\n\n### 3. Atención 1 a 1\nEn un taller manejan 5-10 autos. A domicilio, tu auto es el único.\n\n### 4. Sin Riesgo de Daños en Traslado\nCero riesgo de golpes en estacionamientos de talleres.\n\n### 5. Equipo Profesional Sin Compromisos\nEn Doctor Foam nuestras unidades móviles cargan el mismo equipo que los mejores talleres del mundo.\n\n## Comparativa: Taller Físico vs. Unidad Móvil Doctor Foam a Domicilio\n\n| Factor de Decisión | Taller Físico Tradicional | Industrial Deep Interior a Domicilio | Signature Detail + Cerámico a Domicilio |\n|---|---|---|---|\n| **Traslados y Tiempo** | Pierdes medio día + riesgo de traslado | **Cero traslados (3-4 hrs en tu cochera)** | **Cero traslados (5-6 hrs en tu cochera)** |\n| **Suministro y Seguridad** | Vehículo sin tu supervisión | **100% Autónomo (Agua RO + Planta Propia)** | **100% Autónomo + Luz LED CRI 95+** |\n| **Precio Base (Sedán)** | $3,000 - $9,500 MXN | **$2,400 MXN** | **$7,499 MXN** (Cerámico 9H: $10,999) |\n| **Precio Miembro (-10% OFF)** | — | **$2,160 MXN** | **$6,749 MXN** (Cerámico 9H: **$9,899**) |\n\n---\n\n*Experimenta la diferencia. [Agenda con Doctor Foam](/reservar).*`,
+        content: `## La Revolución del Detallado Móvil\n\nEl servicio a domicilio no es solo conveniencia — es una experiencia superior en todos los sentidos.\n\n## 5 Razones por las que el Domicilio Gana\n\n### 1. Tu Tiempo Vale Oro\nNo pierdes 2-4 horas llevando y recogiendo tu auto.\n\n### 2. Supervisión Total\nPuedes ver todo el proceso desde tu ventana.\n\n### 3. Atención 1 a 1\nEn un taller manejan 5-10 autos. A domicilio, tu auto es el único.\n\n### 4. Sin Riesgo de Daños en Traslado\nCero riesgo de golpes en estacionamientos de talleres.\n\n### 5. Equipo Profesional Sin Compromisos\nEn Doctor Foam nuestras unidades móviles cargan el mismo equipo que los mejores talleres del mundo.\n\n## Comparativa: Taller Físico vs. Unidad Móvil Doctor Foam a Domicilio\n\n| Factor de Decisión | Taller Físico Tradicional | Industrial Deep Interior a Domicilio | Signature Detail + Cerámico a Domicilio |\n|---|---|---|---|\n| **Traslados y Tiempo** | Pierdes medio día + riesgo de traslado | **Cero traslados (3-4 hrs en tu cochera)** | **Cero traslados (5-6 hrs en tu cochera)** |\n| **Suministro y Seguridad** | Vehículo sin tu supervisión | **100% Autónomo (Agua RO + Planta Propia)** | **100% Autónomo + Luz LED CRI 95+** |\n| **Precio Base (Sedán)** | $3,000 - $9,500 MXN | **$2,499 MXN** | **$7,449 MXN** (Cerámico 9H: $11,999) |\n| **Precio Miembro (-10% OFF)** | — | **$2,249 MXN** | **$6,704 MXN** (Cerámico 9H: **$10,799**) |\n\n---\n\n*Experimenta la diferencia. [Agenda con Doctor Foam](/reservar).*`,
     },
     "mejores-ceras-selladores-mexico": {
         title: "Ceras vs Selladores vs Cerámico 9H en México (2026)",
         date: "2026-01-15", category: "Productos", readTime: "10 min",
-        metaDesc: "Comparativa de ceras carnauba, selladores cerámicos ($7,499) y recubrimiento cerámico 9H ($10,999 | -10% Miembros) en México por Doctor Foam.",
+        metaDesc: "Comparativa de ceras carnauba, selladores cerámicos ($7,449) y recubrimiento cerámico 9H ($11,999 | -10% Miembros) en México por Doctor Foam.",
         faqs:
             [
                 {
                     q: "¿Qué dura más en el clima de la CDMX: una cera carnauba, un sellador sintético o un recubrimiento cerámico?",
-                    a: "Una cera carnauba dura de 1 a 3 meses y se degrada a más de 80°C; un sellador cerámico profesional (incluido en nuestro paquete Signature Detail de $7,499 MXN) protege durante 6 meses, mientras que el blindaje Ceramic Coating 9H ($10,999 MXN) protege de 3 a 5 años contra rayos UV y lluvia ácida.",
+                    a: "Una cera carnauba dura de 1 a 3 meses y se degrada a más de 80°C; un sellador cerámico profesional (incluido en nuestro paquete Signature Detail de $7,449 MXN) protege durante 6 meses, mientras que el blindaje Ceramic Coating 9H ($11,999 MXN) protege de 3 a 5 años contra rayos UV y lluvia ácida.",
                 },
                 {
                     q: "¿Conviene aplicar cera o sellador cerámico sin descontaminar ni pulir antes la pintura?",
@@ -685,7 +685,7 @@ const defaultContent: Record<string, BlogPostData> = {
                     a: "Tras tu primer servicio profundo o aplicación cerámica, puedes activar la Membresía Doctor Foam ($990 MXN/mes) con lavado de mantenimiento pH neutro a domicilio y 10% de descuento permanente en todos los paquetes especializados.",
                 },
             ],
-        content: `## Ceras Carnauba\n\n### Collinite 845\n- **Duración**: 3-4 meses\n- **Precio**: ~$600 MXN\n- **Brillo**: Excelente\n\n### Meguiar's Gold Class\n- **Duración**: 1-2 meses\n- **Precio**: ~$350 MXN\n- **Brillo**: Muy bueno\n\n## Selladores Sintéticos\n\n### Jescar Power Lock Plus\n- **Duración**: 6 meses\n- **Precio**: ~$800 MXN\n- **Protección**: Excelente\n\n### Menzerna Power Lock\n- **Duración**: 4-6 meses\n- **Precio**: ~$700 MXN\n- **Protección**: Muy buena\n\n## Cerámicos Spray\n\n### CarPro Reload\n- **Duración**: 3-4 meses\n- **Precio**: ~$500 MXN\n- **Facilidad**: Muy fácil\n\n## Tabla Comparativa: Cera Carnauba vs. Sellador SiO2 vs. Blindaje Cerámico 9H / 10H\n\n| Protección Automotriz | Duración Real en CDMX | Resistencia Térmica y UV | Precio Base Doctor Foam | Precio Miembro (-10% OFF) |\n|---|---|---|---|---|\n| **Cera Carnauba Tradicional** | 1 a 3 meses | Baja (se degrada a >80°C) | Incluido en Mantenimiento ($1,599) | Seguimiento **$990/mes** |\n| **Sellador Cerámico SiO2 (Signature Detail)** | 6 meses | Alta + Corrección 2-3 Etapas + Interior 180°C | **$7,499 MXN** | **$6,749 MXN** |\n| **Ceramic Coating 9H (SiO2 Profesional)** | 3 a 5 años | Extrema (pH 2-13, >700°C) | **$10,999 MXN** | **$9,899 MXN** |\n| **Graphene Shield 10H (Nanografeno)** | 5 a 7 años | Máxima disipación térmica anti-water spots | **$14,999 MXN** | **$13,499 MXN** |\n\n---\n\n*¿Quieres protección profesional? Nuestros recubrimientos cerámicos duran años, no meses. [Cotiza aquí](/reservar).*`,
+        content: `## Ceras Carnauba\n\n### Collinite 845\n- **Duración**: 3-4 meses\n- **Precio**: ~$600 MXN\n- **Brillo**: Excelente\n\n### Meguiar's Gold Class\n- **Duración**: 1-2 meses\n- **Precio**: ~$350 MXN\n- **Brillo**: Muy bueno\n\n## Selladores Sintéticos\n\n### Jescar Power Lock Plus\n- **Duración**: 6 meses\n- **Precio**: ~$800 MXN\n- **Protección**: Excelente\n\n### Menzerna Power Lock\n- **Duración**: 4-6 meses\n- **Precio**: ~$700 MXN\n- **Protección**: Muy buena\n\n## Cerámicos Spray\n\n### CarPro Reload\n- **Duración**: 3-4 meses\n- **Precio**: ~$500 MXN\n- **Facilidad**: Muy fácil\n\n## Tabla Comparativa: Cera Carnauba vs. Sellador SiO2 vs. Blindaje Cerámico 9H / 10H\n\n| Protección Automotriz | Duración Real en CDMX | Resistencia Térmica y UV | Precio Base Doctor Foam | Precio Miembro (-10% OFF) |\n|---|---|---|---|---|\n| **Cera Carnauba Tradicional** | 1 a 3 meses | Baja (se degrada a >80°C) | Incluido en Mantenimiento ($1,800) | Seguimiento **$990/mes** |\n| **Sellador Cerámico SiO2 (Signature Detail)** | 6 meses | Alta + Corrección 2-3 Etapas + Interior 180°C | **$7,449 MXN** | **$6,704 MXN** |\n| **Ceramic Coating 9H (SiO2 Profesional)** | 3 a 5 años | Extrema (pH 2-13, >700°C) | **$11,999 MXN** | **$10,799 MXN** |\n| **Graphene Shield 10H (Nanografeno)** | 5 a 7 años | Máxima disipación térmica anti-water spots | **$17,999 MXN** | **$16,199 MXN** |\n\n---\n\n*¿Quieres protección profesional? Nuestros recubrimientos cerámicos duran años, no meses. [Cotiza aquí](/reservar).*`,
     },
 };
 
@@ -720,14 +720,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 function getTopicHeroOffer(slug: string, title: string) {
     if (slug.includes("ceramico") || slug.includes("ceras") || slug.includes("polimeros")) {
         return {
-            headline: "🛡️ Blindaje Cerámico 9H ($10,999 | $9,899 Miembro) y Grafeno 10H a Domicilio",
+            headline: "🛡️ Blindaje Cerámico 9H ($11,999 | $10,799 Miembro) y Grafeno 10H a Domicilio",
             subline: "Unidad 100% autónoma (agua purificada + luz LED CRI 95+) · Carrocería, rines y cristales con garantía escrita de 3 a 7 años.",
             primaryWaLabel: "💬 Cotizar Cerámico 9H",
             primaryWaText: `Hola Doctor Foam, estoy leyendo "${title}" y quiero cotizar Recubrimiento Cerámico 9H / Grafeno 10H a domicilio para mi auto.`,
             bookingHref: "/reservar?paquete=ceramic-coating",
             bookingLabel: "📅 Reservar Cerámico",
             pills: [
-                { label: "🚗 Mi auto es Sedán / Coupé 💬", msg: `Hola Doctor Foam, tengo un Sedán / Coupé y quiero cotizar blindaje Cerámico 9H ($10,999) a domicilio en CDMX.` },
+                { label: "🚗 Mi auto es Sedán / Coupé 💬", msg: `Hola Doctor Foam, tengo un Sedán / Coupé y quiero cotizar blindaje Cerámico 9H ($11,999) a domicilio en CDMX.` },
                 { label: "🚙 Mi auto es SUV 2 Filas 💬", msg: `Hola Doctor Foam, tengo una SUV de 2 filas y quiero cotizar blindaje Cerámico 9H / Grafeno 10H a domicilio.` },
                 { label: "🛻 Pick Up / SUV 3 Filas 💬", msg: `Hola Doctor Foam, tengo una Pick Up / SUV de 3 filas y quiero cotizar recubrimiento cerámico a domicilio.` },
             ],
@@ -735,14 +735,14 @@ function getTopicHeroOffer(slug: string, title: string) {
     }
     if (slug.includes("swirls") || slug.includes("lluvia-acida") || slug.includes("errores")) {
         return {
-            headline: "💎 Eliminación de 85–95% de Swirls + Interior 180°C: $7,499 ($6,749 Miembro)",
+            headline: "💎 Eliminación de 85–95% de Swirls + Interior 180°C: $7,449 ($6,704 Miembro)",
             subline: "Corrección óptica de 2–3 etapas en tu cochera + sellador cerámico SiO2 de 6 meses (agua purificada y luz propia).",
             primaryWaLabel: "💬 Cotizar Pulido / Swirls",
             primaryWaText: `Hola Doctor Foam, estoy leyendo "${title}" y quiero cotizar eliminación de swirls y corrección de pintura a domicilio.`,
             bookingHref: "/reservar?paquete=signature-detail",
             bookingLabel: "📅 Reservar Corrección",
             pills: [
-                { label: "🖤 Pintura Oscura / Negra 💬", msg: `Hola Doctor Foam, mi auto es de pintura oscura con swirls/rayones y quiero cotizar Signature Detail ($7,499) a domicilio.` },
+                { label: "🖤 Pintura Oscura / Negra 💬", msg: `Hola Doctor Foam, mi auto es de pintura oscura con swirls/rayones y quiero cotizar Signature Detail ($7,449) a domicilio.` },
                 { label: "🚙 Cotizar Sedán o SUV 💬", msg: `Hola Doctor Foam, quiero cotizar eliminación de swirls y manchas de agua a domicilio en CDMX.` },
                 { label: "📸 Enviar foto de mi pintura 💬", msg: `Hola Doctor Foam, les comparto foto de la pintura de mi auto para que me recomienden corrección de swirls o cerámico 9H.` },
             ],
@@ -750,21 +750,21 @@ function getTopicHeroOffer(slug: string, title: string) {
     }
     if (slug.includes("interior") || slug.includes("180c")) {
         return {
-            headline: "♨️ Lavado Interior Profundo Vapor 180°C + Ozono: $2,400 ($2,160 Miembro)",
+            headline: "♨️ Lavado Interior Profundo Vapor 180°C + Ozono: $2,499 ($2,249 Miembro)",
             subline: "Seco en menos de 60 minutos · Esterilización de piel Nappa, tela, alfombra y ductos A/C sin mojar espuma.",
-            primaryWaLabel: "💬 Cotizar Interior $2,400",
-            primaryWaText: `Hola Doctor Foam, estoy leyendo "${title}" y quiero cotizar el Lavado Interior Profundo con vapor a 180°C ($2,400) a domicilio.`,
+            primaryWaLabel: "💬 Cotizar Interior $2,499",
+            primaryWaText: `Hola Doctor Foam, estoy leyendo "${title}" y quiero cotizar el Lavado Interior Profundo con vapor a 180°C ($2,499) a domicilio.`,
             bookingHref: "/reservar?paquete=deep-interior",
             bookingLabel: "📅 Reservar Interior",
             pills: [
-                { label: "🪑 Asientos de Piel / Cuero 💬", msg: `Hola Doctor Foam, mi auto tiene asientos de piel y quiero cotizar el Interior Profundo a 180°C ($2,400) a domicilio.` },
+                { label: "🪑 Asientos de Piel / Cuero 💬", msg: `Hola Doctor Foam, mi auto tiene asientos de piel y quiero cotizar el Interior Profundo a 180°C ($2,499) a domicilio.` },
                 { label: "🧼 Vestiduras de Tela / Manchas 💬", msg: `Hola Doctor Foam, mi auto tiene asientos de tela con manchas y quiero cotizar lavado profundo con vapor a 180°C.` },
                 { label: "🌬️ Eliminar Olor / Mascotas 💬", msg: `Hola Doctor Foam, necesito sanitización interior con vapor 180°C y ozono médico a domicilio.` },
             ],
         };
     }
     return {
-        headline: "⚡ Detallado Clínico a Domicilio con Agua Purificada y Luz Propia (Desde $2,400)",
+        headline: "⚡ Detallado Clínico a Domicilio con Agua Purificada y Luz Propia (Desde $2,499)",
         subline: "Polanco, Lomas, Santa Fe, Bosques, Interlomas, Huixquilucan y Pedregal · Membresía $990/mes (+10% OFF fijo).",
         primaryWaLabel: "💬 Cotizar por WhatsApp",
         primaryWaText: `Hola Doctor Foam, leí su guía "${title}" y me gustaría cotizar un servicio a domicilio para mi auto.`,
@@ -1022,38 +1022,38 @@ export default async function BlogPost({ params }: PageProps) {
                                 {
                                     name: "Industrial Deep Interior",
                                     slug: "deep-interior",
-                                    price: "$2,400 MXN",
-                                    memberPrice: "$2,160 MXN con Membresía (-10%)",
+                                    price: "$2,499 MXN",
+                                    memberPrice: "$2,249 MXN con Membresía (-10%)",
                                     desc: "Lavado profundo de vestiduras, alfombra y cielo con vapor seco a 180°C + Ozono médico.",
-                                    waMsg: `Hola Doctor Foam, leí "${post.title}" y quiero agendar el paquete Industrial Deep Interior ($2,400 MXN) a domicilio`,
+                                    waMsg: `Hola Doctor Foam, leí "${post.title}" y quiero agendar el paquete Industrial Deep Interior ($2,499 MXN) a domicilio`,
                                     ctaId: `blog_${slug}_mid_deep_interior`,
                                 },
                                 {
                                     name: "Signature Detail (Corrección + Interior)",
                                     slug: "signature-detail",
-                                    price: "$7,499 MXN",
-                                    memberPrice: "$6,749 MXN con Membresía (-10%)",
+                                    price: "$7,449 MXN",
+                                    memberPrice: "$6,704 MXN con Membresía (-10%)",
                                     desc: "Eliminación de 85-95% de swirls (2-3 etapas), sellador cerámico 6 meses + interior a 180°C.",
-                                    waMsg: `Hola Doctor Foam, leí "${post.title}" y quiero cotizar el paquete Signature Detail ($7,499 MXN, corrección de swirls + interior) a domicilio`,
+                                    waMsg: `Hola Doctor Foam, leí "${post.title}" y quiero cotizar el paquete Signature Detail ($7,449 MXN, corrección de swirls + interior) a domicilio`,
                                     ctaId: `blog_${slug}_mid_signature_detail`,
                                     featured: true,
                                 },
                                 {
                                     name: "Ceramic Coating 9H (3-5 Años)",
                                     slug: "ceramic-coating",
-                                    price: "$10,999 MXN",
-                                    memberPrice: "$9,899 MXN con Membresía (-10%)",
+                                    price: "$11,999 MXN",
+                                    memberPrice: "$10,799 MXN con Membresía (-10%)",
                                     desc: "Corrección óptica + blindaje nanocerámico SiO2 9H en carrocería, rines y cristales (3-5 años).",
-                                    waMsg: `Hola Doctor Foam, leí "${post.title}" y quiero cotizar el blindaje Ceramic Coating 9H ($10,999 MXN) a domicilio`,
+                                    waMsg: `Hola Doctor Foam, leí "${post.title}" y quiero cotizar el blindaje Ceramic Coating 9H ($11,999 MXN) a domicilio`,
                                     ctaId: `blog_${slug}_mid_ceramic_9h`,
                                 },
                                 {
                                     name: "Graphene Shield 10H (5-7 Años)",
                                     slug: "graphene-upgrade",
-                                    price: "$14,999 MXN",
-                                    memberPrice: "$13,499 MXN con Membresía (-10%)",
+                                    price: "$17,999 MXN",
+                                    memberPrice: "$16,199 MXN con Membresía (-10%)",
                                     desc: "Máxima disipación térmica, anti-water spots y blindaje en carrocería, rines, cristales e interiores.",
-                                    waMsg: `Hola Doctor Foam, leí "${post.title}" y quiero cotizar el blindaje Graphene Shield 10H ($14,999 MXN) a domicilio`,
+                                    waMsg: `Hola Doctor Foam, leí "${post.title}" y quiero cotizar el blindaje Graphene Shield 10H ($17,999 MXN) a domicilio`,
                                     ctaId: `blog_${slug}_mid_graphene_10h`,
                                 },
                             ].map((pkg, idx) => (
