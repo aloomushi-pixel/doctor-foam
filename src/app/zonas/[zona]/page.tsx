@@ -268,7 +268,7 @@ export default async function ZonePage({ params }: PageProps) {
         },
         {
             q: `¿Cuáles son los precios de lavado profundo y detallado automotriz a domicilio en ${z.name}?`,
-            a: `En ${z.name} ofrecemos la Membresía de Lavado Recurrente desde $990 MXN/mes, el lavado profundo de vestiduras con vapor a 180°C (Industrial Deep Interior) desde $2,400 MXN, corrección de pintura Signature Detail desde $7,499 MXN y blindaje Ceramic Coating 9H desde $10,999 MXN (IVA incluido y facturación CFDI).`,
+            a: `En ${z.name} ofrecemos la Membresía de Lavado Recurrente desde $990 MXN/mes, el lavado profundo de vestiduras con vapor a 180°C (Industrial Deep Interior) desde $2,499 MXN, corrección de pintura Signature Detail desde $7,449 MXN y blindaje Ceramic Coating 9H desde $11,999 MXN (IVA incluido y facturación CFDI).`,
         },
     ];
 
@@ -381,7 +381,7 @@ export default async function ZonePage({ params }: PageProps) {
                             }}
                         >
                             <div style={{ fontWeight: 800, color: "#15803d", marginBottom: "0.25rem" }}>
-                                💰 Interior Vapor 180°C $2,400 ($2,160 Miembro) · Detailing Completo $7,499 · Membresía $990/mes (+10% OFF fijo)
+                                💰 Interior Vapor 180°C $2,499 ($2,249 Miembro) · Detailing Completo $7,449 · Membresía $990/mes (+10% OFF fijo)
                             </div>
                             <div style={{ fontSize: "0.71rem", color: "#334155", fontWeight: 600, marginBottom: "0.35rem" }}>
                                 ✅ Acceso con registro QR en caseta · Factura CFDI · Concierge ES / EN / FR
@@ -431,9 +431,9 @@ export default async function ZonePage({ params }: PageProps) {
                             </div>
                             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(215px, 1fr))", gap: "0.75rem" }}>
                                 {[
-                                    { name: "Industrial Deep Interior", slug: "deep-interior", price: "$2,400 MXN", memberPrice: "Miembro (-10%): $2,160 MXN", suvPrice: "SUV: $2,680 MXN", desc: "Vestiduras, vapor 180°C, piel y ozono (3-4 hrs)", badge: "Paso 1 · Más Solicitado" },
-                                    { name: "Signature Detail", slug: "signature-detail", price: "$7,499 MXN", memberPrice: "Miembro (-10%): $6,749 MXN", suvPrice: "Corrección + Interior", desc: "Corrección pintura 95% swirls + Interior (5-6 hrs)", badge: "Renovación Total" },
-                                    { name: "Ceramic Coating 9H", slug: "ceramic-coating", price: "$10,999 MXN", memberPrice: "Miembro (-10%): $9,899 MXN", suvPrice: "Blindaje SiO2 9H", desc: "Protección 3-5 años + Corrección óptica (8-10 hrs)", badge: "3-5 Años Garantía" },
+                                    { name: "Industrial Deep Interior", slug: "deep-interior", price: "$2,499 MXN", memberPrice: "Miembro (-10%): $2,249 MXN", suvPrice: "SUV: $2,680 MXN", desc: "Vestiduras, vapor 180°C, piel y ozono (3-4 hrs)", badge: "Paso 1 · Más Solicitado" },
+                                    { name: "Signature Detail", slug: "signature-detail", price: "$7,449 MXN", memberPrice: "Miembro (-10%): $6,704 MXN", suvPrice: "Corrección + Interior", desc: "Corrección pintura 95% swirls + Interior (5-6 hrs)", badge: "Renovación Total" },
+                                    { name: "Ceramic Coating 9H", slug: "ceramic-coating", price: "$11,999 MXN", memberPrice: "Miembro (-10%): $10,799 MXN", suvPrice: "Blindaje SiO2 9H", desc: "Protección 3-5 años + Corrección óptica (8-10 hrs)", badge: "3-5 Años Garantía" },
                                     { name: "Membresía de Seguimiento", slug: "deep-interior", price: "$990 / mes", memberPrice: "Activa 10% OFF permanente", suvPrice: "SUV: $1,160 / mes", desc: "Se activa tras tu 1er lavado profundo (+10% OFF fijo)", badge: "Paso 2 · Seguimiento" },
                                 ].map((pkg, idx) => (
                                     <div key={idx} style={{ background: "#ffffff", border: "1px solid #e2e8f0", borderRadius: "0.75rem", padding: "0.9rem 1rem", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
@@ -651,9 +651,9 @@ export default async function ZonePage({ params }: PageProps) {
                         <div className="services-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))" }}>
                             {[
                                 { icon: "🧽", title: "Lavado Recurrente", price: "Desde $990/mes", member: "+10% OFF en paquetes", desc: "Seguimiento periódico post-lavado profundo con método 2 cubetas", href: "/lavado-recurrente-autos-domicilio", slug: "membership-sedan" },
-                                { icon: "🪑", title: "Industrial Deep Interior", price: "$2,400 MXN", member: "$2,160 Miembro (-10%)", desc: "Lavado de vestiduras, vapor a 180°C, pieles y ozono", href: "/lavado-profundo-vehiculos-cdmx", slug: "deep-interior" },
-                                { icon: "💎", title: "Signature Detail + Motor", price: "$7,499 MXN", member: "$6,749 Miembro (-10%)", desc: "Corrección de pintura (95% swirls) + interior + motor", href: "/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz", slug: "signature-detail" },
-                                { icon: "🛡️", title: "Ceramic Coating 9H", price: "$10,999 MXN", member: "$9,899 Miembro (-10%)", desc: "Blindaje cerámico de 3 a 5 años con certificado", href: "/lavado-profundo-vehiculos-cdmx/diferencias-servicios-detallado", slug: "ceramic-coating" },
+                                { icon: "🪑", title: "Industrial Deep Interior", price: "$2,499 MXN", member: "$2,249 Miembro (-10%)", desc: "Lavado de vestiduras, vapor a 180°C, pieles y ozono", href: "/lavado-profundo-vehiculos-cdmx", slug: "deep-interior" },
+                                { icon: "💎", title: "Signature Detail + Motor", price: "$7,449 MXN", member: "$6,704 Miembro (-10%)", desc: "Corrección de pintura (95% swirls) + interior + motor", href: "/lavado-profundo-vehiculos-cdmx/paquetes-detallado-automotriz", slug: "signature-detail" },
+                                { icon: "🛡️", title: "Ceramic Coating 9H", price: "$11,999 MXN", member: "$10,799 Miembro (-10%)", desc: "Blindaje cerámico de 3 a 5 años con certificado", href: "/lavado-profundo-vehiculos-cdmx/diferencias-servicios-detallado", slug: "ceramic-coating" },
                             ].map((s, i) => (
                                 <div key={i} className="glass-card" style={{ padding: "1.4rem", textAlign: "center", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
                                     <div>
@@ -845,7 +845,7 @@ export default async function ZonePage({ params }: PageProps) {
                                     ¿Listo para detallar tu auto sin salir de casa u oficina en {z.name}?
                                 </div>
                                 <div style={{ fontSize: "0.82rem", color: "#475569", marginTop: "0.2rem" }}>
-                                    Recuerda: al contratar tu primer Lavado Profundo desde $2,400 MXN habilitas la Membresía de Seguimiento ($990/mes + 10% OFF permanente).
+                                    Recuerda: al contratar tu primer Lavado Profundo desde $2,499 MXN habilitas la Membresía de Seguimiento ($990/mes + 10% OFF permanente).
                                 </div>
                             </div>
                             <div style={{ display: "flex", gap: "0.6rem", flexWrap: "wrap", alignItems: "center" }}>
