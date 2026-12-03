@@ -121,9 +121,9 @@ export default function BlogEconomiaCuidado() {
 
             <h2 style={{ marginTop: "2.5rem", marginBottom: "1rem", fontSize: "1.4rem" }}>Membresía vs. Lavados Esporádicos: Los Números y Cómo Empieza a Operar</h2>
             <div className="glass-card" style={{ padding: "1.5rem", marginBottom: "1.5rem", border: "1.5px solid rgba(37,99,235,0.22)" }}>
-              <p style={{ marginBottom: "0.65rem" }}><strong style={{ color: "#0f172a" }}>❌ Sin membresía:</strong> 4 lavados/mes × $600 = $2,400/mes + daño acumulado por micro-rayones (swirls) en pintura.</p>
-              <p style={{ marginBottom: "0.65rem" }}><strong style={{ color: "#1d4ed8" }}>✅ Paso 1 (Requisito Inicial):</strong> Contratar primero un servicio de <Link href="/lavado-profundo-vehiculos-cdmx" style={{ color: "#2563eb", textDecoration: "underline" }}>Lavado Profundo</Link> (desde $2,400 MXN con vapor seco a 180°C y ozono) para restaurar tu vehículo al estándar clínico Doctor Foam.</p>
-              <p style={{ marginBottom: "0.65rem" }}><strong style={{ color: "#15803d" }}>✅ Paso 2 (Membresía de Seguimiento):</strong> Desde <strong>$990/mes (Sedán)</strong> o <strong>$1,160/mes (SUV / Multi-Auto)</strong>. Le da seguimiento preventivo continuo a tu primer servicio y te otorga la ventaja real: <strong>10% de descuento permanente en todos los lavados más especializados</strong> (Industrial Deep Interior a $2,160, Signature Detail a $6,749 y Ceramic Coating 9H a $9,899).</p>
+              <p style={{ marginBottom: "0.65rem" }}><strong style={{ color: "#0f172a" }}>❌ Sin membresía:</strong> 4 lavados/mes × $600 = $2,499/mes + daño acumulado por micro-rayones (swirls) en pintura.</p>
+              <p style={{ marginBottom: "0.65rem" }}><strong style={{ color: "#1d4ed8" }}>✅ Paso 1 (Requisito Inicial):</strong> Contratar primero un servicio de <Link href="/lavado-profundo-vehiculos-cdmx" style={{ color: "#2563eb", textDecoration: "underline" }}>Lavado Profundo</Link> (desde $2,499 MXN con vapor seco a 180°C y ozono) para restaurar tu vehículo al estándar clínico Doctor Foam.</p>
+              <p style={{ marginBottom: "0.65rem" }}><strong style={{ color: "#15803d" }}>✅ Paso 2 (Membresía de Seguimiento):</strong> Desde <strong>$990/mes (Sedán)</strong> o <strong>$1,160/mes (SUV / Multi-Auto)</strong>. Le da seguimiento preventivo continuo a tu primer servicio y te otorga la ventaja real: <strong>10% de descuento permanente en todos los lavados más especializados</strong> (Industrial Deep Interior a $2,249, Signature Detail a $6,704 y Ceramic Coating 9H a $10,799).</p>
               <p style={{ color: "#16a34a", fontWeight: 700, marginBottom: "0.9rem" }}>💰 Ahorro anual estimado: ~$14,880 MXN + preservación de hasta +20% en el valor de reventa</p>
               <div style={{ display: "flex", gap: "0.65rem", flexWrap: "wrap" }}>
                 <a
@@ -142,7 +142,7 @@ export default function BlogEconomiaCuidado() {
                   className="btn-outline"
                   style={{ padding: "0.5rem 1rem", fontSize: "0.82rem" }}
                 >
-                  📅 Agendar Paso 1 ($2,400)
+                  📅 Agendar Paso 1 ($2,499)
                 </Link>
                 <a
                   href="/brochure-doctor-foam.pdf"
@@ -172,33 +172,33 @@ export default function BlogEconomiaCuidado() {
                 <tbody>
                   <tr style={{ borderBottom: "1px solid #e2e8f0" }}>
                     <td style={{ padding: "0.7rem 0.9rem", fontWeight: 700, color: "#0f172a" }}>Industrial Deep Interior (Vapor 180°C + Ozono)</td>
-                    <td style={{ padding: "0.7rem 0.9rem" }}>$2,400 MXN</td>
-                    <td style={{ padding: "0.7rem 0.9rem", fontWeight: 800, color: "#15803d" }}>$2,160 MXN</td>
+                    <td style={{ padding: "0.7rem 0.9rem" }}>$2,499 MXN</td>
+                    <td style={{ padding: "0.7rem 0.9rem", fontWeight: 800, color: "#15803d" }}>$2,249 MXN</td>
                     <td style={{ padding: "0.7rem 0.9rem", fontWeight: 700, color: "#1d4ed8" }}>-$240 MXN</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid #e2e8f0", background: "#f8fafc" }}>
                     <td style={{ padding: "0.7rem 0.9rem", fontWeight: 700, color: "#0f172a" }}>Signature Detail (Interior 180°C + Pulido + Motor)</td>
-                    <td style={{ padding: "0.7rem 0.9rem" }}>$7,499 MXN</td>
-                    <td style={{ padding: "0.7rem 0.9rem", fontWeight: 800, color: "#15803d" }}>$6,749 MXN</td>
+                    <td style={{ padding: "0.7rem 0.9rem" }}>$7,449 MXN</td>
+                    <td style={{ padding: "0.7rem 0.9rem", fontWeight: 800, color: "#15803d" }}>$6,704 MXN</td>
                     <td style={{ padding: "0.7rem 0.9rem", fontWeight: 700, color: "#1d4ed8" }}>-$750 MXN</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid #e2e8f0" }}>
                     <td style={{ padding: "0.7rem 0.9rem", fontWeight: 700, color: "#0f172a" }}>Ceramic Coating 9H (Blindaje 3 a 5 años)</td>
-                    <td style={{ padding: "0.7rem 0.9rem" }}>$10,999 MXN</td>
-                    <td style={{ padding: "0.7rem 0.9rem", fontWeight: 800, color: "#15803d" }}>$9,899 MXN</td>
+                    <td style={{ padding: "0.7rem 0.9rem" }}>$11,999 MXN</td>
+                    <td style={{ padding: "0.7rem 0.9rem", fontWeight: 800, color: "#15803d" }}>$10,799 MXN</td>
                     <td style={{ padding: "0.7rem 0.9rem", fontWeight: 700, color: "#1d4ed8" }}>-$1,100 MXN</td>
                   </tr>
                   <tr>
                     <td style={{ padding: "0.7rem 0.9rem", fontWeight: 700, color: "#0f172a" }}>Graphene Shield 10H (Blindaje 5 a 7 años)</td>
-                    <td style={{ padding: "0.7rem 0.9rem" }}>$14,999 MXN</td>
-                    <td style={{ padding: "0.7rem 0.9rem", fontWeight: 800, color: "#15803d" }}>$13,499 MXN</td>
+                    <td style={{ padding: "0.7rem 0.9rem" }}>$17,999 MXN</td>
+                    <td style={{ padding: "0.7rem 0.9rem", fontWeight: 800, color: "#15803d" }}>$16,199 MXN</td>
                     <td style={{ padding: "0.7rem 0.9rem", fontWeight: 700, color: "#1d4ed8" }}>-$1,500 MXN</td>
                   </tr>
                 </tbody>
               </table>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "0.65rem", padding: "0.75rem 1rem", background: "linear-gradient(135deg,#eff6ff 0%,#f0fdf4 100%)", borderTop: "1px solid #bfdbfe" }}>
                 <span style={{ fontSize: "0.8rem", color: "#1e293b", fontWeight: 700 }}>
-                  💡 Contrata tu 1er Lavado Profundo ($2,400) y desbloquea la Membresía ($990/mes) con -10% permanente
+                  💡 Contrata tu 1er Lavado Profundo ($2,499) y desbloquea la Membresía ($990/mes) con -10% permanente
                 </span>
                 <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
                   <a

@@ -214,11 +214,11 @@ export default function LavadoRecurrentePage() {
                   {
                     badge: "Paso 1 · Requisito Inicial",
                     name: "Industrial Deep Interior",
-                    price: "$2,400 MXN",
+                    price: "$2,499 MXN",
                     sub: "Habilita tu Membresía (-10% OFF)",
                     desc: "Vapor seco 180°C en vestiduras, alfombra, cielo y ozono médico (3-4 hrs).",
                     slug: "deep-interior",
-                    waText: "Hola Doctor Foam, estoy en Lavado Recurrente y quiero agendar mi Paso 1 (Industrial Deep Interior $2,400 MXN) para activar mi membresía",
+                    waText: "Hola Doctor Foam, estoy en Lavado Recurrente y quiero agendar mi Paso 1 (Industrial Deep Interior $2,499 MXN) para activar mi membresía",
                   },
                   {
                     badge: "Paso 2 · Plan Sedán",

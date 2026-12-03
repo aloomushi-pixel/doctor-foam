@@ -5,11 +5,11 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Lavado Profundo e Interiores Vapor 180°C | Doctor Foam",
   description:
-    "Lavado profundo de vehículos, vestiduras y detallado de interiores a domicilio en CDMX con vapor seco a 180°C y ozono ($2,400 MXN | -10% OFF con Membresía).",
+    "Lavado profundo de vehículos, vestiduras y detallado de interiores a domicilio en CDMX con vapor seco a 180°C y ozono ($2,499 MXN | -10% OFF con Membresía).",
   alternates: { canonical: "https://drfoam.com.mx/lavado-profundo-vehiculos-cdmx" },
   openGraph: {
     title: "Lavado Profundo de Vehículos y Detallado de Interiores CDMX | Doctor Foam",
-    description: "Detallado y restauración completa a domicilio con vapor a 180°C, corrección de pintura y recubrimiento cerámico 9H desde $2,400 MXN.",
+    description: "Detallado y restauración completa a domicilio con vapor a 180°C, corrección de pintura y recubrimiento cerámico 9H desde $2,499 MXN.",
   },
 };
 
@@ -18,8 +18,8 @@ const services = [
     icon: "♨️",
     name: "Industrial Deep Interior",
     slug: "deep-interior",
-    price: "$2,400",
-    memberPrice: "$2,160 MXN con Membresía (-10%)",
+    price: "$2,499",
+    memberPrice: "$2,249 MXN con Membresía (-10%)",
     tagline: "Restauración e interior profundo completo",
     highlights: ["Vapor seco 180°C", "Extracción profunda de manchas", "Hidratación de pieles", "Sanitización con ozono"],
     desc: "Tu interior absorbe todo: polvo, bacterias, ácaros, derrames invisibles. Nuestro vapor seco industrial a 180°C penetra cada fibra del tapizado y elimina lo que una aspiradora jamás alcanza.",
@@ -28,8 +28,8 @@ const services = [
     icon: "💎",
     name: "Signature Detail",
     slug: "signature-detail",
-    price: "$7,499",
-    memberPrice: "$6,749 MXN con Membresía (-10%)",
+    price: "$7,449",
+    memberPrice: "$6,704 MXN con Membresía (-10%)",
     tagline: "Corrección de pintura + interior completo + motor (SUV o Negro +15%)",
     highlights: ["Corrección 2-3 etapas", "Eliminación de swirls 95%", "Interior y motor incluidos", "Sellador cerámico 6 meses"],
     desc: "Los micro-rayones hacen que tu pintura luzca opaca. Nuestros técnicos certificados IDA corrigen la pintura eliminando hasta el 95% de imperfecciones. Incluye el Interior completo y bahía de motor.",
@@ -39,8 +39,8 @@ const services = [
     icon: "🛡️",
     name: "Ceramic Coating",
     slug: "ceramic-coating",
-    price: "$10,999",
-    memberPrice: "$9,899 MXN con Membresía (-10%)",
+    price: "$11,999",
+    memberPrice: "$10,799 MXN con Membresía (-10%)",
     tagline: "Protección nanocerámica de nueva generación",
     highlights: ["Protección 3-5 años", "Dureza 9H", "Certificado incluido", "Upgrade Grafeno 10H disponible"],
     desc: "Escudo invisible de dureza 9H que repele agua, suciedad y químicos durante 3 a 5 años. Incluye preparación completa de superficie y certificado Doctor Foam.",
@@ -97,7 +97,7 @@ const breadcrumbJsonLd = {
 const profundoFaqs = [
   {
     q: "¿Cuánto cuesta el lavado de asientos y vestiduras de auto a domicilio en CDMX?",
-    a: "Nuestro paquete Industrial Deep Interior tiene un precio desde $2,400 MXN (IVA incluido) para sedán o SUV de 2 filas. Incluye desinfección con vapor seco a 180°C, extracción térmica de manchas en asientos, alfombra y cielo, hidratación de pieles y sanitización con ozono.",
+    a: "Nuestro paquete Industrial Deep Interior tiene un precio desde $2,499 MXN (IVA incluido) para sedán o SUV de 2 filas. Incluye desinfección con vapor seco a 180°C, extracción térmica de manchas en asientos, alfombra y cielo, hidratación de pieles y sanitización con ozono.",
   },
   {
     q: "¿Cuánto tiempo tarda un lavado profundo o detallado automotriz a domicilio?",
@@ -415,7 +415,7 @@ export default function LavadoProfundoPage() {
                         textDecoration: "none",
                       }}
                     >
-                      📅 Reservar en Línea ($2,400)
+                      📅 Reservar en Línea ($2,499)
                     </Link>
                   </div>
                 </div>

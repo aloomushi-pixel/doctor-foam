@@ -5,7 +5,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Detallado de Interiores e Interior Profundo | Doctor Foam",
   description:
-    "¿Qué incluye un detallado de interiores e interior profundo? Lavado de vestiduras con vapor 180°C y ozono a domicilio en CDMX ($2,400 | -10% Miembros).",
+    "¿Qué incluye un detallado de interiores e interior profundo? Lavado de vestiduras con vapor 180°C y ozono a domicilio en CDMX ($2,499 | -10% Miembros).",
   alternates: { canonical: "https://drfoam.com.mx/lavado-profundo-vehiculos-cdmx/diferencias-servicios-detallado" },
 };
 
@@ -15,8 +15,8 @@ const comparisons = [
     basic: { title: "Autolavado Tradicional", items: ["Aspirado superficial", "Limpieza con franela húmeda", "Aromatizante genérico que oculta olores", "10-15 minutos sin desinfección"] },
     drfoam: {
       title: "Doctor Foam (Industrial Deep Interior)",
-      price: "$2,400 MXN",
-      memberPrice: "$2,160 MXN con Membresía (-10%)",
+      price: "$2,499 MXN",
+      memberPrice: "$2,249 MXN con Membresía (-10%)",
       slug: "deep-interior",
       items: [
         "Aspirado industrial 10x potencia en alfombra y rieles",
@@ -33,8 +33,8 @@ const comparisons = [
     basic: { title: "Autolavado de Rodillos", items: ["Rodillos de tela que generan swirls y micro-rayones", "Jabón multipropósito alcalino", "Secado al aire con marcas de agua dura", "Cero protección post-lavado"] },
     drfoam: {
       title: "Doctor Foam (Signature Detail)",
-      price: "$7,499 MXN",
-      memberPrice: "$6,749 MXN con Membresía (-10%)",
+      price: "$7,449 MXN",
+      memberPrice: "$6,704 MXN con Membresía (-10%)",
       slug: "signature-detail",
       items: [
         "Incluye Industrial Deep Interior completo (vapor 180°C + ozono)",
@@ -50,8 +50,8 @@ const comparisons = [
     basic: { title: "Cera de Supermercado", items: ["Protección de 2-4 semanas", "Se degrada con lluvia ácida y sol", "Sin protección UV real", "Aplicación amateur con riesgo de hologramas"] },
     drfoam: {
       title: "Doctor Foam (Ceramic Coating 9H / Grafeno 10H)",
-      price: "$10,999 MXN",
-      memberPrice: "$9,899 MXN con Membresía (-10%)",
+      price: "$11,999 MXN",
+      memberPrice: "$10,799 MXN con Membresía (-10%)",
       slug: "ceramic-coating",
       items: [
         "Protección certificada de 3 a 5 años (9H) o 5 a 7 años (Grafeno 10H)",
@@ -113,7 +113,7 @@ const interiorSteps = [
 const faqs = [
   {
     q: "¿Qué incluye un detallado de interiores de autos e interior profundo profesional?",
-    a: "Nuestro detallado interior profundo automotriz (Industrial Deep Interior, $2,400 MXN; $2,160 MXN con Membresía -10%) incluye 6 etapas clínicas a domicilio: aspirado industrial de alta potencia, esterilización con vapor seco a 180°C, inyección-extracción térmica de manchas en tela y alfombra, limpieza e hidratación de asientos de piel, detallado de tablero con protección UV y sanitización con ozono médico.",
+    a: "Nuestro detallado interior profundo automotriz (Industrial Deep Interior, $2,499 MXN; $2,249 MXN con Membresía -10%) incluye 6 etapas clínicas a domicilio: aspirado industrial de alta potencia, esterilización con vapor seco a 180°C, inyección-extracción térmica de manchas en tela y alfombra, limpieza e hidratación de asientos de piel, detallado de tablero con protección UV y sanitización con ozono médico.",
   },
   {
     q: "¿Cuál es la diferencia entre lavado de vestiduras tradicional y el detallado interior de Doctor Foam?",
@@ -121,11 +121,11 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta el lavado y detallado de interiores de autos a domicilio en CDMX?",
-    a: "El paquete Industrial Deep Interior tiene un precio de $2,400 MXN para sedanes y SUVs de 2 filas ($2,760 MXN en Pick Ups y SUVs de 3 filas; $2,160 MXN con Membresía -10% OFF), con 3 a 4 horas de intervención con unidad móvil 100% autónoma a domicilio en CDMX, Interlomas y Zona Esmeralda/Huixquilucan.",
+    a: "El paquete Industrial Deep Interior tiene un precio de $2,499 MXN para sedanes y SUVs de 2 filas ($2,874 MXN en Pick Ups y SUVs de 3 filas; $2,249 MXN con Membresía -10% OFF), con 3 a 4 horas de intervención con unidad móvil 100% autónoma a domicilio en CDMX, Interlomas y Zona Esmeralda/Huixquilucan.",
   },
   {
     q: "¿Realizan limpieza de motores de coches con vapor seco sin arriesgar sensores?",
-    a: "Sí. En nuestro paquete Signature Detail ($7,499 MXN; $6,749 MXN con Membresía -10%) incluimos limpieza y detallado de bahía de motor con vapor seco industrial a 180°C (solo 5% de humedad) y desengrasantes dieléctricos biodegradables, sin usar chorros de agua a presión y con cero riesgo para sensores, computadora o sistemas híbridos.",
+    a: "Sí. En nuestro paquete Signature Detail ($7,449 MXN; $6,704 MXN con Membresía -10%) incluimos limpieza y detallado de bahía de motor con vapor seco industrial a 180°C (solo 5% de humedad) y desengrasantes dieléctricos biodegradables, sin usar chorros de agua a presión y con cero riesgo para sensores, computadora o sistemas híbridos.",
   },
 ];
 
@@ -229,9 +229,9 @@ export default function DiferenciasServiciosPage() {
             <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", alignItems: "center", gap: "0.45rem", marginBottom: "1rem" }}>
               <span style={{ fontSize: "0.74rem", fontWeight: 800, color: "#15803d", textTransform: "uppercase" }}>⚡ Cotización en 1 Clic:</span>
               {[
-                { label: "🪑 Asientos de Piel / Cuero 💬", msg: "Hola Doctor Foam, mi auto tiene asientos de piel y quiero cotizar el Detallado Interior Profundo a 180°C ($2,400) a domicilio." },
-                { label: "🧼 Vestiduras de Tela / Manchas 💬", msg: "Hola Doctor Foam, mi auto tiene vestiduras de tela y quiero cotizar lavado profundo con vapor a 180°C ($2,400) a domicilio." },
-                { label: "💎 Interior + Pulido + Motor ($7,499) 💬", msg: "Hola Doctor Foam, me interesa el paquete completo Signature Detail ($7,499: interior 180°C + corrección de pintura + motor) a domicilio." },
+                { label: "🪑 Asientos de Piel / Cuero 💬", msg: "Hola Doctor Foam, mi auto tiene asientos de piel y quiero cotizar el Detallado Interior Profundo a 180°C ($2,499) a domicilio." },
+                { label: "🧼 Vestiduras de Tela / Manchas 💬", msg: "Hola Doctor Foam, mi auto tiene vestiduras de tela y quiero cotizar lavado profundo con vapor a 180°C ($2,499) a domicilio." },
+                { label: "💎 Interior + Pulido + Motor ($7,449) 💬", msg: "Hola Doctor Foam, me interesa el paquete completo Signature Detail ($7,449: interior 180°C + corrección de pintura + motor) a domicilio." },
               ].map((p, idx) => (
                 <a
                   key={idx}
@@ -259,7 +259,7 @@ export default function DiferenciasServiciosPage() {
 
             {/* Above-the-Fold Price Summary Pill */}
             <div style={{ maxWidth: "820px", margin: "0 auto", padding: "0.7rem 1.05rem", borderRadius: "0.85rem", background: "linear-gradient(135deg, #f0fdf4, #eff6ff)", border: "1px solid #86efac", fontSize: "0.82rem", color: "#0f172a" }}>
-              ⚡ <strong>Interior Profundo Vapor 180°C: $2,400 MXN</strong> <span style={{ color: "#15803d", fontWeight: 700 }}>($2,160 Miembro)</span> · <strong>Signature Detail + Motor: $7,499 MXN</strong> <span style={{ color: "#15803d", fontWeight: 700 }}>($6,749 Miembro)</span> · <strong>Cerámico 9H: $10,999 MXN</strong> · <strong>Membresía: $990/mes (+10% OFF fijo)</strong>
+              ⚡ <strong>Interior Profundo Vapor 180°C: $2,499 MXN</strong> <span style={{ color: "#15803d", fontWeight: 700 }}>($2,249 Miembro)</span> · <strong>Signature Detail + Motor: $7,449 MXN</strong> <span style={{ color: "#15803d", fontWeight: 700 }}>($6,704 Miembro)</span> · <strong>Cerámico 9H: $11,999 MXN</strong> · <strong>Membresía: $990/mes (+10% OFF fijo)</strong>
             </div>
           </div>
         </section>

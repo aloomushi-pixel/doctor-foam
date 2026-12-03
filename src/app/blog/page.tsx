@@ -262,10 +262,10 @@ export default function BlogPage() {
                             </div>
                             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(215px, 1fr))", gap: "0.75rem" }}>
                                 {[
-                                    { name: "Foam Maintenance", price: "$1,599 MXN", member: "Seguimiento $990/mes", sub: "Lavado clínico pH neutro", slug: "foam-maintenance", msg: "Hola Doctor Foam, vengo del blog y quiero agendar Foam Maintenance ($1,599 MXN)" },
-                                    { name: "Industrial Deep Interior", price: "$2,400 MXN", member: "$2,160 Miembro (-10%)", sub: "Vestiduras vapor 180°C + Ozono", slug: "deep-interior", msg: "Hola Doctor Foam, vengo del blog y quiero agendar Industrial Deep Interior ($2,400 MXN)" },
-                                    { name: "Signature Detail + Motor", price: "$7,499 MXN", member: "$6,749 Miembro (-10%)", sub: "Corrección swirls + Interior 180°C", slug: "signature-detail", msg: "Hola Doctor Foam, vengo del blog y quiero agendar Signature Detail ($7,499 MXN)" },
-                                    { name: "Ceramic Coating 9H", price: "$10,999 MXN", member: "$9,899 Miembro (-10%)", sub: "Blindaje SiO2 9H (3 a 5 años)", slug: "ceramic-coating", msg: "Hola Doctor Foam, vengo del blog y quiero cotizar Ceramic Coating 9H ($10,999 MXN)" },
+                                    { name: "Foam Maintenance", price: "$1,800 MXN", member: "Seguimiento $990/mes", sub: "Lavado clínico pH neutro", slug: "foam-maintenance", msg: "Hola Doctor Foam, vengo del blog y quiero agendar Foam Maintenance ($1,800 MXN)" },
+                                    { name: "Industrial Deep Interior", price: "$2,499 MXN", member: "$2,249 Miembro (-10%)", sub: "Vestiduras vapor 180°C + Ozono", slug: "deep-interior", msg: "Hola Doctor Foam, vengo del blog y quiero agendar Industrial Deep Interior ($2,499 MXN)" },
+                                    { name: "Signature Detail + Motor", price: "$7,449 MXN", member: "$6,704 Miembro (-10%)", sub: "Corrección swirls + Interior 180°C", slug: "signature-detail", msg: "Hola Doctor Foam, vengo del blog y quiero agendar Signature Detail ($7,449 MXN)" },
+                                    { name: "Ceramic Coating 9H", price: "$11,999 MXN", member: "$10,799 Miembro (-10%)", sub: "Blindaje SiO2 9H (3 a 5 años)", slug: "ceramic-coating", msg: "Hola Doctor Foam, vengo del blog y quiero cotizar Ceramic Coating 9H ($11,999 MXN)" },
                                 ].map((pkg, idx) => (
                                     <div
                                         key={idx}

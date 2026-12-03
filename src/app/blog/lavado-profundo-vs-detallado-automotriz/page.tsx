@@ -136,20 +136,20 @@ export default function BlogLavadoProfundoVsDetallado() {
                 {
                   level: "Nivel 2 · Lavado Profundo",
                   name: "Industrial Deep Interior",
-                  price: "$2,400 MXN",
-                  member: "$2,160 Miembro (-10%)",
+                  price: "$2,499 MXN",
+                  member: "$2,249 Miembro (-10%)",
                   sub: "3-4 hrs · Vapor 180°C + Ozono",
                   slug: "deep-interior",
-                  wa: "Hola Doctor Foam, quiero agendar el Lavado Profundo Interior ($2,400 MXN) a domicilio",
+                  wa: "Hola Doctor Foam, quiero agendar el Lavado Profundo Interior ($2,499 MXN) a domicilio",
                 },
                 {
                   level: "Nivel 3 · Detallado Total",
                   name: "Signature Detail + Motor",
-                  price: "$7,499 MXN",
-                  member: "$6,749 Miembro (-10%)",
+                  price: "$7,449 MXN",
+                  member: "$6,704 Miembro (-10%)",
                   sub: "5-6 hrs · Interior + Pulido + Motor",
                   slug: "signature-detail",
-                  wa: "Hola Doctor Foam, quiero agendar el Detallado Completo Signature Detail ($7,499 MXN) a domicilio",
+                  wa: "Hola Doctor Foam, quiero agendar el Detallado Completo Signature Detail ($7,449 MXN) a domicilio",
                 },
               ].map((item, idx) => (
                 <div key={idx} style={{ background: "#ffffff", borderRadius: "0.7rem", padding: "0.85rem", border: "1px solid #cbd5e1", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
@@ -195,7 +195,7 @@ export default function BlogLavadoProfundoVsDetallado() {
 
           <div className="blog-content" style={{ color: "#475569", fontSize: "1rem", lineHeight: "1.9" }}>
             <h2 style={{ marginTop: "2.5rem", marginBottom: "1rem", fontSize: "1.4rem" }}>¿Por Qué un Detallado Toma 4 a 8 Horas?</h2>
-            <p>Una pregunta que recibimos constantemente: <em>&ldquo;¿Por qué un lavado profundo interior cuesta $2,400 MXN o un detallado completo $7,499 MXN si en el autolavado me lo hacen en 30 minutos por $200?&rdquo;</em></p>
+            <p>Una pregunta que recibimos constantemente: <em>&ldquo;¿Por qué un lavado profundo interior cuesta $2,499 MXN o un detallado completo $7,449 MXN si en el autolavado me lo hacen en 30 minutos por $200?&rdquo;</em></p>
             <p>La respuesta corta: porque son servicios completamente diferentes. Un autolavado de cadena limpia únicamente el polvo superficial visible (y suele rayar el barniz). Un detallado profesional <strong style={{ color: "#0f172a" }}>restaura y esteriliza cada componente del vehículo a nivel clínico y molecular</strong> en tu domicilio con agua purificada y luz propia.</p>
 
             <h2 style={{ marginTop: "2.5rem", marginBottom: "1rem", fontSize: "1.4rem" }}>Los 3 Niveles de Cuidado Automotriz Profesional</h2>
@@ -203,7 +203,7 @@ export default function BlogLavadoProfundoVsDetallado() {
             <h3 style={{ marginTop: "2rem", marginBottom: "0.75rem", fontSize: "1.15rem" }}>Nivel 1: Lavado de Mantenimiento y Membresía (2-3 hrs · Desde $990/mes)</h3>
             <p>Foam cannon de alta presión, champú pH neutro, método dos cubetas y sellador UV. Es lo que hacemos en nuestro servicio de <Link href="/lavado-recurrente-autos-domicilio" style={{ color: "var(--color-gold-400)", textDecoration: "underline" }}>lavado recurrente a domicilio</Link>. <strong style={{ color: "#0f172a" }}>Regla de operación:</strong> Para activar la Membresía ($990/mes Sedán | $1,160/mes SUV), primero realizamos un servicio de lavado profundo inicial; la membresía le da seguimiento continuo a ese primer servicio y te otorga un <strong style={{ color: "#15803d" }}>10% de descuento permanente en todos los lavados más especializados</strong>.</p>
 
-            <h3 style={{ marginTop: "2rem", marginBottom: "0.75rem", fontSize: "1.15rem" }}>Nivel 2: Lavado Profundo Interior — Industrial Deep Interior (3-4 hrs · $2,400 MXN | $2,160 Miembro)</h3>
+            <h3 style={{ marginTop: "2rem", marginBottom: "0.75rem", fontSize: "1.15rem" }}>Nivel 2: Lavado Profundo Interior — Industrial Deep Interior (3-4 hrs · $2,499 MXN | $2,249 Miembro)</h3>
             <p>Aquí es donde la diferencia clínica se hace evidente. Nuestro lavado profundo de interiores incluye:</p>
             <ul style={{ marginLeft: "1.5rem", marginBottom: "1.5rem" }}>
               <li style={{ marginBottom: "0.5rem" }}><strong style={{ color: "#0f172a" }}>Vapor seco a 180°C</strong> — penetra fibras del tapizado y ductos de A/C, eliminando bacterias y ácaros sin empapar</li>
@@ -212,7 +212,7 @@ export default function BlogLavadoProfundoVsDetallado() {
               <li style={{ marginBottom: "0.5rem" }}><strong style={{ color: "#0f172a" }}>Ozono médico (O₃)</strong> — elimina 99.9% de patógenos, hongos y olores de tabaco o mascotas</li>
             </ul>
 
-            <h3 style={{ marginTop: "2rem", marginBottom: "0.75rem", fontSize: "1.15rem" }}>Nivel 3: Detallado y Restauración Completa — Signature Detail ($7,499 MXN | $6,749 Miembro) y Ceramic 9H ($10,999 MXN)</h3>
+            <h3 style={{ marginTop: "2rem", marginBottom: "0.75rem", fontSize: "1.15rem" }}>Nivel 3: Detallado y Restauración Completa — Signature Detail ($7,449 MXN | $6,704 Miembro) y Ceramic 9H ($11,999 MXN)</h3>
             <p>El servicio más completo (5 a 10 horas) incluye todo el Nivel 2 más:</p>
             <ul style={{ marginLeft: "1.5rem", marginBottom: "1.5rem" }}>
               <li style={{ marginBottom: "0.5rem" }}><strong style={{ color: "#0f172a" }}>Descontaminación química férrica</strong> — disuelve partículas de hierro, savia y lluvia ácida adheridas al barniz</li>
@@ -241,26 +241,26 @@ export default function BlogLavadoProfundoVsDetallado() {
                   <tr style={{ borderBottom: "1px solid #e2e8f0" }}>
                     <td style={{ padding: "0.7rem 0.85rem", fontWeight: 700, color: "#0f172a" }}>Lavado de Mantenimiento / Membresía</td>
                     <td style={{ padding: "0.7rem 0.85rem" }}>1.5-2 hrs · Cada 2-4 semanas</td>
-                    <td style={{ padding: "0.7rem 0.85rem" }}>$1,599 MXN</td>
+                    <td style={{ padding: "0.7rem 0.85rem" }}>$1,800 MXN</td>
                     <td style={{ padding: "0.7rem 0.85rem", fontWeight: 800, color: "#15803d" }}>Seguimiento $990/mes</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid #e2e8f0", background: "#f8fafc" }}>
                     <td style={{ padding: "0.7rem 0.85rem", fontWeight: 700, color: "#0f172a" }}>Lavado Profundo Interior (Vapor 180°C + Ozono)</td>
                     <td style={{ padding: "0.7rem 0.85rem" }}>3-4 hrs · Cada 3-6 meses</td>
-                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 700 }}>$2,400 MXN</td>
-                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 800, color: "#15803d" }}>$2,160 MXN</td>
+                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 700 }}>$2,499 MXN</td>
+                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 800, color: "#15803d" }}>$2,249 MXN</td>
                   </tr>
                   <tr style={{ borderBottom: "1px solid #e2e8f0" }}>
                     <td style={{ padding: "0.7rem 0.85rem", fontWeight: 700, color: "#0f172a" }}>Detallado Completo Signature Detail + Motor</td>
                     <td style={{ padding: "0.7rem 0.85rem" }}>5-6 hrs · Cada 6-12 meses</td>
-                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 700 }}>$7,499 MXN</td>
-                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 800, color: "#15803d" }}>$6,749 MXN</td>
+                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 700 }}>$7,449 MXN</td>
+                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 800, color: "#15803d" }}>$6,704 MXN</td>
                   </tr>
                   <tr>
                     <td style={{ padding: "0.7rem 0.85rem", fontWeight: 700, color: "#0f172a" }}>Blindaje Ceramic Coating 9H (3 a 5 años)</td>
                     <td style={{ padding: "0.7rem 0.85rem" }}>6-8 hrs · Cada 3-5 años</td>
-                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 700 }}>$10,999 MXN</td>
-                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 800, color: "#15803d" }}>$9,899 MXN</td>
+                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 700 }}>$11,999 MXN</td>
+                    <td style={{ padding: "0.7rem 0.85rem", fontWeight: 800, color: "#15803d" }}>$10,799 MXN</td>
                   </tr>
                 </tbody>
               </table>
