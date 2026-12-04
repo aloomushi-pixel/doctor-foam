@@ -140,13 +140,13 @@ export default function PaquetesDetallado() {
             </span>
           </Link>
           <div style={{ display: "flex", gap: "0.75rem", alignItems: "center", flexWrap: "wrap" }}>
-            <Link href="/lavado-profundo-vehiculos-cdmx" style={{ fontSize: "0.82rem", fontWeight: 600, color: "#334155", textDecoration: "none" }}>
+            <Link href="/lavado-profundo-vehiculos-cdmx" style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", padding: "0 0.25rem", fontSize: "0.82rem", fontWeight: 600, color: "#334155", textDecoration: "none" }}>
               Lavado Profundo
             </Link>
-            <Link href="/lavado-recurrente-autos-domicilio" style={{ fontSize: "0.82rem", fontWeight: 600, color: "#334155", textDecoration: "none" }}>
+            <Link href="/lavado-recurrente-autos-domicilio" style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", padding: "0 0.25rem", fontSize: "0.82rem", fontWeight: 600, color: "#334155", textDecoration: "none" }}>
               Lavado Recurrente
             </Link>
-            <Link href="/membresia-doctor-foam" style={{ fontSize: "0.82rem", fontWeight: 600, color: "#334155", textDecoration: "none" }}>
+            <Link href="/membresia-doctor-foam" style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", padding: "0 0.25rem", fontSize: "0.82rem", fontWeight: 600, color: "#334155", textDecoration: "none" }}>
               Membresía $990
             </Link>
             <a
@@ -155,11 +155,11 @@ export default function PaquetesDetallado() {
               rel="noopener noreferrer"
               data-cta-location="cluster_paquetes_nav_whatsapp"
               className="btn-outline"
-              style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem" }}
+              style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", padding: "0.45rem 0.9rem", fontSize: "0.78rem", borderColor: "#16a34a", color: "#15803d", fontWeight: 700 }}
             >
               💬 WhatsApp
             </a>
-            <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem" }}>
+            <Link href="/reservar" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", padding: "0.5rem 1.2rem", fontSize: "0.8rem" }}>
               Reservar Ahora
             </Link>
           </div>
@@ -169,7 +169,7 @@ export default function PaquetesDetallado() {
       <main style={{ paddingTop: "4.75rem" }}>
         <section className="section-padding" style={{ textAlign: "center", paddingTop: "1.25rem", paddingBottom: "1.75rem" }}>
           <div className="container">
-            <Link href="/lavado-profundo-vehiculos-cdmx" style={{ color: "var(--color-gold-400)", textDecoration: "none", fontSize: "0.85rem" }}>
+            <Link href="/lavado-profundo-vehiculos-cdmx" style={{ display: "inline-flex", alignItems: "center", minHeight: "44px", color: "var(--color-gold-400)", textDecoration: "none", fontSize: "0.85rem" }}>
               ← Volver a Lavado Profundo
             </Link>
             <h1 className="section-title" style={{ marginTop: "0.65rem", marginBottom: "0.65rem", fontSize: "clamp(1.65rem, 3.8vw, 2.6rem)" }}>
@@ -185,11 +185,11 @@ export default function PaquetesDetallado() {
                 rel="noopener noreferrer"
                 data-cta-location="cluster_paquetes_hero_whatsapp"
                 className="btn-premium"
-                style={{ background: "linear-gradient(135deg, #16a34a, #15803d)", padding: "0.7rem 1.25rem" }}
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", background: "linear-gradient(135deg, #16a34a, #15803d)", padding: "0.7rem 1.25rem" }}
               >
                 💬 Cotizar por WhatsApp
               </a>
-              <Link href="/reservar" className="btn-premium" style={{ padding: "0.7rem 1.25rem" }}>
+              <Link href="/reservar" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", padding: "0.7rem 1.25rem" }}>
                 📅 Agendar en Línea
               </Link>
               <a
@@ -199,7 +199,7 @@ export default function PaquetesDetallado() {
                 rel="noopener noreferrer"
                 data-cta-location="cluster_paquetes_hero_brochure_pdf"
                 className="btn-outline"
-                style={{ borderColor: "#2563eb", color: "#2563eb", padding: "0.65rem 1rem", fontSize: "0.82rem" }}
+                style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", borderColor: "#2563eb", color: "#2563eb", padding: "0.65rem 1rem", fontSize: "0.82rem" }}
               >
                 📄 Brochure PDF
               </a>
@@ -424,7 +424,7 @@ export default function PaquetesDetallado() {
                 )}
 
                 <div style={{ display: "flex", gap: "0.85rem", flexWrap: "wrap" }}>
-                  <Link href={`/reservar?paquete=${p.name.toLowerCase().replace(/ /g, "-")}`} className={p.featured ? "btn-premium" : "btn-outline"} style={{ justifyContent: "center" }}>
+                  <Link href={`/reservar?paquete=${p.name.toLowerCase().replace(/ /g, "-")}`} className={p.featured ? "btn-premium" : "btn-outline"} style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
                     Reservar {p.name}
                   </Link>
                   <a
@@ -432,8 +432,8 @@ export default function PaquetesDetallado() {
                     target="_blank"
                     rel="noopener noreferrer"
                     data-cta-location={`cluster_paquetes_card_${p.name.toLowerCase().replace(/ /g, "_")}_whatsapp`}
-                    className="btn-outline"
-                    style={{ justifyContent: "center" }}
+                    className="btn-premium"
+                    style={{ minHeight: "44px", display: "inline-flex", alignItems: "center", justifyContent: "center", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
                   >
                     💬 Cotizar {p.name} por WhatsApp
                   </a>
