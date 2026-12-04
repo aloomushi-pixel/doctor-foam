@@ -217,11 +217,11 @@ export default function BlogPage() {
                             rel="noopener noreferrer"
                             data-cta-location="blog_index_nav_whatsapp"
                             className="btn-outline"
-                            style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem" }}
+                            style={{ padding: "0.45rem 0.9rem", fontSize: "0.78rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
                         >
                             💬 WhatsApp
                         </a>
-                        <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem" }}>
+                        <Link href="/reservar" className="btn-premium" style={{ padding: "0.5rem 1.2rem", fontSize: "0.8rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
                             Agendar Cita
                         </Link>
                     </div>
@@ -293,13 +293,13 @@ export default function BlogPage() {
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 data-cta-location={`blog_index_strip_${idx}_whatsapp`}
-                                                style={{ textAlign: "center", padding: "0.35rem 0.3rem", borderRadius: "0.45rem", background: "#16a34a", color: "#fff", fontWeight: 700, fontSize: "0.72rem", textDecoration: "none" }}
+                                                style={{ textAlign: "center", padding: "0.45rem 0.4rem", minHeight: "44px", display: "inline-flex", alignItems: "center", justifyContent: "center", borderRadius: "0.45rem", background: "#16a34a", color: "#fff", fontWeight: 700, fontSize: "0.74rem", textDecoration: "none" }}
                                             >
                                                 💬 WhatsApp
                                             </a>
                                             <Link
                                                 href={`/reservar?paquete=${pkg.slug}`}
-                                                style={{ textAlign: "center", padding: "0.35rem 0.3rem", borderRadius: "0.45rem", background: "#eff6ff", border: "1px solid #bfdbfe", color: "#1d4ed8", fontWeight: 700, fontSize: "0.72rem", textDecoration: "none" }}
+                                                style={{ textAlign: "center", padding: "0.45rem 0.4rem", minHeight: "44px", display: "inline-flex", alignItems: "center", justifyContent: "center", borderRadius: "0.45rem", background: "#eff6ff", border: "1px solid #bfdbfe", color: "#1d4ed8", fontWeight: 700, fontSize: "0.74rem", textDecoration: "none" }}
                                             >
                                                 📅 Reservar
                                             </Link>
@@ -337,13 +337,13 @@ export default function BlogPage() {
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 data-cta-location={`blog_index_card_${i}_whatsapp`}
-                                                style={{ fontSize: "0.74rem", fontWeight: 700, color: "#15803d", background: "#f0fdf4", border: "1px solid #86efac", padding: "0.24rem 0.6rem", borderRadius: "9999px", textDecoration: "none" }}
+                                                style={{ fontSize: "0.76rem", fontWeight: 700, color: "#15803d", background: "#f0fdf4", border: "1px solid #86efac", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center", borderRadius: "9999px", textDecoration: "none" }}
                                             >
                                                 💬 Cotizar
                                             </a>
                                             <Link
                                                 href={`/blog/${post.slug}`}
-                                                style={{ color: "var(--color-gold-400)", textDecoration: "none", fontSize: "0.88rem", fontWeight: 600 }}
+                                                style={{ color: "var(--color-gold-400)", textDecoration: "none", fontSize: "0.88rem", fontWeight: 600, minHeight: "44px", display: "inline-flex", alignItems: "center" }}
                                             >
                                                 Leer guía →
                                             </Link>
@@ -369,13 +369,13 @@ export default function BlogPage() {
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 data-cta-location={`blog_index_faq_${idx}_whatsapp`}
-                                                style={{ fontSize: "0.75rem", fontWeight: 700, color: "#15803d", background: "#f0fdf4", border: "1px solid #86efac", borderRadius: "9999px", padding: "0.28rem 0.75rem", textDecoration: "none" }}
+                                                style={{ fontSize: "0.75rem", fontWeight: 700, color: "#15803d", background: "#f0fdf4", border: "1px solid #86efac", borderRadius: "9999px", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center", textDecoration: "none" }}
                                             >
                                                 💬 Cotizar por WhatsApp
                                             </a>
                                             <Link
                                                 href="/reservar"
-                                                style={{ fontSize: "0.75rem", fontWeight: 700, color: "#1d4ed8", background: "#eff6ff", border: "1px solid #bfdbfe", borderRadius: "9999px", padding: "0.28rem 0.75rem", textDecoration: "none" }}
+                                                style={{ fontSize: "0.75rem", fontWeight: 700, color: "#1d4ed8", background: "#eff6ff", border: "1px solid #bfdbfe", borderRadius: "9999px", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center", textDecoration: "none" }}
                                             >
                                                 📅 Reservar en Línea
                                             </Link>
