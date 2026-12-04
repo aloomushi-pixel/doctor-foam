@@ -1093,7 +1093,8 @@ export default function ReservarPage() {
                                             display: "inline-flex",
                                             alignItems: "center",
                                             gap: "0.3rem",
-                                            padding: "0.38rem 0.8rem",
+                                            padding: "0.45rem 0.9rem",
+                                            minHeight: "44px",
                                             borderRadius: "0.5rem",
                                             background: "#16a34a",
                                             color: "#ffffff",
@@ -1131,7 +1132,7 @@ export default function ReservarPage() {
                                     key={z.slug}
                                     href={`/zonas/${z.slug}`}
                                     className="zone-tag zone-tag-blue"
-                                    style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.35rem 0.8rem" }}
+                                    style={{ textDecoration: "none", fontSize: "0.8rem", padding: "0.45rem 0.9rem", minHeight: "44px", display: "inline-flex", alignItems: "center" }}
                                 >
                                     📍 {z.label}
                                 </Link>

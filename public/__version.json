@@ -1,7 +1,7 @@
 {
-  "version": "1.83.0-auto",
-  "cycle": 83,
-  "deployedAt": "2026-12-03T22:47:00Z",
+  "version": "1.84.0-auto",
+  "cycle": 84,
+  "deployedAt": "2026-12-04T02:51:00Z",
   "status": "autonomous_loop_active",
   "features": [
     "dual_loop_v4_architecture_loop1_and_loop2_meta_prompt_auditor",
