@@ -111,7 +111,7 @@ const zonesData: Record<string, {
             "Zona Esmeralda (Sayavedra / Chiluca)",
             "Club de Golf Bellavista",
         ],
-        metaDesc: "Lavado de autos a domicilio y detallado automotriz en Huixquilucan: Bosque Real, La Herradura, Lomas Country Club y Zona Esmeralda (CP 52760-52930). Unidades 100% autónomas.",
+        metaDesc: "Autolavado a domicilio en Huixquilucan (Bosque Real, La Herradura, Lomas Country y Zona Esmeralda). Vapor 180°C, detailing y agua/luz propia.",
         intro: "Huixquilucan alberga los desarrollos residenciales y clubes de golf con mayor seguridad y privacidad del área metropolitana, incluyendo Bosque Real Country Club, Lomas Country Club, La Herradura, Parques de la Herradura, Balcones de la Herradura, Paseos del Bosque, Jesús del Monte, El Olivo y Zona Esmeralda (Chiluca y Condado de Sayavedra). Para los residentes de estas privadas, llevar un vehículo a un taller externo implica perder medio día; Doctor Foam lleva el taller clínico directamente a tu cochera.",
         logistics: "Nuestras unidades móviles están preparadas para recorridos de larga estancia en Bosque Real, Lomas Country Club, La Herradura, Parques de la Herradura, El Olivo y Zona Esmeralda, atendiendo desde 1 vehículo hasta flotillas familiares de 4 o más autos, razers o carritos de golf en una misma visita, con registro previo de código QR en caseta, facturación CFDI y planes de Membresía mensual recurrente ($990/mes Sedán | $1,160/mes SUV + 10% OFF permanente).",
         landmarks: ["Bosque Real Country Club y Av. Bosque Real", "Lomas Country Club y Paseo de las Palmas", "La Herradura, Parques y Balcones de la Herradura", "Jesús del Monte, El Olivo y Paseos del Bosque", "Zona Esmeralda, Chiluca y Condado de Sayavedra"],
@@ -157,7 +157,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     if (!z) return { title: "Zona no encontrada" };
 
     return {
-        title: `Lavado y Detallado en ${z.name} ($2,499) | Doctor Foam`,
+        title: `Autolavado y Detallado ${z.name} | Doctor Foam`,
         description: `Autolavado y detallado a domicilio en ${z.name}: vapor 180°C ($2,499), detailing ($7,449) y Membresía $990/mes (-10% OFF). Agua y luz propia.`,
         alternates: { canonical: `https://drfoam.com.mx/zonas/${zona}` },
         openGraph: {
