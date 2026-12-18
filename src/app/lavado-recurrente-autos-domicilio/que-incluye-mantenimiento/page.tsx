@@ -205,7 +205,7 @@ export default function QueIncluyeMantenimientoPage() {
                 Este protocolo es parte de nuestra <span className="gradient-text">Membresía</span>
               </h2>
               <p style={{ color: "#475569", marginBottom: "1.5rem", fontSize: "0.9rem" }}>
-                Accede al mantenimiento preventivo con pagos mensuales automáticos y descuentos exclusivos.
+                Accede al mantenimiento preventivo mensual coordinado por WhatsApp con descuentos exclusivos.
               </p>
               <div style={{ display: "flex", gap: "0.85rem", justifyContent: "center", flexWrap: "wrap" }}>
                 <Link href="/membresia-doctor-foam" className="btn-premium">

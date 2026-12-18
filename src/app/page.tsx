@@ -189,8 +189,8 @@ const zones = [
 
 /* ─── Process Steps ─── */
 const processSteps = [
-  { num: 1, title: "Elige y paga en línea", desc: "Selecciona tu paquete, completa tus datos y realiza el pago seguro en línea." },
-  { num: 2, title: "Te contactamos", desc: "Un asesor se comunica contigo por nuestro chat interno para agendar día y hora." },
+  { num: 1, title: "Elige y cotiza por WhatsApp", desc: "Selecciona tu paquete y envíanos tus datos directo por WhatsApp." },
+  { num: 2, title: "Te confirmamos cita", desc: "Un asesor coordina contigo día, hora y ubicación exacta de tu servicio." },
   { num: 3, title: "Detallado premium", desc: "Llegamos a tu domicilio con equipo industrial y químicos profesionales." },
   { num: 4, title: "Entrega perfecta", desc: "Revisión final juntos. Garantía de satisfacción 100%. Factura incluida." },
 ];
@@ -510,15 +510,16 @@ export default function HomePage() {
             <li><a href="#precios">Precios</a></li>
             <li><Link href="/blog">Blog</Link></li>
             <li>
-              <Link href="/mi-cuenta" style={{ display: "flex", alignItems: "center", gap: "0.4rem", color: "#475569", textDecoration: "none", fontSize: "0.9rem", fontWeight: 500, transition: "color 0.2s" }}>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>
-                Mi Cuenta
-              </Link>
-            </li>
-            <li>
-              <Link href="/reservar" className="btn-premium" style={{ padding: "0.6rem 1.5rem", fontSize: "0.85rem" }}>
-                Reservar y Pagar
-              </Link>
+              <a
+                href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20quiero%20agendar%20un%20servicio%20a%20domicilio"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cta-location="nav_whatsapp"
+                className="btn-premium"
+                style={{ padding: "0.6rem 1.4rem", fontSize: "0.85rem", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
+              >
+                💬 Agendar por WhatsApp
+              </a>
             </li>
           </ul>
           <button
@@ -561,13 +562,17 @@ export default function HomePage() {
         <a href="#precios" onClick={() => setMobileMenuOpen(false)} style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>Precios</a>
         <a href="#cobertura" onClick={() => setMobileMenuOpen(false)} style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>Cobertura</a>
         <Link href="/blog" onClick={() => setMobileMenuOpen(false)} style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>Blog</Link>
-        <Link href="/mi-cuenta" onClick={() => setMobileMenuOpen(false)} style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>
-          Mi Cuenta
-        </Link>
-        <Link href="/reservar" className="btn-premium" onClick={() => setMobileMenuOpen(false)}>
-          Reservar y Pagar
-        </Link>
+        <a
+          href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20quiero%20agendar%20un%20servicio%20a%20domicilio"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-cta-location="mobile_nav_whatsapp"
+          className="btn-premium"
+          onClick={() => setMobileMenuOpen(false)}
+          style={{ background: "linear-gradient(135deg, #16a34a, #15803d)" }}
+        >
+          💬 Agendar por WhatsApp
+        </a>
       </div>
 
       {/* ─── HERO ─── */}
@@ -650,17 +655,17 @@ export default function HomePage() {
             {/* Primary 0%-Scroll Action Buttons (Visible on 542px-734px mobile & split-screen viewports) */}
             <div style={{ display: "flex", gap: "0.75rem", justifyContent: "center", flexWrap: "wrap", marginBottom: "1rem" }}>
               <a
-                href={`https://wa.me/525610846022?text=${encodeURIComponent(aiSourceName ? `Hola Doctor Foam, los encontré en ${aiSourceName} y me interesa cotizar un servicio de detallado a domicilio` : "Hola Doctor Foam, me interesa cotizar un servicio de detallado a domicilio")}`}
+                href={`https://wa.me/525610846022?text=${encodeURIComponent(aiSourceName ? `Hola Doctor Foam, los encontré en ${aiSourceName} y me interesa agendar un servicio de detallado a domicilio` : "Hola Doctor Foam, me interesa cotizar y agendar un servicio de detallado a domicilio")}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta-location="hero_cta"
                 className="btn-premium"
                 style={{ minHeight: "44px", background: "linear-gradient(135deg, #16a34a, #15803d)", boxShadow: "0 6px 22px rgba(22, 163, 74, 0.4)" }}
               >
-                💬 Cotizar por WhatsApp
+                💬 Agendar por WhatsApp
               </a>
               <Link href="/reservar" className="btn-premium" style={{ minHeight: "44px" }}>
-                📅 Reservar y Pagar en Línea
+                📅 Cotizar Paquete
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                   <path d="M5 12h14M12 5l7 7-7 7" />
                 </svg>
@@ -697,15 +702,33 @@ export default function HomePage() {
                 color: "#f8fafc",
               }}
             >
-              <Link href="/reservar?paquete=deep-interior" style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(255,255,255,0.08)", padding: "0.55rem 0.85rem", minHeight: "44px", display: "inline-flex", alignItems: "center", gap: "0.28rem", borderRadius: "9999px", border: "1px solid rgba(255,255,255,0.18)" }}>
+              <a
+                href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20quiero%20agendar%20el%20paquete%20Industrial%20Deep%20Interior%20(Vapor%20180%C2%B0C%2C%20%242%2C499%20MXN)%20a%20domicilio."
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cta-location="hero_pill_deep_interior_whatsapp"
+                style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(255,255,255,0.08)", padding: "0.55rem 0.85rem", minHeight: "44px", display: "inline-flex", alignItems: "center", gap: "0.28rem", borderRadius: "9999px", border: "1px solid rgba(255,255,255,0.18)" }}
+              >
                 ♨️ <strong>Interior Vapor 180°C: $2,499</strong> <span style={{ color: "#86efac" }}>($2,249 Miembro)</span>
-              </Link>
-              <Link href="/reservar?paquete=signature-detail" style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(37,99,235,0.32)", padding: "0.55rem 0.85rem", minHeight: "44px", display: "inline-flex", alignItems: "center", gap: "0.28rem", borderRadius: "9999px", border: "1px solid rgba(147,197,253,0.4)" }}>
+              </a>
+              <a
+                href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20quiero%20agendar%20el%20paquete%20Signature%20Detail%20%2B%20Motor%20(%247%2C449%20MXN)%20a%20domicilio."
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cta-location="hero_pill_signature_whatsapp"
+                style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(37,99,235,0.32)", padding: "0.55rem 0.85rem", minHeight: "44px", display: "inline-flex", alignItems: "center", gap: "0.28rem", borderRadius: "9999px", border: "1px solid rgba(147,197,253,0.4)" }}
+              >
                 💎 <strong>Signature + Motor: $7,449</strong> <span style={{ color: "#86efac" }}>($6,704 Miembro)</span>
-              </Link>
-              <Link href="/reservar?paquete=ceramic-coating" style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(255,255,255,0.08)", padding: "0.55rem 0.85rem", minHeight: "44px", display: "inline-flex", alignItems: "center", gap: "0.28rem", borderRadius: "9999px", border: "1px solid rgba(255,255,255,0.18)" }}>
+              </a>
+              <a
+                href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20quiero%20agendar%20el%20paquete%20Ceramic%20Coating%209H%20(%2411%2C999%20MXN)%20a%20domicilio."
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cta-location="hero_pill_ceramic_whatsapp"
+                style={{ color: "#f8fafc", textDecoration: "none", background: "rgba(255,255,255,0.08)", padding: "0.55rem 0.85rem", minHeight: "44px", display: "inline-flex", alignItems: "center", gap: "0.28rem", borderRadius: "9999px", border: "1px solid rgba(255,255,255,0.18)" }}
+              >
                 🛡️ <strong>Cerámico 9H: $11,999</strong>
-              </Link>
+              </a>
               <Link href="/membresia-doctor-foam" style={{ color: "#86efac", textDecoration: "none", background: "rgba(22,163,74,0.22)", padding: "0.55rem 0.85rem", minHeight: "44px", display: "inline-flex", alignItems: "center", gap: "0.28rem", borderRadius: "9999px", border: "1px solid rgba(134,239,172,0.4)", fontWeight: 700 }}>
                 🔄 Membresía: $990/mes (+10% OFF fijo)
               </Link>
@@ -795,7 +818,7 @@ export default function HomePage() {
             </h2>
             <p className="section-subtitle">
               Todos los precios incluyen IVA y son facturables (CFDI). Precios base para Sedán / SUV de 2 filas.
-              Pick Ups y SUV de 3 filas aplican coeficiente ×1.15. Paga en línea de forma segura.
+              Pick Ups y SUV de 3 filas aplican coeficiente ×1.15. Cotiza y agenda directo por WhatsApp.
             </p>
           </div>
 
@@ -883,32 +906,28 @@ export default function HomePage() {
                     </button>
                   )}
                   <div style={{ display: "grid", gap: "0.55rem", width: "100%" }}>
-                    <Link href={`/reservar?paquete=${bookingSlug}`} className={p.featured ? "btn-premium" : "btn-outline"} style={{ width: "100%", justifyContent: "center" }}>
-                      Reservar {displayName}
-                    </Link>
                     <a
-                      href={`https://wa.me/525610846022?text=${encodeURIComponent(`Hola Doctor Foam, quiero cotizar el paquete ${displayName} (${displayPrice}) a domicilio en CDMX`)}`}
+                      href={`https://wa.me/525610846022?text=${encodeURIComponent(`Hola Doctor Foam, quiero reservar el paquete ${displayName} (${displayPrice}) a domicilio en CDMX`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       data-cta-location={`pricing_card_${bookingSlug}_whatsapp`}
+                      className="btn-premium"
                       style={{
-                        display: "inline-flex",
-                        alignItems: "center",
-                        justifyContent: "center",
                         width: "100%",
-                        minHeight: "44px",
-                        padding: "0.65rem 1rem",
-                        borderRadius: "9999px",
-                        fontSize: "0.82rem",
-                        fontWeight: 700,
-                        color: "#15803d",
-                        background: "#f0fdf4",
-                        border: "1px solid #bbf7d0",
-                        textDecoration: "none",
+                        justifyContent: "center",
+                        background: "linear-gradient(135deg, #16a34a, #15803d)",
+                        boxShadow: p.featured ? "0 6px 20px rgba(22, 163, 74, 0.32)" : undefined,
                       }}
                     >
-                      💬 Cotizar por WhatsApp
+                      💬 Reservar {displayName} por WhatsApp
                     </a>
+                    <Link
+                      href={`/reservar?paquete=${bookingSlug}`}
+                      className="btn-outline"
+                      style={{ width: "100%", justifyContent: "center", minHeight: "44px", fontSize: "0.82rem" }}
+                    >
+                      📅 Calcular por tamaño y fecha
+                    </Link>
                   </div>
                 </div>
               );
@@ -1021,22 +1040,19 @@ export default function HomePage() {
                   </div>
 
                   <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap", alignItems: "center" }}>
-                    <Link href={`/reservar?paquete=${s.bookingId}`} className="btn-premium" style={{ padding: "0.7rem 1.8rem", fontSize: "0.85rem" }}>
-                      Reservar {s.title}
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                        <path d="M5 12h14M12 5l7 7-7 7" />
-                      </svg>
-                    </Link>
                     <a
                       href={`https://wa.me/525610846022?text=${encodeURIComponent(`Hola Doctor Foam, quiero cotizar el paquete ${s.title} a domicilio`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       data-cta-location={`service_card_${s.bookingId}_whatsapp`}
-                      className="btn-outline"
-                      style={{ padding: "0.65rem 1.3rem", fontSize: "0.82rem" }}
+                      className="btn-premium"
+                      style={{ padding: "0.7rem 1.8rem", fontSize: "0.85rem", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
                     >
-                      💬 Preguntar por WhatsApp
+                      💬 Cotizar {s.title} por WhatsApp
                     </a>
+                    <Link href={`/reservar?paquete=${s.bookingId}`} className="btn-outline" style={{ padding: "0.65rem 1.3rem", fontSize: "0.82rem" }}>
+                      📅 Calcular precio y fecha
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -1076,18 +1092,18 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ─── PAGO RECURRENTE (OCULTO TEMPORALMENTE) ─── */}
+      {/* ─── MEMBRESÍA (OCULTO TEMPORALMENTE) ─── */}
       <section className="section-padding" id="membresia" style={{ display: "none" }}>
         <div className="container" style={{ textAlign: "center" }}>
           {/* ─── Subscription Plans ─── */}
           <div style={{ marginTop: "3rem" }}>
             <div className="animate-on-scroll">
-              <span className="section-label">Suscripciones</span>
+              <span className="section-label">Membresía</span>
               <h3 className="section-title" style={{ fontSize: "1.8rem" }}>
-                Planes de <span className="gradient-text">pago recurrente</span>
+                Planes de <span className="gradient-text">mantenimiento</span>
               </h3>
               <p className="section-subtitle">
-                Mantén tu auto impecable con pagos mensuales automáticos. Cancela cuando quieras.
+                Mantén tu auto impecable con planes mensuales flexibles. Cancela cuando quieras.
               </p>
             </div>
 
@@ -1099,7 +1115,7 @@ export default function HomePage() {
                   <div>
                     <h3 style={{ fontSize: "1.2rem", marginBottom: "0.25rem" }}>{foamMaintenance.title}</h3>
                     <span style={{ color: "#16a34a", fontSize: "0.75rem", fontWeight: 600, background: "#dcfce7", padding: "0.2rem 0.6rem", borderRadius: "1rem" }}>
-                      Pago mensual · Recurrente
+                      Plan mensual · Flexible
                     </span>
                   </div>
                 </div>
@@ -1116,7 +1132,7 @@ export default function HomePage() {
                   className="btn-premium"
                   style={{ width: "100%", justifyContent: "center", textAlign: "center" }}
                 >
-                  🔄 Suscribirme
+                  🔄 Conocer Membresía
                 </a>
               </div>
 
@@ -1132,7 +1148,7 @@ export default function HomePage() {
                 </div>
                 <p style={{ color: "#64748b", fontSize: "0.9rem", marginBottom: "0.25rem" }}>{membership.priceLabel}</p>
                 <span style={{ color: "#16a34a", fontSize: "0.75rem", fontWeight: 600, background: "#dcfce7", padding: "0.2rem 0.6rem", borderRadius: "1rem", display: "inline-block", marginBottom: "1.25rem" }}>
-                  Pago mensual · Recurrente
+                  Plan mensual · Flexible
                 </span>
                 <ul style={{ listStyle: "none", padding: 0, textAlign: "left", maxWidth: "320px", margin: "0 auto 1.5rem", flex: 1 }}>
                   {membership.features.map((f, i) => (
@@ -1422,7 +1438,7 @@ export default function HomePage() {
                         textDecoration: "none",
                       }}
                     >
-                      📅 Reservar en Línea
+                      📅 Cotizar Servicio
                     </Link>
                   </div>
                 </div>
@@ -1441,12 +1457,12 @@ export default function HomePage() {
               ¿Listo para la <span className="gradient-text">experiencia Doctor Foam</span>?
             </h2>
             <p className="section-subtitle">
-              Paga en línea de forma segura y agenda tu servicio de inmediato.
+              Cotiza y agenda tu servicio de inmediato por WhatsApp.
               Todos los precios incluyen IVA. Todos los servicios son facturables.
             </p>
             <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <Link href="/reservar" className="btn-premium">
-                💳 Reservar y Pagar en Línea
+              <Link href="/reservar" className="btn-outline">
+                📅 Cotizar Servicio
               </Link>
               <a
                 href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20tengo%20dudas%20sobre%20sus%20paquetes%20de%20detallado%20a%20domicilio"
@@ -1460,7 +1476,7 @@ export default function HomePage() {
               </a>
             </div>
             <p style={{ color: "#475569", fontSize: "0.8rem", marginTop: "1rem" }}>
-              🔒 Pago seguro con Stripe · Facturación CFDI disponible
+              💬 Atención directa por WhatsApp · Facturación CFDI disponible
             </p>
           </div>
         </div>

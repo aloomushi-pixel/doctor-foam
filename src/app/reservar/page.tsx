@@ -4,7 +4,7 @@ import { PACKAGES, VEHICLE_SIZES, resolvePackageSlug } from "@/lib/packages";
 import { trackDrFoamEvent } from "@/lib/telemetry";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Suspense, useCallback, useEffect, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
 
 /* ─── Re-export for component use (aligned shapes) ─── */
 const packagesData = Object.fromEntries(
@@ -25,26 +25,6 @@ function Calendar({
 }) {
     const [currentMonth, setCurrentMonth] = useState(new Date().getMonth());
     const [currentYear, setCurrentYear] = useState(new Date().getFullYear());
-    const [occupiedDates, setOccupiedDates] = useState<string[]>([]);
-    const [loading, setLoading] = useState(true);
-
-    const fetchAvailability = useCallback(async () => {
-        setLoading(true);
-        try {
-            const res = await fetch(
-                `/api/bookings/availability?month=${currentMonth + 1}&year=${currentYear}`
-            );
-            const data = await res.json();
-            setOccupiedDates(data.occupied || []);
-        } catch {
-            console.error("Error fetching availability");
-        }
-        setLoading(false);
-    }, [currentMonth, currentYear]);
-
-    useEffect(() => {
-        fetchAvailability();
-    }, [fetchAvailability]);
 
     const today = new Date();
     today.setHours(0, 0, 0, 0);
@@ -88,9 +68,8 @@ function Calendar({
         const dateStr = `${currentYear}-${String(currentMonth + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
         const isPast = date < today;
         const isSunday = date.getDay() === 0;
-        const isOccupied = occupiedDates.includes(dateStr);
         const isSelected = dateStr === selectedDate;
-        const isDisabled = isPast || isSunday || isOccupied;
+        const isDisabled = isPast || isSunday;
         const isToday = date.getTime() === today.getTime();
 
         days.push(
@@ -106,12 +85,10 @@ function Calendar({
                     borderRadius: "0.5rem",
                     background: isSelected
                         ? "linear-gradient(135deg, #2563eb, #3b82f6)"
-                        : isOccupied
-                            ? "rgba(239, 68, 68, 0.08)"
-                            : isPast || isSunday
-                                ? "#f1f5f9"
-                                : "#ffffff",
-                    color: isSelected ? "#ffffff" : isDisabled ? "#94a3b8" : isOccupied ? "#ef4444" : "#0f172a",
+                        : isPast || isSunday
+                            ? "#f1f5f9"
+                            : "#ffffff",
+                    color: isSelected ? "#ffffff" : isDisabled ? "#94a3b8" : "#0f172a",
                     cursor: isDisabled ? "not-allowed" : "pointer",
                     fontWeight: isSelected || isToday ? 700 : 500,
                     fontSize: "0.9rem",
@@ -168,7 +145,6 @@ function Calendar({
             {/* Days Grid */}
             <div style={{
                 display: "grid", gridTemplateColumns: "repeat(7, 1fr)", gap: "0.3rem",
-                opacity: loading ? 0.5 : 1, transition: "opacity 0.3s",
             }}>
                 {days}
             </div>
@@ -178,10 +154,6 @@ function Calendar({
                 <span style={{ display: "flex", alignItems: "center", gap: "0.3rem" }}>
                     <span style={{ width: "10px", height: "10px", borderRadius: "2px", background: "linear-gradient(135deg, #2563eb, #3b82f6)" }} />
                     Seleccionado
-                </span>
-                <span style={{ display: "flex", alignItems: "center", gap: "0.3rem" }}>
-                    <span style={{ width: "10px", height: "10px", borderRadius: "2px", background: "rgba(239, 68, 68, 0.15)", border: "1px solid rgba(239,68,68,0.3)" }} />
-                    Ocupado
                 </span>
                 <span style={{ display: "flex", alignItems: "center", gap: "0.3rem" }}>
                     <span style={{ width: "10px", height: "10px", borderRadius: "2px", background: "#ffffff", border: "1px solid #e2e8f0" }} />
@@ -203,8 +175,8 @@ function BookingForm() {
     const [serviceDate, setServiceDate] = useState("");
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState("");
-    const [success] = useState(false);
-    const cancelled = searchParams.get("cancelled");
+    const [success, setSuccess] = useState(false);
+    const [waSubmitUrl, setWaSubmitUrl] = useState("");
     const [hoveredPkg, setHoveredPkg] = useState<string | null>(null);
     const [isMember, setIsMember] = useState(
         searchParams.get("miembro") === "1" || searchParams.get("member") === "1"
@@ -240,18 +212,6 @@ function BookingForm() {
             const resolved = resolvePackageSlug(rawPkg);
             if (packagesData[resolved]) setSelectedPackage(resolved);
         }
-
-        const checkMembership = async () => {
-            try {
-                const res = await fetch("/api/customer/membership");
-                if (!res.ok) return;
-                const data = await res.json();
-                if (data.isMember) setIsMember(true);
-            } catch (err) {
-                console.error("Error checking membership", err);
-            }
-        };
-        checkMembership();
     }, [searchParams]);
 
     /* Track booking funnel step views */
@@ -285,32 +245,44 @@ function BookingForm() {
         try {
             const cleanVehicleDesc = [vehicleBrand, vehicleModel, vehicleYear].filter(Boolean).join(" ") + (vehicleColor ? ` (${vehicleColor})` : "");
             const cleanAddressDesc = `${addressCalle}${addressCP ? `, CP: ${addressCP}` : ""} (${addressTipo})`;
-            const payload = {
-                packageId: selectedPackage,
-                vehicleSize,
-                serviceDate,
-                customerName,
-                customerEmail,
-                customerPhone,
-                address: cleanAddressDesc,
-                vehicleBrand, vehicleModel, vehicleYear, vehicleColor,
-                needsFactura,
-                rfc: needsFactura ? rfc : "",
-                razonSocial: needsFactura ? razonSocial : "",
-                facturaRegimen: needsFactura ? facturaRegimen : "",
-                facturaCP: needsFactura ? facturaCP : "",
-                facturaEmail: needsFactura ? facturaEmail : "",
-                facturaUsoCFDI: needsFactura ? facturaUsoCFDI : "",
-            };
+            const sizeLabel = vehicleSizes.find((v) => v.value === vehicleSize)?.label || vehicleSize;
+            const pkgName = pkg?.name || selectedPackage;
 
-            // Track checkout initiation in Supabase UX table
+            const waLines = [
+                "¡Hola Doctor Foam! Quiero agendar mi servicio a domicilio:",
+                `• Paquete: ${pkgName}`,
+                `• Tamaño: ${sizeLabel}`,
+                `• Precio estimado: $${currentPrice.toLocaleString("es-MX")} MXN${isMember ? " (Precio Miembro -10%)" : ""} IVA incluido`,
+                `• Fecha preferida: ${serviceDate}`,
+                `• Cliente: ${customerName}`,
+                `• Teléfono: ${customerPhone}`,
+                ...(customerEmail ? [`• Email: ${customerEmail}`] : []),
+                `• Vehículo: ${cleanVehicleDesc}`,
+                `• Dirección: ${cleanAddressDesc}`,
+            ];
+
+            if (needsFactura) {
+                waLines.push(
+                    "• Facturación CFDI:",
+                    `  - RFC: ${rfc}`,
+                    `  - Razón Social: ${razonSocial}`,
+                    `  - Régimen Fiscal: ${facturaRegimen}`,
+                    `  - CP Fiscal: ${facturaCP}`,
+                    `  - Email Factura: ${facturaEmail}`,
+                    `  - Uso CFDI: ${facturaUsoCFDI}`
+                );
+            }
+
+            const waMessage = waLines.join("\n");
+            const url = `https://wa.me/525610846022?text=${encodeURIComponent(waMessage)}`;
+
             trackDrFoamEvent({
-                event_name: "checkout_initiated",
+                event_name: "whatsapp_booking_submitted",
                 event_category: "conversion_booking",
                 booking_step: 4,
-                element_id: "reservar_step4_pagar",
-                element_text: `Pagar ${currentPrice.toLocaleString("es-MX")} MXN`,
-                package_name: pkg?.name || selectedPackage,
+                element_id: "reservar_step4_whatsapp",
+                element_text: `Enviar por WhatsApp (${currentPrice.toLocaleString("es-MX")} MXN)`,
+                package_name: pkgName,
                 vehicle_size: vehicleSize,
                 estimated_value_mxn: currentPrice,
                 metadata: {
@@ -324,35 +296,12 @@ function BookingForm() {
                 },
             });
 
-            // 1. Guardar mensaje para WhatsApp en localStorage
-            const waMessage = `¡Hola! Acabo de pagar mi reserva en Doctor Foam.
-Detalles:
-- Cliente: ${customerName}
-- Teléfono: ${customerPhone}
-- Vehículo: ${cleanVehicleDesc}
-- Dirección: ${cleanAddressDesc}
-- Fecha: ${serviceDate}
-- Paquete: ${selectedPackage}`;
-            
-            localStorage.setItem("waMessage", waMessage);
-            localStorage.setItem("bookingPayload", JSON.stringify(payload));
-
-            // 2. Crear sesión de pago en Stripe (sin Prisma)
-            const res = await fetch("/api/checkout", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(payload),
-            });
-
-            const data = await res.json();
-            if (data.url) {
-                window.location.href = data.url;
-            } else {
-                setError(data.error || "Error al procesar el pago");
-                setLoading(false);
-            }
+            setWaSubmitUrl(url);
+            window.open(url, "_blank", "noopener,noreferrer");
+            setSuccess(true);
+            setLoading(false);
         } catch {
-            setError("Error de conexión. Inténtalo de nuevo.");
+            setError("Error al generar tu solicitud. Inténtalo de nuevo.");
             setLoading(false);
         }
     };
@@ -367,21 +316,40 @@ Detalles:
 
     if (success || step === 5) {
         return (
-            <div className="glass-card" style={{ padding: "4rem 2rem", textAlign: "center", maxWidth: "600px", margin: "0 auto" }}>
-                <div style={{ width: "80px", height: "80px", background: "rgba(16, 185, 129, 0.1)", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 1.5rem" }}>
-                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#10b981" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <div className="glass-card" style={{ padding: "3.5rem 2rem", textAlign: "center", maxWidth: "600px", margin: "0 auto" }}>
+                <div style={{ width: "80px", height: "80px", background: "rgba(22, 163, 74, 0.12)", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 1.5rem" }}>
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#16a34a" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                         <polyline points="22 4 12 14.01 9 11.01"></polyline>
                     </svg>
                 </div>
-                <h2 style={{ fontSize: "1.8rem", color: "#0f172a", marginBottom: "1rem" }}>¡Solicitud Enviada!</h2>
-                <p style={{ color: "#475569", fontSize: "1.1rem", lineHeight: "1.6", marginBottom: "2rem" }}>
-                    Hemos recibido tus datos correctamente. Nuestro equipo se pondrá en contacto contigo muy pronto para confirmar los detalles de tu cita.
-                    Se ha enviado una copia a tu correo electrónico.
+                <h2 style={{ fontSize: "1.8rem", color: "#0f172a", marginBottom: "1rem" }}>¡Tu solicitud está lista para WhatsApp!</h2>
+                <p style={{ color: "#475569", fontSize: "1.05rem", lineHeight: "1.6", marginBottom: "2rem" }}>
+                    Abrimos WhatsApp con el resumen completo de tu servicio para confirmar día y hora directamente con un asesor de Doctor Foam. Si no se abrió automáticamente, usa el botón de abajo:
                 </p>
-                <Link href="/" className="btn-premium" style={{ display: "inline-block" }}>
-                    Volver al Inicio
-                </Link>
+                <div style={{ display: "flex", flexDirection: "column", gap: "0.85rem", alignItems: "center" }}>
+                    <a
+                        href={waSubmitUrl || "https://wa.me/525610846022"}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-cta-location="reservar_success_open_whatsapp"
+                        className="btn-premium"
+                        style={{
+                            display: "inline-flex",
+                            justifyContent: "center",
+                            alignItems: "center",
+                            gap: "0.5rem",
+                            background: "linear-gradient(135deg, #16a34a, #15803d)",
+                            width: "100%",
+                            maxWidth: "340px",
+                        }}
+                    >
+                        💬 Abrir conversación en WhatsApp
+                    </a>
+                    <Link href="/" className="btn-outline" style={{ display: "inline-flex", justifyContent: "center", width: "100%", maxWidth: "340px" }}>
+                        Volver al Inicio
+                    </Link>
+                </div>
             </div>
         );
     }
@@ -434,11 +402,6 @@ Detalles:
                 ))}
             </div>
 
-            {cancelled && (
-                <div style={{ background: "rgba(239, 68, 68, 0.06)", border: "1px solid rgba(239, 68, 68, 0.2)", borderRadius: "0.75rem", padding: "1rem 1.5rem", marginBottom: "2rem", color: "#dc2626", fontSize: "0.9rem" }}>
-                    El pago fue cancelado. Puedes intentar de nuevo o escribirnos por WhatsApp para asistirte.
-                </div>
-            )}
             {error && (
                 <div style={{ background: "rgba(239, 68, 68, 0.06)", border: "1px solid rgba(239, 68, 68, 0.2)", borderRadius: "0.75rem", padding: "1rem 1.5rem", marginBottom: "2rem", color: "#dc2626", fontSize: "0.9rem" }}>
                     {error}
@@ -511,7 +474,7 @@ Detalles:
                                 className="btn-premium"
                                 style={{ width: "100%", justifyContent: "center", padding: "0.8rem 1.25rem", fontSize: "0.92rem" }}
                             >
-                                📅 Elegir fecha y pagar en línea (${currentPrice.toLocaleString("es-MX")} MXN) →
+                                📅 Elegir fecha y solicitar por WhatsApp (${currentPrice.toLocaleString("es-MX")} MXN) →
                             </button>
                             <a
                                 href={`https://wa.me/525610846022?text=${encodeURIComponent(
@@ -698,7 +661,7 @@ Detalles:
                 <div className="glass-card" style={{ padding: "2rem" }}>
                     <h2 style={{ fontSize: "1.2rem", marginBottom: "0.5rem", color: "#0f172a" }}>2. Elige la fecha de tu servicio</h2>
                     <p style={{ color: "#64748b", fontSize: "0.85rem", marginBottom: "1.5rem" }}>
-                        Atendemos de lunes a sábado. Los días en rojo ya están reservados.
+                        Atendemos de lunes a sábado. Selecciona tu fecha preferida y confirmamos disponibilidad por WhatsApp.
                     </p>
                     <Calendar selectedDate={serviceDate} onSelectDate={setServiceDate} />
 
@@ -727,7 +690,7 @@ Detalles:
                             className="btn-premium" disabled={!serviceDate}
                             style={{ flex: 2, justifyContent: "center", opacity: serviceDate ? 1 : 0.5 }}
                         >
-                            Continuar → Pago en línea (${currentPrice.toLocaleString("es-MX")})
+                            Continuar → Tus datos (${currentPrice.toLocaleString("es-MX")} MXN)
                         </button>
                     </div>
 
@@ -806,9 +769,9 @@ Detalles:
                     </div>
 
                     <div className="glass-card" style={{ padding: "1.75rem", marginBottom: "1.25rem" }}>
-                        <h2 style={{ fontSize: "1.15rem", marginBottom: "0.35rem", color: "#0f172a" }}>3. Datos rápidos para tu reserva en línea</h2>
+                        <h2 style={{ fontSize: "1.15rem", marginBottom: "0.35rem", color: "#0f172a" }}>3. Datos rápidos para tu solicitud</h2>
                         <p style={{ fontSize: "0.8rem", color: "#64748b", marginBottom: "1.15rem" }}>
-                            Solo 4 datos esenciales (*) para confirmar tu pago seguro con Stripe.
+                            Solo 4 datos esenciales (*) para armar tu resumen y enviarlo directo por WhatsApp.
                         </p>
                         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.9rem" }}>
                             <div style={{ gridColumn: "span 2" }}>
@@ -885,12 +848,12 @@ Detalles:
                                     setError("");
                                     setStep(4);
                                 } else {
-                                    setError("Por favor completa los 4 campos marcados con (*) para continuar al pago.");
+                                    setError("Por favor completa los 4 campos marcados con (*) para continuar.");
                                 }
                             }}
                             className="btn-premium" style={{ flex: 2, justifyContent: "center" }}
                         >
-                            Continuar → Resumen y Pago (${currentPrice.toLocaleString("es-MX")})
+                            Continuar → Revisar Resumen (${currentPrice.toLocaleString("es-MX")} MXN)
                         </button>
                     </div>
                 </div>
@@ -947,12 +910,12 @@ Detalles:
                             </li>
                         ))}
                     </ul>
-                    <button type="submit" className="btn-premium" disabled={loading} style={{ width: "100%", justifyContent: "center", fontSize: "1.1rem", padding: "1.1rem 2rem", opacity: loading ? 0.6 : 1, cursor: loading ? "not-allowed" : "pointer" }}>
-                        {loading ? "Procesando..." : `🔒 Pagar $${currentPrice.toLocaleString("es-MX")} MXN`}
+                    <button type="submit" className="btn-premium" disabled={loading} style={{ width: "100%", justifyContent: "center", fontSize: "1.1rem", padding: "1.1rem 2rem", background: "linear-gradient(135deg, #16a34a, #15803d)", opacity: loading ? 0.6 : 1, cursor: loading ? "not-allowed" : "pointer" }}>
+                        {loading ? "Abriendo WhatsApp..." : "💬 Confirmar y Enviar por WhatsApp"}
                     </button>
 
                     <p style={{ color: "#475569", fontSize: "0.8rem", textAlign: "center", marginTop: "1rem" }}>
-                        Pago seguro procesado por Stripe. Una vez confirmado, tu servicio queda agendado para la fecha seleccionada.
+                        Al dar clic se abrirá WhatsApp con los detalles completos de tu servicio para confirmar día y hora con un asesor.
                     </p>
                     <div style={{ display: "flex", gap: "1rem", marginTop: "1rem" }}>
                         <button type="button" onClick={() => setStep(3)} className="btn-outline" style={{ flex: 1 }}>← Modificar datos</button>
@@ -1036,13 +999,13 @@ export default function ReservarPage() {
                 <section className="section-padding">
                     <div className="container" style={{ maxWidth: "900px" }}>
                         <div style={{ textAlign: "center", marginBottom: "2.5rem" }}>
-                            <span className="section-label">Cotizador y Agenda en Línea · CDMX y EdoMex</span>
+                            <span className="section-label">Cotizador y Solicitud de Cita · CDMX y EdoMex</span>
                             <h1 className="section-title" style={{ fontSize: "clamp(1.8rem, 4vw, 2.5rem)" }}>
                                 Agenda tu servicio de{" "}
                                 <span className="gradient-text">lavado profundo o detallado a domicilio</span>
                             </h1>
                             <p className="section-subtitle" style={{ maxWidth: "650px" }}>
-                                Cotiza al instante según el tamaño de tu auto y agenda en línea con pago seguro o directamente por WhatsApp. Unidad móvil 100% autónoma.
+                                Cotiza al instante según el tamaño de tu auto y envía tu reserva directamente por WhatsApp. Unidad móvil 100% autónoma.
                             </p>
                         </div>
 
@@ -1062,7 +1025,7 @@ export default function ReservarPage() {
                             {[
                                 {
                                     q: "¿Cómo funciona la reserva de lavado de vestiduras y detallado a domicilio en CDMX?",
-                                    a: "Elige tu paquete (Industrial Deep Interior $2,499 MXN, Signature Detail $7,449 MXN, Ceramic Coating 9H $11,999 MXN o Foam Maintenance $1,800 MXN), selecciona el tamaño de tu vehículo y agenda en línea con tarjeta o directamente por WhatsApp. Llegamos con unidad 100% autónoma (agua purificada y luz propia) a tu casa u oficina.",
+                                    a: "Elige tu paquete (Industrial Deep Interior $2,499 MXN, Signature Detail $7,449 MXN, Ceramic Coating 9H $11,999 MXN o Foam Maintenance $1,800 MXN), selecciona el tamaño de tu vehículo y envía tu solicitud directamente por WhatsApp para confirmar día y hora. Llegamos con unidad 100% autónoma (agua purificada y luz propia) a tu casa u oficina.",
                                 },
                                 {
                                     q: "¿Cuánto cuesta el lavado de vestiduras de auto cerca de mí a domicilio en CDMX?",

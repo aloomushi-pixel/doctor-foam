@@ -28,8 +28,7 @@ const plans = [
       "Sin usar tu agua ni electricidad (unidad 100% autónoma)",
       "Cancelación libre en cualquier momento",
     ],
-    frequency: "Suscripción mensual automática · Facturable CFDI",
-    stripeUrl: "https://buy.stripe.com/28E6oH1b45aI1LddT83Ru00",
+    frequency: "Plan mensual flexible · Facturable CFDI · Sin plazo forzoso",
     featured: false,
   },
   {
@@ -46,8 +45,7 @@ const plans = [
       "Prioridad de agenda en fines de semana y días lluviosos",
       "Precio congelado y cancelación libre en cualquier momento",
     ],
-    frequency: "Pago mensual automático · Cancela cuando quieras",
-    stripeUrl: "https://buy.stripe.com/cNi28s71x8mW0LH43k3ZK04",
+    frequency: "Plan mensual flexible · Facturable CFDI · Cancela cuando quieras",
     featured: true,
   },
 ];
@@ -97,7 +95,7 @@ const faqs = [
   },
   {
     q: "¿Hay plazo forzoso o penalización por cancelar la membresía?",
-    a: "Ninguno. Tu suscripción se procesa de forma segura mediante Stripe con facturación CFDI mensual automática y puedes pausarla o cancelarla en cualquier momento sin cargos ocultos.",
+    a: "Ninguno. Tu membresía se coordina directamente con tu asesor por WhatsApp con facturación CFDI mensual y puedes pausarla o cancelarla en cualquier momento sin cargos ocultos.",
   },
 ];
 
@@ -199,30 +197,23 @@ export default function MembresiaPage() {
             </div>
 
             <div style={{ display: "flex", gap: "0.85rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <Link
-                href="/reservar?paquete=industrial-deep-interior"
-                className="btn-premium"
-              >
-                📅 1. Agendar Lavado Profundo Inicial
-              </Link>
-              <a
-                href="https://buy.stripe.com/28E6oH1b45aI1LddT83Ru00"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-outline"
-                style={{ borderColor: "#2563eb", color: "#1d4ed8", fontWeight: 700 }}
-              >
-                🔄 Suscribirme ($990/mes)
-              </a>
               <a
                 href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20quiero%20agendar%20mi%20primer%20Lavado%20Profundo%20para%20activar%20la%20Membres%C3%ADa%20de%20%24990%2Fmes%20con%2010%25%20de%20descuento"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta-location="pillar_membresia_hero_whatsapp"
-                className="btn-outline"
+                className="btn-premium"
+                style={{ background: "linear-gradient(135deg, #16a34a, #15803d)" }}
               >
-                💬 Preguntar por WhatsApp
+                💬 Activar Membresía por WhatsApp
               </a>
+              <Link
+                href="/reservar?paquete=deep-interior"
+                className="btn-outline"
+                style={{ borderColor: "#2563eb", color: "#1d4ed8", fontWeight: 700 }}
+              >
+                📅 Cotizar Lavado Profundo Inicial
+              </Link>
               <a
                 href="/brochure-doctor-foam.pdf"
                 download="Brochure-Corporativo-Doctor-Foam-2026.pdf"
@@ -273,7 +264,7 @@ export default function MembresiaPage() {
             <h2 className="section-title" style={{ fontSize: "1.8rem" }}>
               Elige tu plan de <span className="gradient-text">mantenimiento</span>
             </h2>
-            <p className="section-subtitle">Pago mensual automático · IVA incluido · Facturación CFDI · Cancela cuando quieras</p>
+            <p className="section-subtitle">Plan mensual flexible · IVA incluido · Facturación CFDI · Cancela cuando quieras</p>
 
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "2rem", marginTop: "2rem", maxWidth: "880px", margin: "2rem auto 0 auto" }}>
               {plans.map((p, i) => (
@@ -288,7 +279,7 @@ export default function MembresiaPage() {
                     <div>
                       <h3 style={{ fontSize: "1.2rem", marginBottom: "0.25rem" }}>{p.name}</h3>
                       <span style={{ color: "#16a34a", fontSize: "0.75rem", fontWeight: 600, background: "#dcfce7", padding: "0.2rem 0.6rem", borderRadius: "1rem" }}>
-                        Pago mensual · Recurrente
+                        Plan mensual · Flexible
                       </span>
                     </div>
                   </div>
@@ -310,23 +301,14 @@ export default function MembresiaPage() {
                   </ul>
 
                   <a
-                    href={p.stripeUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-premium"
-                    style={{ width: "100%", justifyContent: "center", textAlign: "center", marginTop: "1rem" }}
-                  >
-                    🔄 Suscribirme ({p.price}/mes)
-                  </a>
-                  <a
                     href={`https://wa.me/525610846022?text=${encodeURIComponent(`Hola Doctor Foam, quiero activar el ${p.name} (${p.price}/mes) a domicilio`)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     data-cta-location={`pillar_membresia_card_${i}_whatsapp`}
-                    className="btn-outline"
-                    style={{ width: "100%", justifyContent: "center", textAlign: "center", marginTop: "0.6rem", fontSize: "0.82rem" }}
+                    className="btn-premium"
+                    style={{ width: "100%", justifyContent: "center", textAlign: "center", marginTop: "1rem", background: "linear-gradient(135deg, #16a34a, #15803d)" }}
                   >
-                    💬 Contratar por WhatsApp
+                    💬 Contratar por WhatsApp ({p.price}/mes)
                   </a>
                 </div>
               ))}

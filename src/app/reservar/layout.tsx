@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
     title: "Reservar Lavado de Vestiduras y Detallado | Doctor Foam",
     description:
-        "Cotiza al instante y agenda en línea o por WhatsApp tu lavado profundo de vestiduras 180°C ($2,499), detallado ($7,449) o cerámico 9H ($11,999) en CDMX.",
+        "Cotiza al instante y agenda directo por WhatsApp tu lavado profundo de vestiduras 180°C ($2,499), detallado ($7,449) o cerámico 9H ($11,999) en CDMX.",
     alternates: {
         canonical: "https://drfoam.com.mx/reservar",
     },
@@ -20,7 +20,7 @@ const reserveJsonLd = {
     "@type": "WebPage",
     name: "Reservar Servicio de Lavado Profundo de Vestiduras y Detallado a Domicilio — Doctor Foam México",
     description:
-        "Cotizador y agenda en línea de lavado de vestiduras a vapor 180°C, corrección de pintura y recubrimiento cerámico a domicilio en CDMX.",
+        "Cotizador y solicitud de citas por WhatsApp para lavado de vestiduras a vapor 180°C, corrección de pintura y recubrimiento cerámico a domicilio en CDMX.",
     url: "https://drfoam.com.mx/reservar",
     potentialAction: {
         "@type": "ReserveAction",
@@ -68,7 +68,7 @@ const faqJsonLd = {
             name: "¿Cómo funciona la reserva de lavado de vestiduras y detallado a domicilio en CDMX?",
             acceptedAnswer: {
                 "@type": "Answer",
-                text: "Elige tu paquete (Industrial Deep Interior, Signature Detail, Ceramic Coating o Foam Maintenance), selecciona el tamaño de tu vehículo (Sedán/SUV 2 filas o Pick Up/SUV 3 filas) y agenda pagando en línea con tarjeta o directamente por WhatsApp. Llegamos con unidad 100% autónoma a tu casa u oficina.",
+                text: "Elige tu paquete (Industrial Deep Interior, Signature Detail, Ceramic Coating o Foam Maintenance), selecciona el tamaño de tu vehículo (Sedán/SUV 2 filas o Pick Up/SUV 3 filas) y envía tu solicitud directamente por WhatsApp. Llegamos con unidad 100% autónoma a tu casa u oficina.",
             },
         },
         {

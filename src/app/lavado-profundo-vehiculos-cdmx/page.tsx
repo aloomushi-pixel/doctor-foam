@@ -187,7 +187,7 @@ export default function LavadoProfundoPage() {
                 💬 Cotizar por WhatsApp
               </a>
               <Link href="/reservar?paquete=deep-interior" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>
-                💳 Reservar Paquete ($2,499)
+                📅 Cotizar Paquete ($2,499)
               </Link>
               <a
                 href="/brochure-doctor-foam.pdf"
@@ -415,7 +415,7 @@ export default function LavadoProfundoPage() {
                         textDecoration: "none",
                       }}
                     >
-                      📅 Reservar en Línea ($2,499)
+                      📅 Cotizar Servicio ($2,499)
                     </Link>
                   </div>
                 </div>
@@ -430,9 +430,9 @@ export default function LavadoProfundoPage() {
             <h2 style={{ fontSize: "1.5rem", marginBottom: "1rem" }}>
               ¿Listo para la <span className="gradient-text">restauración definitiva</span>?
             </h2>
-            <p style={{ color: "#475569", marginBottom: "2rem" }}>Elige tu paquete y reserva en línea o cotiza hoy mismo por WhatsApp.</p>
+            <p style={{ color: "#475569", marginBottom: "2rem" }}>Cotiza tu paquete al instante o agenda hoy mismo directo por WhatsApp.</p>
             <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <Link href="/reservar" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>💳 Reservar y Pagar en Línea</Link>
+              <Link href="/reservar" className="btn-premium" style={{ minHeight: "44px", display: "inline-flex", alignItems: "center" }}>📅 Cotizar y Agendar</Link>
               <a
                 href="https://wa.me/525610846022?text=Hola%20Doctor%20Foam%2C%20me%20interesa%20un%20lavado%20profundo%20de%20vestiduras%20o%20detallado%20a%20domicilio"
                 target="_blank"

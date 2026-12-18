@@ -211,25 +211,6 @@ export default function DrFoamTelemetry() {
           return;
         }
 
-        // 4. Track Stripe Subscription links (buy.stripe.com)
-        if (href.includes("buy.stripe.com")) {
-          const isFoamMaint = href.includes("4gM00kclRcDc8e92Zg3ZK03");
-          trackDrFoamEvent({
-            event_name: "stripe_subscription_click",
-            event_category: "conversion_booking",
-            package_name: isFoamMaint
-              ? "Foam Maintenance Recurrente"
-              : "Membresía Doctor Foam",
-            estimated_value_mxn: isFoamMaint ? 1800 : 1160,
-            duration_ms: durationMs,
-            scroll_pct: scrollPct,
-            element_tag: "a",
-            element_text: text,
-            metadata: { href },
-          });
-          return;
-        }
-
         // 5. Track Corporate PDF Brochure download clicks
         if (href.includes("brochure-doctor-foam.pdf")) {
           const ctaLoc = interactive.getAttribute("data-cta-location") || (interactive.closest("footer") ? "footer_brochure_pdf" : "inline_brochure_pdf");
